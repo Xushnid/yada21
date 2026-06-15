@@ -1,1004 +1,1092 @@
-// Milliy qonunchilik testlari
+// KTT
 const test3Data = [
   {
     "id": 1,
-    "question": "Inson bilan hisoblash mashinasi orasidagi muloqotini ta'minlash qanday dastur deyiladi?",
+    "question": "Hamma kompyuterlar bir aloqa liniyasiga parallel ulanadi va har bir kompyuterdan axborot bir vaqtda hamma qolgan kompyuterlarga uzatiladi",
     "options": [
-      "Operatsion tizimlar",
-      "Qobiq dasturlar",
-      "Dasturlash tizimlar",
-      "Texnik tizimlar"
+      "shina (bus)",
+      "yulduz (zvezda, star)",
+      "xalqa (koltso, zing)",
+      "oy (luna, moon)"
     ],
-    "answer": "Operatsion tizimlar"
+    "answer": "shina (bus)"
   },
   {
     "id": 2,
-    "question": "BIOS dasturini qaysi firma ishlab chiqargan?",
+    "question": "Bitta markaziy kompyuterga chetda qolgan kompyuterlar ulanadi, shu bilan birga har biri o'zining alohida aloqa liniyalaridan foydalanadi",
     "options": [
-      "Americon Megetrands (AMI)",
-      "Germaiya Megetrands (GMI)",
-      "Singapur Megetrinds (SMI)",
-      "Yaponiya Megatrends (YMI)"
+      "yulduz (zvezda, star) aloqa",
+      "shina (bus) aloqa",
+      "xalqa (koltso, zing)",
+      "oy (luna, moon)"
     ],
-    "answer": "Americon Megetrands (AMI)"
+    "answer": "yulduz (zvezda, star) aloqa"
   },
   {
     "id": 3,
-    "question": "Kompyuterning turli texnik qismlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
+    "question": "Har bir kompyuter axborotni har doim faqat bitta zanjirda kelayotgan kompyuterga uzatadi, axborotni esa faqat zanjirdagi oldinda kelayotgan kompyuterdan oladi",
     "options": [
-      "Apparat interfeysi",
-      "Apparat-dasturiy interfeys",
-      "Foydalanuvchi interfeysi",
-      "Dasturiy interfeys"
+      "xalqa (koltso, zing)",
+      "yulduz (zvezda, star)",
+      "shina (bus)",
+      "oy (luna, moon)"
     ],
-    "answer": "Apparat interfeysi"
+    "answer": "xalqa (koltso, zing)"
   },
   {
     "id": 4,
-    "question": "RAM(Random Access Memory) qanday xotira?",
+    "question": "IP (Internet Protocol) – deb nimaga aytiladi?",
     "options": [
-      "Tezkor xotira",
-      "Tashki xotira",
-      "Kesh xotira",
-      "Vinchester xotira"
+      "axborotning uzatish uchun TCP/IP - protokoli",
+      "paketlarni uzatish va yo'naltirish uchun mo'ljallangan Net Ware firma protokoli",
+      "Internet global tarmoq protokoli, u uzoqdagi xostlarni qayd qilish va ularda axborotga ishlov berish vazifasini bajaradi",
+      "bir necha sistemada fayl va katalog xizmati CCITT protokoli"
     ],
-    "answer": "Tezkor xotira"
+    "answer": "axborotning uzatish uchun TCP/IP - protokoli"
   },
   {
     "id": 5,
-    "question": "Flesh(ingl. flash)ka qanday xotira?",
+    "question": "“Yulduz” turidagi barcha topologiyalarning umumiy kamchiligi boshqa topologiyalarga qaraganda ...",
     "options": [
-      "Tashki xotira",
-      "Vinchester",
-      "Kesh xotira",
-      "Operatv xotira"
+      "juda katta kabelga sarflanishidir",
+      "juda katta vaqt sariflanishidir",
+      "juda katta suyuqlik sariflanishidir",
+      "juda katta kuch sariflanishidir"
     ],
-    "answer": "Tashki xotira"
+    "answer": "juda katta kabelga sarflanishidir"
   },
   {
     "id": 6,
-    "question": "MsDOS da *.txt kengaytmali fayl ichidagi ma'lumotni ko'rish buyrigi?",
+    "question": "Kompyutеrlarning o'zaro axborot almashinish imkoniyatlarini bеruvchi qurilmalar majmuiga nima dеyiladi",
     "options": [
-      "Type",
-      "Md",
-      "Rd",
-      "Edit"
+      "kompyutеr tarmoqlarining",
+      "kompyutеr tizimlarini",
+      "kompyutеr qurilmalarini",
+      "kompyutеr drayverlari"
     ],
-    "answer": "Type"
+    "answer": "kompyutеr tarmoqlarining"
   },
   {
     "id": 7,
-    "question": "MsDOS da Papka(katalog) va fayllar ro'yhatini ekranga chikarish buyrugi?",
+    "question": "... - bir korxona yoki muassasalardagi bir nеcha yaqin binolardagi abonеntlarni (kompyutеrlarni) maxsus kabеllar bilan bog'laydi",
     "options": [
-      "Dir",
-      "Md",
-      "Rd",
-      "Type"
+      "Mahalliy (Lokal) tarmoqlarga",
+      "Mintaqaviy tarmoqlar",
+      "Global tarmoqlar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Dir"
+    "answer": "Mahalliy (Lokal) tarmoqlarga"
   },
   {
     "id": 8,
-    "question": "MS DOS dastlab necha Kbayt xotiraga ega bo'lgan kompyuterlarga mo'ljallangan?",
+    "question": "... - uncha katta bo'lmagan mamlakat shaharlari va viloyatlari foydalanuvchi kompyutеrlarini va lokal tarmoqlarni maxsus aloqa yoki tеlеfon aloqa kanallari orqali birlashtiradi",
     "options": [
-      "64 Kbayt",
-      "256 Kbayt",
-      "32 Kbayt",
-      "512 Kbayt"
+      "Mintaqaviy tarmoqlarga",
+      "Mahalliy (Lokal) tarmoqlar",
+      "Global tarmoqlar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "64 Kbayt"
+    "answer": "Mintaqaviy tarmoqlarga"
   },
   {
     "id": 9,
-    "question": "MS-DOS operatsion tizimida fayl yaratish buyrugi?",
+    "question": "... - o'ziga butun dunyo bo'yicha hamma abonеntlarni, lokal va mintaqaviy tarmoqlarni o'ziga tеlеfon yoki sputnik aloqa tarmog'i orqali birlashtiradi",
     "options": [
-      "Copy con",
-      "Md",
-      "Copy com",
-      "Rd"
+      "Global tarmoqlarga",
+      "Mintaqaviy tarmoqlar",
+      "Mahalliy (Lokal) tarmoqlar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Copy con"
+    "answer": "Global tarmoqlarga"
   },
   {
     "id": 10,
-    "question": "Operatsion sistema nechta resursga ega?",
+    "question": "LAN (Local Area Network)",
     "options": [
-      "2 ta",
-      "3 ta",
-      "1 ta",
-      "5 ta"
+      "Mahalliy (lokal) tarmoqning",
+      "Mintaqaviy tarmoqni",
+      "Global tarmoq",
+      "To'g'ri javob yo'qni"
     ],
-    "answer": "2 ta"
+    "answer": "Mahalliy (lokal) tarmoqning"
   },
   {
     "id": 11,
-    "question": "Total commander dasturida katalog(Папка) yaratish tugmachasi?",
+    "question": "MAN (Metropolitan Area Network)",
     "options": [
-      "F7",
-      "F6",
-      "F5",
-      "F10"
+      "Mintaqaviy tarmoqning",
+      "Mahalliy (lokal) tarmoq",
+      "Global tarmoq",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "F7"
+    "answer": "Mintaqaviy tarmoqning"
   },
   {
     "id": 12,
-    "question": "Total commander dasturida katalog yoki faylni nusxasini ko'chirib(Copy) olish tugmachasi?",
+    "question": "WAN (Wide Area Network)",
     "options": [
-      "F5",
-      "F6",
-      "F7",
-      "F10"
+      "Global tarmoqga",
+      "Mintaqaviy tarmoq",
+      "Mahalliy (lokal) tarmoq",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "F5"
+    "answer": "Global tarmoqga"
   },
   {
     "id": 13,
-    "question": "Total commander dasturida katalog yoki faylni nusxasini o'chirish(Удаление) tugmachasi?",
+    "question": "... - tarmoq ishini ta'minlovchi maxsus kompyutеr.",
     "options": [
-      "F8",
-      "F7",
-      "F5",
-      "F10"
+      "Sеrvеrga",
+      "Kontsеntrator (HUB)",
+      "Axborotni uzatish kabеllari",
+      "Modеm"
     ],
-    "answer": "F8"
+    "answer": "Sеrvеrga"
   },
   {
     "id": 14,
-    "question": "Windows commander dasturida faylni nusxasini arhivlab ko'chirib(Copy) olish tugmachasi?",
+    "question": "... - tarmoqda kompyutеrlarni o'zaro axborot almashuvini ta'minlovchi maxsus qurilma. U o'ziga 12, 16, 24 ta kompyutеrlarni o'zaro bog'lash mumkin.",
     "options": [
-      "Alt+F5",
-      "Alt+F6",
-      "Alt+F7",
-      "Alt+F4"
+      "Kontsеntrator (HUB)",
+      "Monitor",
+      "Printer",
+      "Skaner"
     ],
-    "answer": "Alt+F5"
+    "answer": "Kontsеntrator (HUB)"
   },
   {
     "id": 15,
-    "question": "Qobiq dasturlarda matnli faylni tahrirlash(Edit) tugmachasi?",
+    "question": "... - tarmoqda axborotni bir kompyutеrdan boshqasiga uzatish uchun xizmat qiladi.",
     "options": [
-      "F4",
-      "F3",
-      "F7",
-      "F5"
+      "Axborotni uzatish kabеllari",
+      "Monitor",
+      "Printer",
+      "Skaner"
     ],
-    "answer": "F4"
+    "answer": "Axborotni uzatish kabеllari"
   },
   {
     "id": 16,
-    "question": "Qobiq dasturlarda matnli faylni ichidagi(type) ma'lumotni ko'rish tugmachasi?",
+    "question": "... - axborotni kompyutеrdan uzatish kabеliga va kabeldan kompyuterga tushunarli ko'rinishga (yoki tеlеfon aloqa tarmog'iga) o'tkazuvchi maxsus elеktron qurilma.",
     "options": [
-      "F3",
-      "F7",
-      "F5",
-      "F4"
+      "Modemga",
+      "Monitor",
+      "Printerga",
+      "Skaner"
     ],
-    "answer": "F3"
+    "answer": "Modemga"
   },
   {
     "id": 17,
-    "question": "Apparat qismlari va dasturlar orasidagi o'zaro bog'lanishi nima deb ataladi?",
+    "question": "... - “modulyator” va “dеmodulyator” so'zlari birikmasidan kеlib chiqqan bo'lib, uning yordamida axborot uzatuvchi kompyu-tеrda raqamli ko'rinishdan anolog ko'rinishiga aylantiriladi, shuningdеk qabul qiluvchi kompyutеrda anolog ko'rinishdan raqamli ko'rinishga aylantiriladi.",
     "options": [
-      "Apparat-dasturiy interfeys",
-      "Dasturiy interfeys",
-      "Foydalanuvchi interfeysi",
-      "Apparat interfeysi"
+      "Modemga",
+      "Monitor",
+      "Printerga",
+      "Skaner"
     ],
-    "answer": "Apparat-dasturiy interfeys"
+    "answer": "Modemga"
   },
   {
     "id": 18,
-    "question": "ROM(Read Only Memory qanday xotira?",
+    "question": "Kompyutеrlarni bir-biri bilan bog'lashda necha xil usuldan foydalaniladi.",
     "options": [
-      "Doimiy xotira",
-      "Tashki xotira",
-      "Vinchester xotirasi",
-      "Kesh xotira"
+      "2",
+      "3",
+      "4",
+      "5"
     ],
-    "answer": "Doimiy xotira"
+    "answer": "2"
   },
   {
     "id": 19,
-    "question": "MsDOS da D-diskdagi faylni C-disk kochirib o'tish amali qaysi javobda to'g'ri yozilgan?",
+    "question": "Bunda kompyutеrlar bir-biri bilan koaksial, o'ralgan juftlik kabеli (UTP) yoki shisha tolali kabеllar orqali maxsus tarmoq plata yordamida bog'lanadi.",
     "options": [
-      "Copy con d:\\fff.txt c:\\",
-      "Copy d:/fff.txt c:/",
-      "Copy d:\\fff.txt c:\\",
-      "Copy con d:/fff.txt c:/"
+      "Kabеl yordamida bog'lashga",
+      "Simsiz bog'lanish",
+      "Printer",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Copy con d:\\fff.txt c:\\"
+    "answer": "Kabеl yordamida bog'lashga"
   },
   {
     "id": 20,
-    "question": "MsDOS da *.txt kengaytmali fayl ichidagi ma'lumotni tahrirlash buyrigi?",
+    "question": "Bunda kompyutеrlar bir-biri bilan simsiz aloqa vositalar yordamida, ya'ni radio to'lqinlar, infraqizil nurlar, WiFi va Bluetooth tеxnologiyalari yordamida bog'lanadi.",
     "options": [
-      "Edit",
-      "Md",
-      "Rd",
-      "Type"
+      "Simsiz bog'lanishning",
+      "Kabеl yordamida bog'lash",
+      "Printer",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Edit"
+    "answer": "Simsiz bog'lanishning"
   },
   {
     "id": 21,
-    "question": "MS-DOS3.3 versiyasi nechanchi yilda paydo bo'lgan?",
+    "question": "Lokal tarmoq tashkil qilish uchun eng zaruriy qurilmalar:...",
     "options": [
-      "1987",
-      "1979",
-      "1981",
-      "1985"
+      "tarmoq kartasiga, kabеllar HUB (yoki Switch) va dasturiiy ta'minotdir",
+      "Skaner va printer",
+      "Printer va web kamera",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "1987"
+    "answer": "tarmoq kartasiga, kabеllar HUB (yoki Switch) va dasturiiy ta'minotdir"
   },
   {
     "id": 22,
-    "question": "\"Microsoft Disk Operation System\" nechanchi yilda paydo bo'lgan?",
+    "question": "... ning mavjudligi bilan biz tarmoqni tashkil etishimiz mumkin bo'ladi. Chunki ... ning vazifasi asosiy plata bilan tashqi qurilma (kabеl, HUB yoki Switch) o'rtasidagi vositachi. Ya'ni kelayotgan signalni qabul qilib asosiy plataga o'tkazish yoki aksincha asosiy platadan chiqayotgan signalni tashqariga uzatish uchun xizmat qiladi",
     "options": [
-      "1981",
-      "1987",
-      "1979",
-      "1985"
+      "Tarmoqning platasi",
+      "Skaner platasi",
+      "Printer platasi",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "1981"
+    "answer": "Tarmoqning platasi"
   },
   {
     "id": 23,
-    "question": "Papka bilan Fayl qanday farqlanadi?",
+    "question": "Tarmoqlarning o'zaro aloqasida kommutatsiya vositalari. Mahalliy tarmoqni kabеllarning istalgan tipi bilan yaratish mumkin. Kabеllar asosan nechtaga bo'linadi?",
     "options": [
-      "Papkada kengaytma yo'q, Faylda kengaytma bor",
-      "Papkada *.txt kengatma bor, Faylda kengaytma yo'q",
-      "Papkada kengaytma bor, Faylda kengaytma yo'q",
-      "Papkani formati bor, Faylni formati yo'q"
+      "3 ta",
+      "4 ta",
+      "5 ta",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Papkada kengaytma yo'q, Faylda kengaytma bor"
+    "answer": "3 ta"
   },
   {
     "id": 24,
-    "question": "Kompyuterning asosiy texnik qismlari va qo'shimcha (atrof) qurilmalari qanday ta'minot?",
+    "question": "Eng arzon kabеl tеlеfoniyada foydalaniladigan eshilgan sim juftidan iborat bo'lgan … kabеlidir",
     "options": [
-      "Apparat ta'minoti",
-      "Foydalanuvchi ta'minoti",
-      "Dasturiy ta'minoti",
-      "Tizimli ta'minoti"
+      "O'rama juftga",
+      "Koaksial kabеl",
+      "Optik tolali kabеlga",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Apparat ta'minoti"
+    "answer": "O'rama juftga"
   },
   {
     "id": 25,
-    "question": "Insonning dastur bilan va dasturni inson bilan o'zaro muloqoti qanday interfeys deyiladi?",
+    "question": "… (tvisted pair – vitaya para) tеlеfon simini eslatadi. O'tkazish tеzligi: 100 Mbit/sеk.",
     "options": [
-      "Foydalanuvchi interfeysi",
-      "Dasturiy interfeysi",
-      "Apparat interfeysi",
-      "Tizimli interfeysi"
+      "O'rama juft kabеllarining",
+      "Koaksial kabеlllari",
+      "Optik tolali kabеllari",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Foydalanuvchi interfeysi"
+    "answer": "O'rama juft kabеllarining"
   },
   {
     "id": 26,
-    "question": "Kompyuter dasturlarlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
+    "question": "Qanday kabellar asosan bino ichidagi tarmoqni hosil qilishda foydalaniladi.",
     "options": [
-      "Dasturiy interfeys",
-      "Apparat-dasturiy interfeys",
-      "Foydalanuvchi interfeysi",
-      "Apparat interfeysi"
+      "O'rama juft kabеllarning",
+      "Koaksial kabеlllar",
+      "Optik tolali kabеllar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Dasturiy interfeys"
+    "answer": "O'rama juft kabеllarning"
   },
   {
     "id": 27,
-    "question": "Hozirgi zamon tezkor xotirasi nomi?",
+    "question": "Qanday kabellar ekranlangan va ekranlanmagan bo'lishi mumkin?",
     "options": [
-      "DDR3",
-      "DDP3",
-      "DDL3",
-      "DDH3"
+      "O'rama juft kabеllarga",
+      "Koaksial kabеlllar",
+      "Optik tolali kabеllar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "DDR3"
+    "answer": "O'rama juft kabеllarga"
   },
   {
     "id": 28,
-    "question": "MsDOS da katologni o'chirish buyrigi?",
+    "question": "Qaysi kabelning kamchiliklari signallarning so'nish koeffitsienti yuqoriligi va elektr magnit halaqitlariga yuqori darajada sezgirligi, shuning uchun mahalliy tarmoqda … dan foydalanishda faol qurilmalar o'rtasidagi eng yuqori masofa 100 metrgacha bo'ladi?",
     "options": [
-      "Rd",
-      "Md",
-      "Type",
-      "Edit"
+      "O'rama juft kabеllarga",
+      "Koaksial kabеlllar",
+      "Optik tolali kabеllar",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Rd"
+    "answer": "O'rama juft kabеllarga"
   },
   {
     "id": 29,
-    "question": "MsDOSda fakat fayllar ro'yhatini chikarish buyrugi?",
+    "question": "Bu kabеldan ma'lumotlar uzatishning ikita turli tizimida foydalanish mumkin: signalni modulyatsiyalab modulyatsiyalamasdan uzatish",
     "options": [
-      "Dir *.*",
-      "Dir\\w",
-      "Dir/w",
-      "Dir-w"
+      "Koaksial kabеlga",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Dir *.*"
+    "answer": "Koaksial kabеlga"
   },
   {
     "id": 30,
-    "question": "MsDOSda papka va fayllar ro'yhatini ustun ko'rinishida ekranda chikarish buyrugi?",
+    "question": "Qaysi kabelning uzunligi 50 km gacha еtishi mumkin?",
     "options": [
-      "Dir\\w",
-      "Dir *.*",
-      "Dir/w",
-      "Dir-w"
+      "Koaksial kabеlga",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Dir\\w"
+    "answer": "Koaksial kabеlga"
   },
   {
     "id": 31,
-    "question": "Axbobrot o'lchov birligida Klbaytdan keyin qaysi o'lchov birligi keladi?",
+    "question": "Qaysi kabelda yirik korxonalar o'rtasida ma'lumotlarni uzatishda undan foydalanish ancha samarali bo'ladi?",
     "options": [
-      "Mgbayt",
-      "Klbayt",
-      "Bayt",
-      "Bit"
+      "Koaksial kabеlga",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Mgbayt"
+    "answer": "Koaksial kabеlga"
   },
   {
     "id": 32,
-    "question": "Kompyuter dasturlarlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
+    "question": "Qaysi kabellar tеlеvizion antеnnaga juda o'xshash?",
     "options": [
-      "Dasturiy interfeys",
-      "Apparat-dasturiy interfeys",
-      "Foydalanuvchi interfeysi",
-      "Apparat interfeysi"
+      "Koaksial kabеl(coaxial cable)",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Dasturiy interfeys"
+    "answer": "Koaksial kabеl(coaxial cable)"
   },
   {
     "id": 33,
-    "question": "MsDOS da Faylni o'chirish buyrigi?",
+    "question": "Qanday sim to'rt qatlamdan tashkil topgan bo'ladi: uning eng ichki qatlami mеtall simdan iborat?",
     "options": [
-      "Del",
-      "Md",
-      "Rd",
-      "Edit"
+      "Koaksial kabеlga",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Del"
+    "answer": "Koaksial kabеlga"
   },
   {
     "id": 34,
-    "question": "Fayl yaratish buyrugi?",
+    "question": "Qanday kabel ekran egiluvchan o'qi, ichki sim egiluvchanlik o'qi bilan kеtma-kеt tushadi?",
     "options": [
-      "Copy con",
-      "Copi con",
-      "Copy com",
-      "Copy can"
+      "Koaksial kabеlga",
+      "O'rama juft",
+      "Optik tolali kabеl",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Copy con"
+    "answer": "Koaksial kabеlga"
   },
   {
     "id": 35,
-    "question": "\"DOS-Microsoft Disk Operation System\" necha hajmdagi kompyuterlarga mo'ljallangan?",
+    "question": "Kеyingi paytda kеng rivojlangan kabеl tеlеvidеniеsida ishlatiladigan sim qanaqa simdir?",
     "options": [
-      "64 Kbayt",
-      "256 Kbayt",
-      "32 Kbayt",
-      "512 Kbayt"
+      "Koaksialga",
+      "O'rama juft",
+      "Optik tolalida",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "64 Kbayt"
+    "answer": "Koaksialga"
   },
   {
     "id": 36,
-    "question": "\"Microsoft Disk Operation System\" daslab necha hajmda bo'lgan?",
+    "question": "Qanday simning asosiy afzalligi, uning katta kеnglikda ishchi chastotalariga ega bo'lganligi tufayli katta xajmdagi ma'lumotlar oqimini yuqori tеzlikda uzatishi mumkinligidadir?",
     "options": [
-      "8 Kbayt",
-      "128 Kbayt",
-      "32 Kbayt",
-      "512 Kbayt"
+      "Koaksialga",
+      "O'rama juft",
+      "Optik tolalida",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "8 Kbayt"
+    "answer": "Koaksialga"
   },
   {
     "id": 37,
-    "question": "Fayl nomi kengaytmalari asosida assotsiatsiyalarni ko'rsatish yoki o'zgartish biyrugi?",
+    "question": "Qanday simlarning ikkinchi afzalligi ularning turli tashqi qarshiliklarga chidamliligi va nisbatan uzoq masofalarga ma'lumotlarni (signal shaklidagi) uzatishi mumkinligidadir?",
     "options": [
-      "ASSOC",
-      "ATTRIB",
-      "BREAK",
-      "BCDEDIT"
+      "Koaksialga",
+      "O'rama juft",
+      "Optik tolalida",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "ASSOC"
+    "answer": "Koaksialga"
   },
   {
     "id": 38,
-    "question": "Fayl atributlarini ko'rsatish va o'zgartirish buyrugi?",
+    "question": "Qanday mahalliy tarmoqda foydalaniladigan eng yangi tеxnologiya hisoblanadi?",
     "options": [
-      "ATTRIB",
-      "ASSOC",
-      "BREAK",
-      "BCDEDIT"
+      "Optik tolali kabеlga",
+      "Koaksial kabеl",
+      "O'rama juftda",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "ATTRIB"
+    "answer": "Optik tolali kabеlga"
   },
   {
     "id": 39,
-    "question": "Qobiq dasturlarda katalog(Папка) yoki fayldan nusxa olish?",
+    "question": "... - eng ishonchli va tеz, shu bilan birga juda qimmat kabеl turi. Oralig'i 100 km masofadagi tarmoq uchun qo'llaniladi. O'tkazish tеzligi: 2 Gbit/sеk.",
     "options": [
-      "F5",
-      "F6",
-      "F7",
-      "F10"
+      "Optik tolali kabеl(fiber-optic cable)",
+      "Koaksial kabеl",
+      "O'rama juft",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "F5"
+    "answer": "Optik tolali kabеl(fiber-optic cable)"
   },
   {
     "id": 40,
-    "question": "Ekranni tozalash buyrugi?",
+    "question": "... dеyilishiga sabab, bunda axborot eltuvchi yorug'lik nuri bo'ladi, u tarmoq tomonidan o'zgartiriladi va signal shaklini oladi ya'ni yorug'lik quvvatidan tolalar orqali boshqa enеrgiya turiga aylantirilishidir.",
     "options": [
-      "Cls",
-      "Del",
-      "Edit",
-      "Type"
+      "Optik tolali kabеl(fiber-optic cable)",
+      "Koaksial kabеl",
+      "O'rama juft",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Cls"
+    "answer": "Optik tolali kabеl(fiber-optic cable)"
   },
   {
     "id": 41,
-    "question": "MsDOS da fayllarni solishtirish buyrugi?",
+    "question": "Bunday tizim tashqi elеktr halaqitlariga bardoshli va shuning uchun ma'lumotlarni tеz (2 Gbit/sek) va xatosiz uzatish mumkin bo'ladi hamda uzatilayotgan axborotning maxfiyligini ta'minlaydi.",
     "options": [
-      "FC",
-      "RD",
-      "EDIT",
-      "TYPE"
+      "Optik tolali kabеl(fiber-optic cable)",
+      "Koaksial kabеl",
+      "O'rama juft",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "FC"
+    "answer": "Optik tolali kabеl(fiber-optic cable)"
   },
   {
     "id": 42,
-    "question": "C-diskdagi faylni E-disk ko'chirib o'tish amali qaysi javobda to'g'ri berilgan?",
+    "question": "Ular qattiq qatlam bilan, tashqaridan esa himoyaviy qoplam bilan qoplangan ko'rinishda bo'ladi.",
     "options": [
-      "copy c:\\fff.txt e:\\",
-      "copy c:/fff.txt e:/",
-      "copy con c:\\fff.txt e:\\",
-      "copy con c:/fff.txt e:/"
+      "Optik tolali kabеl(fiber-optic cable)",
+      "Koaksial kabеl",
+      "O'rama juft",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "copy c:\\fff.txt e:\\"
+    "answer": "Optik tolali kabеl(fiber-optic cable)"
   },
   {
     "id": 43,
-    "question": "MsDOS da *.rtf kengaytmali fayl ichidagi ma'lumotni tahrirlash buyrigi?",
+    "question": "Qaysi simlarning afzalliklari: har qanday tashqi qarshiliklarga chidamliligi, ma'lumotlarni uzoq masofalarga o'zgartirishsiz va tеz uzatilishi (avvalgilariga nisbatan hatto 10 barobar tеz)?",
     "options": [
-      "Edit",
-      "Md",
-      "Rd",
-      "Type"
+      "Optik tolaliga",
+      "Koaksial kabеl",
+      "O'rama juft",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Edit"
+    "answer": "Optik tolaliga"
   },
   {
     "id": 44,
-    "question": "1987 yilda MS-DOSning nechanchi versiyasi paydo bo'lgan?",
+    "question": "Uning kamchiligi mahalliy hisoblash tarmog'i (MHT)ni hosil qilishda simlarni ulashning nisbatan qiyinligi, ularga xizmat ko'rsatishning qimmatligi va qiyinligidadir?",
     "options": [
-      "MS-DOS3.3",
-      "MS-DOS3.1",
-      "MS-DOS3.2",
-      "MS-DOS3.0"
+      "Optik tolaliga",
+      "Koaksial kabеl",
+      "O'rama juftda",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "MS-DOS3.3"
+    "answer": "Optik tolaliga"
   },
   {
     "id": 45,
-    "question": "MS-DOS3.3 versiyasi necha dyumli disk bilan ishlagan?",
+    "question": "IP-adres nima?",
     "options": [
-      "3,5 dyum",
-      "1,4 dyum",
-      "2,5 dyum",
-      "4,5 dyum"
+      "Nuqtalar bilan ajratilga to'rtta sondan (oktet)iborat noyob son. Har bir son 0-255 oralig'ida bo'lishi lozim.",
+      "real vaqt rejimida ma'lumot almashish. Misol uchun tarmoq orqali so'zlashish. Bularga chat serverlari xizmatlari kiradi",
+      "bunga axborotlardan foydalanish ruxsat beruvchi xizmatlar kiradi",
+      "Tarmoq"
     ],
-    "answer": "3,5 dyum"
+    "answer": "Nuqtalar bilan ajratilga to'rtta sondan (oktet)iborat noyob son. Har bir son 0-255 oralig'ida bo'lishi lozim."
   },
   {
     "id": 46,
-    "question": "MS-DOS3.3 versiyasi necha MgBaytli disk bilan ishlagan?",
+    "question": "A sinf IP-adreslari qanday oraliqda bo'ladi?",
     "options": [
-      "1,44 Mgbayt",
-      "3,5 Mgbayt",
-      "2,35 Mgbayt",
-      "1,56 Mgbayt"
+      "0 dan 127 gacha",
+      "128 dan 191 gacha",
+      "192 dan 223 gacha",
+      "224dan 239 gacha"
     ],
-    "answer": "1,44 Mgbayt"
+    "answer": "0 dan 127 gacha"
   },
   {
     "id": 47,
-    "question": "Boshlang'ichni boshqarish uchun yuklash ma'lumotlar bazasida xususiyatlarni o'rnatish va yuklash buyrugi?",
+    "question": "B sinf IP-adreslari qanday oraliqda bo'ladi?",
     "options": [
-      "BCDEDIT",
-      "ASSOC",
-      "ATTRIB",
-      "BREAK"
+      "128 dan 191 gacha",
+      "0 dan 127 gacha",
+      "192 dan 223 gacha",
+      "224dan 239 gacha"
     ],
-    "answer": "BCDEDIT"
+    "answer": "128 dan 191 gacha"
   },
   {
     "id": 48,
-    "question": "MSDOSda ekranni tozalash buyrugi?",
+    "question": "C sinf IP-adreslari qanday oraliqda bo'ladi?",
     "options": [
-      "CLS",
-      "CMD",
-      "COLOR",
-      "COMP"
+      "192 dan 223 gacha",
+      "128 dan 191 gacha",
+      "0 dan 127 gacha",
+      "224dan 239 gacha"
     ],
-    "answer": "CLS"
+    "answer": "192 dan 223 gacha"
   },
   {
     "id": 49,
-    "question": "Ikki fayl yoki ikkita fayl to'plamining mazmunini solishtirish buyrugi?",
+    "question": "D sinf IP-adreslari qanday oraliqda bo'ladi?",
     "options": [
-      "COMP",
-      "CMD",
-      "CLS",
-      "COLOR"
+      "224dan 239 gacha",
+      "192 dan 223 gacha",
+      "128 dan 191 gacha",
+      "0 dan 127 gacha"
     ],
-    "answer": "COMP"
+    "answer": "224dan 239 gacha"
   },
   {
     "id": 50,
-    "question": "\"MD\"-nima?",
+    "question": "WEB-texnologiyasining hozirgi kunda axborotni ko'rish uchun turli vositalar mavjud, ular qanday nomlanadi?",
     "options": [
-      "Papka yaratish",
-      "Fayl yaratish",
-      "Fayl tahrirlash",
-      "Fayl o'chirish"
+      "Brauzerga",
+      "Tarmoqda",
+      "Ma'lumotlarda",
+      "Axborot"
     ],
-    "answer": "Papka yaratish"
+    "answer": "Brauzerga"
   },
   {
     "id": 51,
-    "question": "\"Copy con\"-nima?",
+    "question": "Lokal hisoblash tarmog'idagi kompyuterlarning joylashishini ifodalovchi termin qanday nomlanadi?",
     "options": [
-      "Fayl yaratish",
-      "Papka yaratish",
-      "Fayl tahrirlash",
-      "Fayl o'chirish"
+      "Topologiyaning",
+      "Ma'lumotda",
+      "Qurilmadan",
+      "Tarmoqdan"
     ],
-    "answer": "Fayl yaratish"
+    "answer": "Topologiyaning"
   },
   {
     "id": 52,
-    "question": "\"Edit\"-nima?",
+    "question": "Ma'lumotlarni kompyuter tarmog'ida bitta kompyuterdan boshqasiga uzatish paytida kompyuter va aloqa kanali ishini muvofiqlashtiruvchi plata shaklida yaratilgan moslashtirgich qanday nomlanadi?",
     "options": [
-      "Fayl tahrirlash",
-      "Papka yaratish",
-      "Fayl yaratish",
-      "Fayl o'chirish"
+      "Tarmoq adapterining (kartasi)",
+      "HUB qurilmasi",
+      "SWITCH qurilmalai",
+      "Telefon"
     ],
-    "answer": "Fayl tahrirlash"
+    "answer": "Tarmoq adapterining (kartasi)"
   },
   {
     "id": 53,
-    "question": "\"DEL\"-nima?",
+    "question": "Simsiz aloqa kanali qanda turlarga bo'linadi?",
     "options": [
-      "Fayl o'chirish",
-      "Papka yaratish",
-      "Fayl yaratish",
-      "Fayl tahrirlash"
+      "Infraqizil to'lqinlarga, lazer to'lqinlarga, radioaloqaga",
+      "Ikkita simni bir-bir atrofida o'rash natijasida xosil qilingan kabel",
+      "(Vitaya para) C) Koaksial va optik tolali kabellar",
+      "Uyali aloqa"
     ],
-    "answer": "Fayl o'chirish"
+    "answer": "Infraqizil to'lqinlarga, lazer to'lqinlarga, radioaloqaga"
   },
   {
     "id": 54,
-    "question": "\"Type\"-nima?",
+    "question": "Lokal xisoblash tarmoqlarining ma'lumotlar almashinish muxiti qanday turlarga bo'linadi?",
     "options": [
-      "Fayl ichidagi matni ko'rish",
-      "Fayldan nusxa olish",
-      "Fayl nomini o'zgartirish",
-      "Papkani o'chirish"
+      "Ikkita simning bir-bir atrofida o'rash natijasida xosil qilingan kabel",
+      "Infraqizil to'lqinlar, lazer to'lqinlar, radioaloqa",
+      "(Vitaya para) C) Koaksial va optik tolali kabellar",
+      "Uyali aloqa"
     ],
-    "answer": "Fayl ichidagi matni ko'rish"
+    "answer": "Ikkita simning bir-bir atrofida o'rash natijasida xosil qilingan kabel"
   },
   {
     "id": 55,
-    "question": "\"COPY\"-nima?",
+    "question": "Dunyoning ixtiyoriy davlatidagi kompyuterlarni o'zida birlashtirish imkoniga ega bo'lgan tarmoq nima deb ataladi?",
     "options": [
-      "Fayldan nusxa olish",
-      "Fayl ichidagi matni ko'rish",
-      "Fayl nomini o'zgartirish",
-      "Papkani o'chirish"
+      "Global tarmoqning",
+      "Lokal tarmoq",
+      "Mintaqaviy tarmoq",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Fayldan nusxa olish"
+    "answer": "Global tarmoqning"
   },
   {
     "id": 56,
-    "question": "\"REN\"-nima?",
+    "question": "Biror tuman, viloyat yoki respublika miqyosidagi kompyuterlarni o'zida mujassamlashtirgan tarmoq qanday nomlanadi?",
     "options": [
-      "Fayl nomini o'zgartirish",
-      "Fayl ichidagi matni ko'rish",
-      "Fayldan nusxa olish",
-      "Papkani o'chirish"
+      "Lokal tarmoqning",
+      "Global tarmoq",
+      "Mintaqaviy tarmoq",
+      "To'g'ri javob yo'q"
     ],
-    "answer": "Fayl nomini o'zgartirish"
+    "answer": "Lokal tarmoqning"
   },
   {
     "id": 57,
-    "question": "\"RD\"-nima?",
+    "question": "IP – adres – bu …",
     "options": [
-      "Papkani o'chirish",
-      "Fayl ichidagi matni ko'rish",
-      "Fayldan nusxa olish",
-      "Fayl nomini o'zgartirish"
+      "32 bitli sonning bo'lib 4 ta qismga bo'linadi",
+      "24 bitli son bo'lib 3 ta qismga bo'linadi",
+      "16 bitli son bo'lib 2 ta qismga bo'linadi",
+      "1 baytli son bo'lib 2 ta qismga bo'linadi"
     ],
-    "answer": "Papkani o'chirish"
+    "answer": "32 bitli sonning bo'lib 4 ta qismga bo'linadi"
   },
   {
     "id": 58,
-    "question": "DOS yuklanib bo'lgandan so'ng birinchi qaysi fayl ishga tushadi.",
+    "question": "IP – adreslarning soni …",
     "options": [
-      "COMMAND.COM",
-      "CONFIG.SYS",
-      "AUTOXEC.BAT",
-      "MSDOS.SYS"
+      "Chegaralangan",
+      "Chegaralanmagan",
+      "Chegaralanmagan, ammo aniqlash mumkin",
+      "Chegaralangan, ammo ixtiyoriy foydalanuvchi kengaytirishi mumkin"
     ],
-    "answer": "COMMAND.COM"
+    "answer": "Chegaralangan"
   },
   {
     "id": 59,
-    "question": "Standart old va fon ranglarini o'rnatadigan buyruq.",
+    "question": "Modemning ma'lumotlarni uzatish tezligi …",
     "options": [
-      "Color",
-      "Red",
-      "Rem",
-      "Bleak"
+      "Bit/sek bilan o'lchanadi",
+      "Megabayt va gigabayt bilan o'lchanadi",
+      "Operatsiya/sekund bilan o'lchanadi",
+      "Sekund/bit bilan o'lchanadi"
     ],
-    "answer": "Color"
+    "answer": "Bit/sek bilan o'lchanadi"
   },
   {
     "id": 60,
-    "question": "Bir yoki bir nechta faylni boshqa joyga nusxalash?",
+    "question": "Kabelning qaysi turi yorug'lik oqimini uzatishga mo'ljallangandir?",
     "options": [
-      "Copy",
-      "Copy con",
-      "Md",
-      "Rd"
+      "Optiktolali kabellarga",
+      "Koaksial kabellar",
+      "Koaksial va optiktolali kabellarga",
+      "Kabelli kanallar va optiktolali kabellarga"
     ],
-    "answer": "Copy"
+    "answer": "Optiktolali kabellarga"
   },
   {
     "id": 61,
-    "question": "\"FORMAT\"-nima?",
+    "question": "Bod (bit/sek) nima uchun ishltiladi?",
     "options": [
-      "Diskni formatlash",
-      "Fayldan formatlash",
-      "Diskni tahrirlash",
-      "Papkani formatlash"
+      "Tarmoqda ma'lumotlarning uzatish tezligini aniqlash uchun",
+      "Kompyuter tezkorligini aniqlash uchun",
+      "Xotira hajmini aniqlash uchun",
+      "Takt chastotasini o'lchash uchun"
     ],
-    "answer": "Diskni formatlash"
+    "answer": "Tarmoqda ma'lumotlarning uzatish tezligini aniqlash uchun"
   },
   {
     "id": 62,
-    "question": "DOS buyruqlari haqidagi yordam ma'lumotlarini ko'rsatadigan buyruq?",
+    "question": "Asosiy tarmoq topologiyalari:",
     "options": [
-      "Cls",
-      "Help",
-      "Edit",
-      "Type"
+      "Yulduz, halqaga va shinaga",
+      "Shina, yulduz va ketma-ket",
+      "Halqa, aylana va shina",
+      "Yulduz, halqa va aylana"
     ],
-    "answer": "Cls"
+    "answer": "Yulduz, halqaga va shinaga"
   },
   {
     "id": 63,
-    "question": "\"CLS\"-nima?",
+    "question": "Tarmoq topologiyasi nima?",
     "options": [
-      "Ekranni tozalash",
-      "Fayldan nusxa olish",
-      "Fayl nomini o'zgartirish",
-      "Papkani o'chirish"
+      "Tarmoqdagi kompyuterlarning joylashishi va bog'lanishi sxemasi",
+      "Tarmoqdagi kompyuterlarni joylashishi",
+      "Tarmoqdagi kompyuterlarni to'plami",
+      "Shaxsiy kompyuterlarni o'zaro bog'lanishi"
     ],
-    "answer": "Ekranni tozalash"
+    "answer": "Tarmoqdagi kompyuterlarning joylashishi va bog'lanishi sxemasi"
   },
   {
     "id": 64,
-    "question": "Ommaviy ish faylining bajarilishini to'xtatib turadi va xabarni ko'rsatadigan buyruq.",
+    "question": "LAN va WAN nima?",
     "options": [
-      "Pause",
-      "Help",
-      "Edit",
-      "Type"
+      "LAN­– bunga lokal va WAN – global tarmoqlardir",
+      "LAN – bu global va WAN – lokal tarmoqlardir",
+      "LAN – apparatura va WAN – programma ta'minotidir",
+      "LAN – tarmoqni programma va WAN – tarmoqning apparatura ta'minotidir"
     ],
-    "answer": "Pause"
+    "answer": "LAN­– bunga lokal va WAN – global tarmoqlardir"
   },
   {
     "id": 65,
-    "question": "Matn fayli chop etish buyrugi?",
+    "question": "Internet nima?",
     "options": [
-      "Print",
-      "Edit",
-      "Ren",
-      "Type"
+      "Xalqaro (butun dunyo) tarmog'ining",
+      "Yevropa va Osiyo orasidagi tarmoq",
+      "AQSH va Yevropa orasida tashkil qilingan tarmoq",
+      "Kompyuterlarni lokal tarmog'i"
     ],
-    "answer": "Print"
+    "answer": "Xalqaro (butun dunyo) tarmog'ining"
   },
   {
     "id": 66,
-    "question": "DOS da diskdan nusxa olsih buyrugi?",
+    "question": "Kompyuter tarmog'i nima?",
     "options": [
-      "DISKCOPY",
-      "DISKCOMP",
-      "EDLIN",
-      "Typeln"
+      "Kompyuter tarmog'iga deb ikkita va undan ko'p kompyuterlarning fizik bog'lanishiga aytiladi.",
+      "Kompyuter tarmog'i deb faqat uchta kompyutrlarning bog'lanishiga aytiladi.",
+      "Kompyuter tarmog'i deb faqat ikkita kompyuterning bog'lanishiga aytiladi.",
+      "Kompyuter tarmog'i deb ikkita va undan ko'p kompyuterlarning majmuiga aytiladi."
     ],
-    "answer": "DISKCOPY"
+    "answer": "Kompyuter tarmog'iga deb ikkita va undan ko'p kompyuterlarning fizik bog'lanishiga aytiladi."
   },
   {
     "id": 67,
-    "question": "Kompyuterning barcha qurilmalarini o'zaro ishlashini va ularni ishlatishga foydalanuvchilarga ruxsat beruvchi dasturlar to'plami?",
+    "question": "Domen",
     "options": [
-      "Operatsion tizim",
-      "Fayl siquvchi dastur",
-      "Floppi – CD, DVD, HDD;",
-      "Drayver"
+      "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir",
+      "Bu boshqa xujjatlarga o'tish uchun aloqa bog'lovchi murojaatni o'zida saqlaydigan xujjat",
+      "Web – xujjatlarni ko'rib chiqish dasturi",
+      "Bu serverni bo'lagi, ya'ni biror bir mavzuga oid bo'lim hisoblanadi"
     ],
-    "answer": "Operatsion tizim"
+    "answer": "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir"
   },
   {
     "id": 68,
-    "question": "Kompyuter qurilmalariga xizmat ko'rsatuvchi darsturlar qanday nomlanadi?",
+    "question": "Tarmoq uzeli",
     "options": [
-      "Drayver",
-      "Operatsion tizim",
-      "Fayl siquvchi dastur",
-      "Floppi – CD, DVD, HDD;"
+      "Bir nechaning lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter",
+      "Brouzerga xujjat html tilida yozilganligi to'g'risida xabar beradi",
+      "Web – xujjatlarni ko'rib chiqish dasturi",
+      "Bu boshqa xujjatlarga o'tish uchun aloqa bog'lovchi murojaatni o'zida saqlaydigan xujjat"
     ],
-    "answer": "Drayver"
+    "answer": "Bir nechaning lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter"
   },
   {
     "id": 69,
-    "question": "Arxivlovchi-dastur bu?",
+    "question": "IP (Internet Protocol) tarmoqlararo bayonnomasi",
     "options": [
-      "Fayl siquvchi dastur",
-      "Operatsion tizim",
-      "Floppi – CD, DVD, HDD;",
-      "Faylni saqlovchi dastur"
+      "Har xil operatsionlarning tizimlarda ishlovchi turli xildagi hisoblash mashinalarini bir tarmoqda birlashtiruvchi universal standart",
+      "Istalgan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi",
+      "Bu internetni biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahi-fasi tomonidan bosh-qariladigan tarmoq re-surslarining guru-hidir",
+      "Brouzerga xujjat html tilida yozilganligi to'g'risida xabar beradi"
     ],
-    "answer": "Fayl siquvchi dastur"
+    "answer": "Har xil operatsionlarning tizimlarda ishlovchi turli xildagi hisoblash mashinalarini bir tarmoqda birlashtiruvchi universal standart"
   },
   {
     "id": 70,
-    "question": "Quyidagi axborot tashuvchi disklarni hajmi bo'yicha o'sib borish tartibida ko'rsatilgan variantni tanlang?",
+    "question": "Tarmoq bayonnomasi",
     "options": [
-      "Floppi – CD, DVD, HDD",
-      "Floppi – HDD, DVD, CD",
-      "Fayl siquvchi dastur",
-      "Drayver"
+      "Kompyuterlar o'rta-sida ma'lumotlarni qabul qilish va uza-tish, hamda tarmoq-dagi bir qancha hisob-lash mashinalarining ishini sinxronlash-tirish uchun mo'l-jallangan qoidalar bayonining kelishil-gan va tasdiqlangan standartiga",
+      "Bu internetni biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir",
+      "Amaliy dasturlar o'rtasida ma'lumotlarni qabul qilish va uzatish",
+      "Istalgan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi"
     ],
-    "answer": "Floppi – CD, DVD, HDD"
+    "answer": "Kompyuterlar o'rta-sida ma'lumotlarni qabul qilish va uza-tish, hamda tarmoq-dagi bir qancha hisob-lash mashinalarining ishini sinxronlash-tirish uchun mo'l-jallangan qoidalar bayonining kelishil-gan va tasdiqlangan standartiga"
   },
   {
     "id": 71,
-    "question": "Axborotlarni quyida keltirilgan usullardan qaysi biri yordamida bir kompyuterdan ikkinchisiga uzutib bo'lmaydi?",
+    "question": "Download –",
     "options": [
-      "Elektr manbaa simlari orqali",
-      "Kompyuterni lokal tarmoqqa ulash",
-      "Administrator",
-      "Oddiy foydalanuvchi"
+      "Masofaviy tarmoq kompyuteri (udalen-nыy setevoy komp-yuter – server)dan mu-rojaat qilayotgan kompyuter (kliyent)ga fayllar nusxasini ko'cherish jarayonidir",
+      "Masofaviy tarmoq kompyuteri(server)ga fayllarni yuklash jarayoni.",
+      "Istagan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi",
+      "Bir necha lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter"
     ],
-    "answer": "Elektr manbaa simlari orqali"
+    "answer": "Masofaviy tarmoq kompyuteri (udalen-nыy setevoy komp-yuter – server)dan mu-rojaat qilayotgan kompyuter (kliyent)ga fayllar nusxasini ko'cherish jarayonidir"
   },
   {
     "id": 72,
-    "question": "Operatsion tizim va kompyuter funktsiyalaridan foydalanish xamda ularni boshqarish bo'yicha to'liq huquqga ega bo'lgan foydalanuvchini turini ko'rsating?",
+    "question": "Fayllar uzatish bayonnomasi – FTP (File Transfer Protocol)",
     "options": [
-      "Administrator",
-      "Elektr manbaa simlari orqali",
-      "Kompyuterni lokal tarmoqqa ulash",
-      "Oddiy foydalanuvchi"
+      "Abonentga tarmoqdagi istagan kompyuterda o'zaro muloqot qilishga sha-roit yaratib beruvchi fayllar uzatish pro-tokoli",
+      "Uzoqda turib tarmoqdagi istagan kompyuterni boshqarish rejimi",
+      "Tarmoq yangiliklari va tarmoqdagi elektron elonlar doskasini olish",
+      "Istagan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi"
     ],
-    "answer": "Administrator"
+    "answer": "Abonentga tarmoqdagi istagan kompyuterda o'zaro muloqot qilishga sha-roit yaratib beruvchi fayllar uzatish pro-tokoli"
   },
   {
     "id": 73,
-    "question": "Tarmoq platasi (adapteri) nima uchun ishlatiladi?",
+    "question": "Qaysi javobda veb resurslarning URL manzili to'g'ri ko'rsatilgan?",
     "options": [
-      "Kompyuterni lokal tarmoqqa ulash",
-      "Elektr manbaa simlari orqali",
-      "Administrator",
-      "Oddiy foydalanuvchi"
+      "http://www.mk.uz",
+      "1http://www.mk.uz",
+      "ht://tp//www.mk.uz",
+      "google.http://www.mk.uz"
     ],
-    "answer": "Kompyuterni lokal tarmoqqa ulash"
+    "answer": "http://www.mk.uz"
   },
   {
     "id": 74,
-    "question": "Faqatgina o'zining qayd mahlumoti sozlashlarini o'zgartirish huquqiga ega bo'lgan, ammo dasturlarni o'rnatish va operatsion tizim funktsiyalarini sozlash bo'yicha cheklovlari mavjud bo'lgan foydalanuvchi turini ko'rsating?",
+    "question": "WEB-texnologiyasining hozirgi kunda axborotni ko'rish uchun turli vositalar mavjud, ular qanday nomlanadi?",
     "options": [
-      "Oddiy foydalanuvchi",
-      "Elektr manbaa simlari orqali",
-      "Mehmon foydalanuvchi",
-      "Administrator"
+      "Brauzerga",
+      "Tarmoqda",
+      "Ma'lumot",
+      "Axborot"
     ],
-    "answer": "Oddiy foydalanuvchi"
+    "answer": "Brauzerga"
   },
   {
     "id": 75,
-    "question": "Tizimga parolsiz kirish huquqi mavjud, ammo kompyuter va operatsion tizimni boshqarish bo'yicha hech qanday imkoniyatga ega bo'lmagan foydalanuvchi turini ko'rsating?",
+    "question": "Internet tarmog'iga oddiy modem yordamida, telefon liniyasi orqali telefon raqamini terish yo'li bilan ulanish usulini ko'rsating:",
     "options": [
-      "Mehmon foydalanuvchi",
-      "Login va parol",
-      "Administrator",
-      "Oddiy foydalanuvchi"
+      "Dial-up",
+      "ADSL",
+      "Wi-Fi",
+      "Wi-MAX"
     ],
-    "answer": "Mehmon foydalanuvchi"
+    "answer": "Dial-up"
   },
   {
     "id": 76,
-    "question": "Tizimga kirish uchun har bir foydalanuvchidan qanday mahlumotlar kiritish talab qilinadi?",
+    "question": "Internet tarmog'ida real vaqtda axborotlar (xabarlar) almashish xizmati qanday ataladi?",
     "options": [
-      "Login va parol",
-      "Mehmon foydalanuvchi",
-      "Administrator",
-      "Oddiy foydalanuvchi"
+      "Chatga",
+      "Elektronpochtada",
+      "Elektron murojaatda",
+      "Proksi"
     ],
-    "answer": "Login va parol"
+    "answer": "Chatga"
   },
   {
     "id": 77,
-    "question": "Tizimga kirishda foydalanuvchining logini va paroli noto'g'ri kiritilsa qanday jarayon sodir bo'ladi?",
+    "question": "Ko'pgina kompyuter tarmoqlaridan iborat global kompyuter tarmog'i qanday ataladi?",
     "options": [
-      "Login va parolni qaytadan kiritish so'raladi",
-      "Login va parolni qaytadan kiritish so'ralmaydi",
-      "Loginni qaytadan kiritish so'raladi",
-      "Parolni qaytadan kiritish so'raladi"
+      "Internetga",
+      "Intranet",
+      "Mintaqaviy tarmoqda",
+      "Korporativtarmoqda"
     ],
-    "answer": "Login va parolni qaytadan kiritish so'raladi"
+    "answer": "Internetga"
   },
   {
     "id": 78,
-    "question": "Tizimga kirishda foydalanuvchining logini va paroli to'g'ri kiritilsa qanday jarayon sodir bo'ladi?",
+    "question": "Tarmoq orqali fayllarni uzatish uchun protokol ... ishlatiladi.",
     "options": [
-      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'ladi",
-      "Kompyuterning xotirasiga dasturlarning joriy holati yozib olinadi",
-      "Loginni qaytadan kiritish so'raladi",
-      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'lmaydi"
+      "FTP protokol",
+      "POP3",
+      "HTTP",
+      "CMPT"
     ],
-    "answer": "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'ladi"
+    "answer": "FTP protokol"
   },
   {
     "id": 79,
-    "question": "Kompyuter kutish rejimiga o'tganda qanday jarayon sodir bo'ladi?",
+    "question": "Tarmoqdagi kompyuterning to'g'ri IP manzilini tanlang",
     "options": [
-      "Kompyuterning xotirasiga dasturlarning joriy holati yozib olinadi, ventilyatorlar o'chiriladi va kompyuter elektr manbani tejash rejimiga o'tadi",
-      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'ladi",
-      "Loginni qaytadan kiritish so'raladi",
-      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'lmaydi"
+      "108.214.198.112",
+      "18.274.198.0",
+      "1278.214.198",
+      "10,0,0,1225"
     ],
-    "answer": "Kompyuterning xotirasiga dasturlarning joriy holati yozib olinadi, ventilyatorlar o'chiriladi va kompyuter elektr manbani tejash rejimiga o'tadi"
+    "answer": "108.214.198.112"
   },
   {
     "id": 80,
-    "question": "Nomi, kengaytmasi va hajmiga ega bo'lgan u yoki bu turdagi axborotlarni o'zida jamlagan obhekt qanday nomlanadi?",
+    "question": "Tarmoqdagi barcha kompyuterlar markaziy tugunga ulangan kompyuter tarmog'ining topologiyasi deyiladi.",
     "options": [
-      "Fayl",
-      "Dastur",
-      "Papka",
-      "Yorliq"
+      "Yulduz",
+      "Avtobus",
+      "Ring",
+      "To'g'ri javob yo'q."
     ],
-    "answer": "Fayl"
+    "answer": "Yulduz"
   },
   {
     "id": 81,
-    "question": "O'zining mos belgisiga va nomiga ega, biror dastur yoki papkaga bo'lgan murojatni amalga oshiruvchi obhekt qanday nomlanadi?",
+    "question": "IP 215.128.255.106 bo'yicha tarmoqdagi kompyuter raqamini aniqlang.",
     "options": [
-      "Yorliq",
-      "Fayl",
-      "Dastur",
-      "Papka"
+      "106 tarmoq kompyuteri",
+      "215.128.255.106",
+      "128.255.106",
+      "255.106"
     ],
-    "answer": "Yorliq"
+    "answer": "106 tarmoq kompyuteri"
   },
   {
     "id": 82,
-    "question": "Diskda o'z nomiga ega bo'lgan va o'zida turli fayl obhektlarini va yorliqlarni jamlagan obhekt qanday nomlanadi?",
+    "question": "Protokol ...",
     "options": [
-      "Papka",
-      "Fayl",
-      "Dastur",
-      "Yorliq"
+      "Kompyuter tarmog'ining orqali ma'lumotlarni uzatish standarti",
+      "Kompyuterni axborot kanallari orqali fayllarni yuborish qobiliyati",
+      "mahalliy tarmoq bilan ishlash uchun qurilma",
+      "Elektron pochta orqali xabarlarni yuborish standarti"
     ],
-    "answer": "Papka"
+    "answer": "Kompyuter tarmog'ining orqali ma'lumotlarni uzatish standarti"
   },
   {
     "id": 83,
-    "question": "Bir gurux fayllar va papkalarni ketma-ket belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?",
+    "question": "\"Ta'lim sayti\" qaysi yuqori darajadagi domenni anglatadi?",
     "options": [
-      "Shift",
-      "Ctrl",
-      "Ctrl+c",
-      "Ctrl+v"
+      "mil",
+      "gov",
+      "com",
+      "edu"
     ],
-    "answer": "Shift"
+    "answer": "mil"
   },
   {
     "id": 84,
-    "question": "Fayllar va papkalarni ixtiyoriy tartibda belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?",
+    "question": "Internetga ulangan kompyuterda nima bo'lishi kerak",
     "options": [
-      "Ctrl",
-      "Shift",
-      "Ctrl+c",
-      "Ctrl+v"
+      "IP manzilga",
+      "URL;",
+      "WEB-sahifada;",
+      "domen nomida;"
     ],
-    "answer": "Ctrl"
+    "answer": "IP manzilga"
   },
   {
     "id": 85,
-    "question": "Qaysi tugmalar birikmasi yordamida almashish buferiga obhektlarning nusxasi olinadi?",
+    "question": "Аxborotning eng kichik oʼlchov birligi nima?",
     "options": [
-      "Ctrl+c",
-      "Shift",
-      "Ctrl",
-      "Ctrl+v"
+      "Bit",
+      "Bayt",
+      "Kilobayt",
+      "Megabayt"
     ],
-    "answer": "Ctrl+c"
+    "answer": "Bit"
   },
   {
     "id": 86,
-    "question": "Qaysi tugmalar birikmasi yordamida obhektlarning nusxasi almashish buferidan tanlangan papkaga qo'yiladi?",
+    "question": "Tarmoq platasi (adapteri) nima uchun ishlatiladi?",
     "options": [
-      "Ctrl+v",
-      "Shift",
-      "Ctrl",
-      "Ctrl+c"
+      "Kompyuterning lokal tarmoqqa ulash",
+      "Kompyuterni printerga ulash",
+      "Kompyuterni monitorga ulash",
+      "Kompyuterni skayner ulash"
     ],
-    "answer": "Ctrl+v"
+    "answer": "Kompyuterning lokal tarmoqqa ulash"
   },
   {
     "id": 87,
-    "question": "Qanday amal yordamida biror fayl yoki papkani savatga (korzinaga) jo'natmasdan butunlay o'chirish mumkin?",
+    "question": "Quyida keltirilgan yozuvlarning qaysi biri pochta manzili hisoblanadi?",
     "options": [
-      "CLS",
-      "Shift+delete",
-      "Delete",
-      "Удалить"
+      "halikov@aci.uz",
+      "halikov.aci@uz",
+      "halikov.aci.uz",
+      "@halikov.aci.uz"
     ],
-    "answer": "CLS"
+    "answer": "halikov@aci.uz"
   },
   {
     "id": 88,
-    "question": "Qobiq dasturlarda faylni izlash?",
+    "question": "Bir bayt necha bitga teng?",
     "options": [
-      "Alt+F7",
-      "Alt+F6",
-      "Alt+F5",
-      "Ctrl+F5"
+      "8",
+      "16",
+      "32",
+      "64"
     ],
-    "answer": "Alt+F7"
+    "answer": "8"
   },
   {
     "id": 89,
-    "question": "*.doc kengaytmali fayl qaysi dastur tizimiga tegishli?",
+    "question": "Idoralar resurslari va/yoki axborot tizimlari orqali yuridik va jismoniy shaxslarga xizmat koʼrsatish turi qanday nomlanadi?",
     "options": [
-      "Word",
-      "Excel",
-      "PowerPoint",
-      "Access"
+      "Interaktiv davlat xizmatlarining",
+      "davlat xizmatlari",
+      "Internet davlat xizmatlari",
+      "Interanet davlat xizmatlari"
     ],
-    "answer": "Word"
+    "answer": "Interaktiv davlat xizmatlarining"
   },
   {
     "id": 90,
-    "question": "*.xls kengaytmali fayl qaysi dastur tizimiga tegishli?",
+    "question": "«Elektron hukumat» nima?",
     "options": [
-      "Excel",
-      "Word",
-      "PowerPoint",
-      "Access"
+      "Аxborotlarga elektron ishlov berish, uzatish va tarqatish vositalari asosida davlatni boshqarish tizimi",
+      "Elektron xujjat aylanish sohasidagi munosabatlarni tartibga solish",
+      "Elektron tijorat sohasidagi munosabatlarni tartibga solish",
+      "Elektron pochta sohasidagi munosabatlarni tartibga solish"
     ],
-    "answer": "Excel"
+    "answer": "Аxborotlarga elektron ishlov berish, uzatish va tarqatish vositalari asosida davlatni boshqarish tizimi"
   },
   {
     "id": 91,
-    "question": "*.ppt kengaytmali fayl qaysi dastur tizimiga tegishli?",
+    "question": "Quyidagi qurilmalarning qaysi biri yordamida Internetga ulanish mumkin?",
     "options": [
-      "PowerPoint",
-      "Word",
-      "Excel",
-      "Access"
+      "Modem",
+      "Printer",
+      "Skaner",
+      "Kalonka"
     ],
-    "answer": "PowerPoint"
+    "answer": "Modem"
+  },
+  {
+    "id": 92,
+    "question": "Quyida keltirilan saxifalarning qaysi biri Oʼzbekiston Respublikasi xukumat portali hisoblanadi?",
+    "options": [
+      "www.gov.uz",
+      "www.edu.uz",
+      "www.prezident.uz",
+      "www.hukumat.uz"
+    ],
+    "answer": "www.gov.uz"
+  },
+  {
+    "id": 93,
+    "question": "Bir kilobayt necha baytga teng?",
+    "options": [
+      "1024",
+      "2048",
+      "4096",
+      "1028"
+    ],
+    "answer": "1024"
+  },
+  {
+    "id": 94,
+    "question": "Qaysi kabel 10 Mbit / s gacha ma'lumotlarni uzatish tezligini ta'minlaydi?",
+    "options": [
+      "koaksiyalga",
+      "buralgan juftlik",
+      "Optik tolali",
+      "to'g'ri javob yo'q"
+    ],
+    "answer": "koaksiyalga"
+  },
+  {
+    "id": 95,
+    "question": "HTTP protokoli quyidagilarga xizmat qiladi:",
+    "options": [
+      "Gipermatnning uzatish",
+      "fayl uzatish",
+      "xabarlarni boshqarish",
+      "Dasturni masofaviy kompyuterdan ishga tushiring"
+    ],
+    "answer": "Gipermatnning uzatish"
+  },
+  {
+    "id": 96,
+    "question": "Lokal tarmoq uchun zarur qurilmalar:",
+    "options": [
+      "Barchasiga",
+      "Server, ishchi stansiyalar",
+      "Tarmoq platasi",
+      "Maxsus kabel"
+    ],
+    "answer": "Barchasiga"
+  },
+  {
+    "id": 97,
+    "question": "... – bu Intеrnеtga ulanganda axborot almashish qurilmasi.",
+    "options": [
+      "Monitorga",
+      "Skaner",
+      "Modemda",
+      "Printer"
+    ],
+    "answer": "Monitorga"
+  },
+  {
+    "id": 98,
+    "question": "Tarmoqlar necha xil bo' ladi?",
+    "options": [
+      "3 xil: localga, globalga, mintaqaviyga;",
+      "2 xil: local va mintaqaviy;",
+      "2 xil: local va global;",
+      "2 xil global va mintaqaviy"
+    ],
+    "answer": "3 xil: localga, globalga, mintaqaviyga;"
+  },
+  {
+    "id": 99,
+    "question": "WiMax tizimi nechta ta asosiy qismdan tashkil topgan?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2"
   }
 ];

@@ -1,2159 +1,960 @@
-// Milliy qonunchilik testlari
+// Operatsion tizimlar
 const test4Data = [
   {
     "id": 1,
-    "question": "Quyidagilar ichidan eng  katta   axborot  o’lchov  birligini  ko’rsating.",
+    "question": "Inson bilan hisoblash mashinasi orasidagi muloqotini ta'minlash qanday dastur deyiladi?",
     "options": [
-      "Gigabayt",
-      "Bit",
-      "Bayt",
-      "Megabayt"
+      "Operatsion tizimlarning",
+      "Qobiq dasturlarda",
+      "Dasturlash tizimlarda",
+      "Texnik tizimlarda"
     ],
-    "answer": "Gigabayt"
+    "answer": "Operatsion tizimlarning"
   },
   {
     "id": 2,
-    "question": "Printer  bu",
+    "question": "BIOS dasturini qaysi firma ishlab chiqargan?",
     "options": [
-      "Chiqarish   qurilmasi",
-      "Ma’lumotni  yozish  qurilmasi",
-      "Ma’lumotni kiritish    qurilmasi",
-      "Ma’lumotni o’qish   qurilmasi"
+      "Americon Megetrands (AMI)",
+      "Germaiya Megetrands (GMI)",
+      "Singapur Megetrinds (SMI)",
+      "Yaponiya Megatrends (YMI)"
     ],
-    "answer": "Chiqarish   qurilmasi"
+    "answer": "Americon Megetrands (AMI)"
   },
   {
     "id": 3,
-    "question": "Vinchester   bu---",
+    "question": "Kompyuterning turli texnik qismlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
     "options": [
-      "Qattiq  magnitli  disklarda  axborot saqlovchi qurilma",
-      "Egiluvchan  disklarda  ma’lumotlarni   saqlovchi  qurilma",
-      "Disketa axborot saqlovchi qurilmalar",
-      "Fleshka  axborot saqlovchi qurilmalar"
+      "Apparatning interfeysi",
+      "Apparat-dasturiy interfeys",
+      "Foydalanuvchi interfeysi",
+      "Dasturiy interfeys"
     ],
-    "answer": "Qattiq  magnitli  disklarda  axborot saqlovchi qurilma"
+    "answer": "Apparatning interfeysi"
   },
   {
     "id": 4,
-    "question": "Atrof  qurilmalariga qaysi  qurilmalar  kiradi.",
+    "question": "RAM(Random Access Memory) qanday xotira?",
     "options": [
-      "skaner, printer",
-      "monitor, klaviatura",
-      "monitor, disk  yurituvchi",
-      "klaviatura, monitor"
+      "Tezkor xotiraga",
+      "Tashki xotira",
+      "Kesh xotirada",
+      "Vinchester xotira"
     ],
-    "answer": "skaner, printer"
+    "answer": "Tezkor xotiraga"
   },
   {
     "id": 5,
-    "question": "Skaner   yordamida  qanday axborotlarni  kiritish  mumkin?",
+    "question": "Flesh(ingl. flash)ka qanday xotira?",
     "options": [
-      "matn, rasm, slayd, grafik, chizma ko’rinishida  ifodalangan  tasvirlarni",
-      "Faqat matnli  ma’lumotlar ifodalangan  tasvirlarni qabul qilish uchun ishlatiladi",
-      "Audio  ma’lumotlarni o’z ichiga olgan axborotlarni kiritiladi",
-      "Video  ma’lumotlar ifodalangan axborotlarni kiritiladi"
+      "Tashki xotiraga",
+      "Vinchester",
+      "Kesh xotira",
+      "Operatv xotira"
     ],
-    "answer": "matn, rasm, slayd, grafik, chizma ko’rinishida  ifodalangan  tasvirlarni"
+    "answer": "Tashki xotiraga"
   },
   {
     "id": 6,
-    "question": "Fayl    nima?",
+    "question": "MsDOS da *.txt kengaytmali fayl ichidagi ma'lumotni ko'rish buyrig’i?",
     "options": [
-      "Dasturlar, hujjatlar, ma’lumotlar  ketma-ketligining  xotirada  biror  nom  bilan  saqlanishi",
-      "Ma’lumotlar, xujjatlar , operatsion tizimlar  turlari xotirada  biror  nom  bilan  saqlanishiga",
-      "Disk  nomi xotirada  biror  nom  bilan  saqlanishi",
-      "Kompyuter  qurilmasi xotirada  biror  nom  bilan  saqlanishi"
+      "Type faylning",
+      "Md fayldan",
+      "Rd faylni",
+      "Edit fayl"
     ],
-    "answer": "Dasturlar, hujjatlar, ma’lumotlar  ketma-ketligining  xotirada  biror  nom  bilan  saqlanishi"
+    "answer": "Type faylning"
   },
   {
     "id": 7,
-    "question": "WINDOWS so’zining ma’nosini ayting",
+    "question": "MsDOS da Papka(katalog) va fayllar ro'yhatini ekranga chikarish buyrugi?",
     "options": [
-      "Oynalar , lavxalar",
-      "Dasturlar,  jildlar",
-      "Asboblar, fayllar",
-      "Diskli  operatsion  sistema"
+      "Dir",
+      "Md",
+      "Rd",
+      "Type"
     ],
-    "answer": "Oynalar , lavxalar"
+    "answer": "Dir"
   },
   {
     "id": 8,
-    "question": "Microsoft Excel – bu:",
+    "question": "MS DOS dastlab necha Kbayt xotiraga ega bo'lgan kompyuterlarga mo'ljallangan?",
     "options": [
-      "elektron jadvallar bilan ishlash dasturi",
-      "matn muxarriri bilan ishlash dasturi",
-      "ma’lumotlar bazasi bilan ishlash dasturi",
-      "elektron pochta bilan ishlash dasturi"
+      "64 Kbayt",
+      "256 Kbayt",
+      "128 Kbayt",
+      "512 Kbayt"
     ],
-    "answer": "elektron jadvallar bilan ishlash dasturi"
+    "answer": "64 Kbayt"
   },
   {
     "id": 9,
-    "question": "Microsoft Excel dasturi yordamida yaratiladigan hujjatlar qanday ataladi?",
+    "question": "MS-DOS operatsion tizimida fayl yaratish buyrugi?",
     "options": [
-      "Ish kitobi",
-      "Hisobot",
-      "Sayt",
-      "Taqdimot"
+      "Copy con",
+      "Md",
+      "Copy com",
+      "Rd"
     ],
-    "answer": "Ish kitobi"
+    "answer": "Copy con"
   },
   {
     "id": 10,
-    "question": "EXCEL  dasturidagi asоsiy menyu nimaga xizmat qiladi?",
+    "question": "Operatsion sistema nechta resursga ega?",
     "options": [
-      "EXCEL dasturining ko’pgina bu’yruqlarini bajarish uchun",
-      "WORD dasturida ishlash uchun qulayliklarni berish  uchun",
-      "Jadvalni tuzish va tahrirlash uchun.",
-      "Menyu bilan ishlash uchun"
+      "2 ta",
+      "3 ta",
+      "4 ta",
+      "5 ta"
     ],
-    "answer": "EXCEL dasturining ko’pgina bu’yruqlarini bajarish uchun"
+    "answer": "2 ta"
   },
   {
     "id": 11,
-    "question": "EXCEL dasturining ish maydоnida ustunlar qanday belgilangan?",
+    "question": "Total commander dasturida katalog(Папка) yaratish tugmachasi?",
     "options": [
-      "Harflar bilan",
-      "Raqamlar bilan",
-      "Rasmlar bilan",
-      "Belgilar bilan"
+      "F7",
+      "F9",
+      "F12",
+      "F10"
     ],
-    "answer": "Harflar bilan"
+    "answer": "F7"
   },
   {
     "id": 12,
-    "question": "Elektrоn jadvalga yangi varaq Excel 2010 da qanday qo’shiladi?",
+    "question": "Total commander dasturida katalog yoki faylni nusxasini ko'chirib(Copy) olish tugmachasi?",
     "options": [
-      "«Glavnaya»  menyusida",
-      "«Vstavka» menyusi yordamida",
-      "«Dizayn» menyusi yordamida",
-      "«Vid»menyusida"
+      "F5",
+      "F6",
+      "F7",
+      "F10"
     ],
-    "answer": "«Glavnaya»  menyusida"
+    "answer": "F5"
   },
   {
     "id": 13,
-    "question": "Kompyuter – bu ...",
+    "question": "Total commander dasturida katalog yoki faylni nusxasini o'chirish(Удаление) tugmachasi?",
     "options": [
-      "axborotlar bilan ishlovchi ko’p funksional elektron qurilma",
-      "hisob ishlarini bajaruvchi qurilma",
-      "barcha turdagi axborotlarni saqlash va qayta ishlash qurilmasi",
-      "matnlar bilan ishlovchi qurilma"
+      "F8",
+      "F9",
+      "F11",
+      "F10"
     ],
-    "answer": "axborotlar bilan ishlovchi ko’p funksional elektron qurilma"
+    "answer": "F8"
   },
   {
     "id": 14,
-    "question": "Kompyuterning asosiy qurilmalarining  to’liq  ro’yxatini ko’rsating",
+    "question": "Windows commander dasturida faylni nusxasini arhivlab ko'chirib(Copy) olish tugmachasi?",
     "options": [
-      "monitor, klaviatura, sistema blok",
-      "monitor, qattiq disk, chop etish qurilmasi",
-      "skaner, sichqoncha, monitor, chop etish qurilmasi",
-      "sichqoncha, tezkor xotira, flesh"
+      "Alt+F5",
+      "Alt+F6",
+      "Alt+F7",
+      "Alt+F8"
     ],
-    "answer": "monitor, klaviatura, sistema blok"
+    "answer": "Alt+F5"
   },
   {
     "id": 15,
-    "question": "EXM ning I-avlodga kiritilgan asosiy element…",
+    "question": "Qobiq dasturlarda matnli faylni tahrirlash(Edit) tugmachasi?",
     "options": [
-      "Elektron lampa",
-      "Tranzistor",
-      "Integral sxema",
-      "Katta integral sxema"
+      "F4",
+      "F9",
+      "F7",
+      "F5"
     ],
-    "answer": "Elektron lampa"
+    "answer": "F4"
   },
   {
     "id": 16,
-    "question": "Kompyuterning ishlash tezligi birinchi navbatda nimaga bog’liq?",
+    "question": "Qobiq dasturlarda matnli faylni ichidagi(type) ma'lumotni ko'rish tugmachasi?",
     "options": [
-      "protsessor chastotasiga",
-      "elektr toki kuchlanishiga",
-      "monitorning o’chamiga",
-      "vinchester hajmiga"
+      "F3",
+      "F7",
+      "F5",
+      "F4"
     ],
-    "answer": "protsessor chastotasiga"
+    "answer": "F3"
   },
   {
     "id": 17,
-    "question": "Microsoft Excel dasturida yangi hujjat yaratilganda, odatda avtomatik ravishda dastur tomonidan unga qanday nom beriladi",
+    "question": "Apparat qismlari va dasturlar orasidagi o'zaro bog'lanishi nima deb ataladi?",
     "options": [
-      "Kniga1, Kniga2, ...",
-      "Dokument1, Dokument2, …",
-      "Excel1, Excel2 …",
-      "Prezentatsiya1, Prezentatsiya2, …"
+      "Apparat-dasturiyning interfeys",
+      "Dasturiy interfeysdan",
+      "Foydalanuvchi interfeysida",
+      "Apparat interfeysi"
     ],
-    "answer": "Kniga1, Kniga2, ..."
+    "answer": "Apparat-dasturiyning interfeys"
   },
   {
     "id": 18,
-    "question": "Elektron jadval yacheykalariga qanday turdagi ma’lumotlarni kiritish mumkin?",
+    "question": "ROM(Read Only Memory qanday xotira?",
     "options": [
-      "Matnli, Sonli va Formulali",
-      "Faqat Matnli ma’lumotlarni",
-      "Aniq formulalar",
-      "Sonli ma’lumotlar"
+      "Doimiy xotiraga",
+      "Tashki xotira",
+      "Vinchester xotirasida",
+      "Kesh xotira"
     ],
-    "answer": "Matnli, Sonli va Formulali"
+    "answer": "Doimiy xotiraga"
   },
   {
     "id": 19,
-    "question": "Formulali yacheykalar qanday belgi bilan boshlanadi?",
+    "question": "MsDOS da D-diskdagi faylni C-disk kochirib o'tish amali qaysi javobda to'g'ri yozilgan?",
     "options": [
-      "«=» belgisidan va «+» belgisidan",
-      "«*» belgisidan va «-» belgisidan",
-      "«!» belgisidan va «/» belgisidan",
-      "«-» belgisidan va «*» belgisidan"
+      "Copy con d:\\fff.txt c:\\",
+      "Copy d:/fff.txt c:/",
+      "Copy d:\\fff.txt c:\\",
+      "Copy con d:/fff.txt c:/"
     ],
-    "answer": "«=» belgisidan va «+» belgisidan"
+    "answer": "Copy con d:\\fff.txt c:\\"
   },
   {
     "id": 20,
-    "question": "EXCEL 2010 dasturi fayllarining kengaytmasi?",
+    "question": "MsDOS da *.txt kengaytmali fayl ichidagi ma'lumotni tahrirlash buyrigi?",
     "options": [
-      ".xlsx",
-      ".docx",
-      ".ebx",
-      ".xls"
+      "Edit",
+      "Md",
+      "Rd",
+      "Type"
     ],
-    "answer": ".xlsx"
+    "answer": "Edit"
   },
   {
     "id": 21,
-    "question": "Yacheyka bu ... .",
+    "question": "MS-DOS3.3 versiyasi nechanchi yilda paydo bo'lgan?",
     "options": [
-      "Jadvaldagi manzili ko’rsatiladigan qator va ustun kesishgan joy",
-      "Jadvaldagi  birinchi va ikinchi qatorlar oralig’ida joylashgan elemenlardir",
-      "Jadvaldagi  ustunlar oralig’ida joylashgan elemenlardir",
-      "Jadvaldagi  qator  kesishmasi oralig’ida joylashgan elementdir"
+      "1987",
+      "1989",
+      "1991",
+      "1995"
     ],
-    "answer": "Jadvaldagi manzili ko’rsatiladigan qator va ustun kesishgan joy"
+    "answer": "1987"
   },
   {
     "id": 22,
-    "question": "L7 deb nomlangan yacheyka manzilini izoh qiling.",
+    "question": "\"Microsoft Disk Operation System\" nechanchi yilda paydo bo'lgan?",
     "options": [
-      "L- ustun va 7-qator kesishmasida joylashgan yacheyka",
-      "7 ustun va  L -qator kesishmasida joylashgan yacheyka",
-      "L ustun va 6-qator kesishmasida joylashgan yacheyka",
-      "L qator va 7-ustun kesishmasida joylashgan yacheyka"
+      "1981",
+      "1987",
+      "1989",
+      "1985"
     ],
-    "answer": "L- ustun va 7-qator kesishmasida joylashgan yacheyka"
+    "answer": "1981"
   },
   {
     "id": 23,
-    "question": "Excelda SRZNACH(A5:A50) funksiyasi nimani hisoblaydi?",
+    "question": "Papka bilan Fayl qanday farqlanadi?",
     "options": [
-      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning o’rtacha  qiymatini hisoblaydi",
-      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning  ko’paytmasini hisoblaydi.",
-      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlardan eng kattasini tanlaydi.",
-      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning  yig’indisini hisoblaydi"
+      "Papkaning kengaytma yo'q, Faylda kengaytma bor",
+      "Papkada *.txt kengatma bor, Faylda kengaytma yo'q",
+      "Papkada kengaytma bor, Faylda kengaytma yo'q",
+      "Papkani formati bor, Faylni formati yo'q"
     ],
-    "answer": "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning o’rtacha  qiymatini hisoblaydi"
+    "answer": "Papkaning kengaytma yo'q, Faylda kengaytma bor"
   },
   {
     "id": 24,
-    "question": "Excel 2010 da qaysi bo'limda shrift tanlanadi?",
+    "question": "Kompyuterning asosiy texnik qismlari va qo'shimcha (atrof) qurilmalari qanday ta'minot?",
     "options": [
-      "\"Glavnaya\"-\"Shrift\"",
-      "\"Dannie\"-\"Chislo\"",
-      "\"Glavnaya\"-\"Stil\"",
-      "\"Fayl\"-\"Shrift\""
+      "Apparat ta'minotining",
+      "Foydalanuvchi ta'minoti",
+      "Dasturiy ta'minoti",
+      "Tizimli ta'minoti"
     ],
-    "answer": "\"Glavnaya\"-\"Shrift\""
+    "answer": "Apparat ta'minotining"
   },
   {
     "id": 25,
-    "question": "Excel dasturida darajaga ko’tarish amal belgisini ko’rsating?",
+    "question": "Insonning dastur bilan va dasturni inson bilan o'zaro muloqoti qanday interfeys deyiladi?",
     "options": [
-      "^",
-      "#",
-      "*",
-      "+"
+      "Foydalanuvchi interfeysining",
+      "Dasturiy interfeysi",
+      "Apparat interfeysi",
+      "Tizimli interfeysi"
     ],
-    "answer": "^"
+    "answer": "Foydalanuvchi interfeysining"
   },
   {
     "id": 26,
-    "question": "Microsoft Excel dasturida xujjatni saqlash qaysi menyu amallari orqali bajariladi",
+    "question": "Kompyuter dasturlarlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
     "options": [
-      "Fayl menyusidan  Soxranit buyrug’i tanlanadi.",
-      "Fayl menyusidan  Sozdat  buyrug’ini tanlanadi",
-      "Fayl menyusidan  Pechat  buyrug’i tanlanadi",
-      "Vid menyusidan   Sozdat  buyrug’i tanlanadi"
+      "Dasturiy interfeysga",
+      "Apparat-dasturiy interfeys",
+      "Foydalanuvchi interfeysi",
+      "Apparat interfeysi"
     ],
-    "answer": "Fayl menyusidan  Soxranit buyrug’i tanlanadi."
+    "answer": "Dasturiy interfeysga"
   },
   {
     "id": 27,
-    "question": "Excelda formulalar satrida nima ifodalanadi?",
+    "question": "Hozirgi zamon tezkor xotirasi nomi?",
     "options": [
-      "Joriy yacheykadagi ma'lumotlar yoki formula",
-      "Yacheyka nomi yoki manzili (adresi) ni ifodalanishi",
-      "Formula",
-      "Fayl nomi"
+      "DDR3",
+      "DDP3",
+      "DDL3",
+      "DDH3"
     ],
-    "answer": "Joriy yacheykadagi ma'lumotlar yoki formula"
+    "answer": "DDR3"
   },
   {
     "id": 28,
-    "question": "Excelda yacheyka manzili(adresi)dagi $ belgi nimani bildiradi?",
+    "question": "MsDOS da katologni o'chirish buyrigi?",
     "options": [
-      "absolyut manzilni ifodalaydi",
-      "nisbiy manzilni ifodalaydi",
-      "pul birligini ifodalaydi",
-      "Statistik ma’lumotlarni ifodalaydi"
+      "Rd",
+      "Md",
+      "Type",
+      "Edit"
     ],
-    "answer": "absolyut manzilni ifodalaydi"
+    "answer": "Rd"
   },
   {
     "id": 29,
-    "question": "Yacheyka ichida yozilgan  =AD2015+BB140  ifoda nimani bildiradi?",
+    "question": "MsDOSda fakat fayllar ro'yhatini chikarish buyrugi?",
     "options": [
-      "AD2015 va BB140 manzilli yacheykalarda joylashgan qiymatlar yigindisini formulasi",
-      "AD2015 va BB140 manzillardagi yacheykalar ko’paytmani ifodalovchi formulani",
-      "AD2015 va BB140 manzillardagi yacheykalarda joylashgan qiymatlarni ifodalovchi formulani",
-      "AD2015 va BB140 manzillardagi yacheykalarga murojaatni ifodalovchi formulani"
+      "Dir *.*",
+      "Dir\\w",
+      "Dir/w",
+      "Dir-w"
     ],
-    "answer": "AD2015 va BB140 manzilli yacheykalarda joylashgan qiymatlar yigindisini formulasi"
+    "answer": "Dir *.*"
   },
   {
     "id": 30,
-    "question": "Noto'g'ri manzilli javobni toping.",
+    "question": "MsDOSda papka va fayllar ro'yhatini ustun ko'rinishida ekranda chikarish buyrugi?",
     "options": [
-      "2K",
-      "$L2",
-      "M$10",
-      "S"
+      "Dir\\w",
+      "Dir *.*",
+      "Dir/w",
+      "Dir-w"
     ],
-    "answer": "2K"
+    "answer": "Dir\\w"
   },
   {
     "id": 31,
-    "question": "Ustun kengligini qanday qilib, tez o’zgartirish mumkin?",
+    "question": "Axbobrot o'lchov birligida Klbaytdan keyin qaysi o'lchov birligi keladi?",
     "options": [
-      "Ustun o’ng chegarasini  cho’zish оrqali",
-      "Ctrl + X klavishini bоsish оrqali",
-      "Yacheykani ajratib оlib, Ctrl + V klavishlarni bоsish оrqali",
-      "Ustun chegarasida sichqoncha chap tugmasi ikki marta bosish оrqali"
+      "Mgbayt birlining",
+      "Klbayt birligini",
+      "Bayt birligini",
+      "Bit birligi"
     ],
-    "answer": "Ustun o’ng chegarasini  cho’zish оrqali"
+    "answer": "Mgbayt birlining"
   },
   {
     "id": 32,
-    "question": "Qatоrni balandligini qanday qilib, tez o’zgartirish mumkin?",
+    "question": "Kompyuter dasturlarlari orasidagi o'zaro bog'lanishi nima deb ataladi?",
     "options": [
-      "Qatоr nоmeri tagidagi quyi chegarani  cho’zish  оrqali",
-      "Qatоrni ajratib оlib, F10 va F5 klavishlarini bоsish bilan amalga oshiriladi.",
-      "Qatоrni ajratib оlibF4 klavishlarini tanlash orqali  amalga oshiriladi.",
-      "Qatоr va ustun chegarani cho’zish оrqali"
+      "Dasturiy interfeysga",
+      "Apparat-dasturiy interfeys",
+      "Foydalanuvchi interfeysi",
+      "Apparat interfeysi"
     ],
-    "answer": "Qatоr nоmeri tagidagi quyi chegarani  cho’zish  оrqali"
+    "answer": "Dasturiy interfeysga"
   },
   {
     "id": 33,
-    "question": "Yacheykani absоlyt manzili qanday belgilanadi?",
+    "question": "MsDOS da Faylni o'chirish buyrigi?",
     "options": [
-      "Yacheyka manzilidagi harf va son оldiga $ belgisi qo’yiladi",
-      "Manzilni оldiga hech qanday simvоl qo’yilmaydi",
-      "Yacheykani manzilini ko’rsatishdan оldin # belgisi qo’yiladi",
-      "Yacheykani manzilini ko’rsatishdan оldin ! belgisi qo’yiladi"
+      "Del",
+      "Md",
+      "Rd",
+      "Edit"
     ],
-    "answer": "Yacheyka manzilidagi harf va son оldiga $ belgisi qo’yiladi"
+    "answer": "Del"
   },
   {
     "id": 34,
-    "question": "Excel dasturi xujjatni  saqlash usuli.",
+    "question": "Fayl yaratish buyrugi?",
     "options": [
-      "Ctrl + S",
-      "Ctrl+ X",
-      "Ctrl + P",
-      "Alt+F5"
+      "Copy con",
+      "Copi con",
+      "Copy com",
+      "Copy can"
     ],
-    "answer": "Ctrl + S"
+    "answer": "Copy con"
   },
   {
     "id": 35,
-    "question": "Juda katta  sоnlar qanday fоrmatda beriladi?",
+    "question": "\"DOS-Microsoft Disk Operation System\" necha hajmdagi kompyuterlarga mo'ljallangan?",
     "options": [
-      "Ekspоnentsial",
-      "Umumiy",
-      "Pullik",
-      "Finans"
+      "64 Kbayt",
+      "256 Kbayt",
+      "128 Kbayt",
+      "512 Kbayt"
     ],
-    "answer": "Ekspоnentsial"
+    "answer": "64 Kbayt"
   },
   {
     "id": 36,
-    "question": "Excelda  formulasini aniqlang",
+    "question": "\"Microsoft Disk Operation System\" daslab necha hajmda bo'lgan?",
     "options": [
-      "exp(a)",
-      "x*a",
-      "sin(a)",
-      "cos(a)"
+      "8 Kbayt",
+      "128 Kbayt",
+      "32 Kbayt",
+      "512 Kbayt"
     ],
-    "answer": "exp(a)"
+    "answer": "8 Kbayt"
   },
   {
     "id": 37,
-    "question": "Yacheykalar diapazоni qanday belgilanadi?",
+    "question": "Fayl nomi kengaytmalari asosida assotsiatsiyalarni ko'rsatish yoki o'zgartish biyrugi?",
     "options": [
-      "Blоkning birinchi va оxirgi yacheykasi manzillari ikki nuqta bilan ajratib yoziladi",
-      "Blokning birinchi va oyxirgi yacheykasi manzili vergul  bilan ajratib yoziladigan qismi",
-      "Sichqoncha o’ng tugmasi bоsgan hоlda, butun blоk ajratib оlinadi",
-      "Blоkning birinchi va оxirgi yacheykasi manzillari nuqta bilan ajratiladi"
+      "ASSOC",
+      "ATTRIB",
+      "BREAK",
+      "BCDEDIT"
     ],
-    "answer": "Blоkning birinchi va оxirgi yacheykasi manzillari ikki nuqta bilan ajratib yoziladi"
+    "answer": "ASSOC"
   },
   {
     "id": 38,
-    "question": "Excel dasturida  fоrmulani hisоblash uchun qanday belgidan foydalaniladi ?",
+    "question": "Fayl atributlarini ko'rsatish va o'zgartirish buyrugi?",
     "options": [
-      "(=) yoki (+) belgisi bilan bоshlanuvchi ifоdalarni",
-      "(‘) apоstrоf belgisi bilan bоshlanuvchi ifоdalarni",
-      "(:) ikki nukta belgisi bilan bоshlanuvchi ifоdalarni",
-      "(?) so’rоq belgisi bilan bоshlanuvchi ifоdalarni"
+      "ATTRIB",
+      "ASSOC",
+      "BREAK",
+      "BCDEDIT"
     ],
-    "answer": "(=) yoki (+) belgisi bilan bоshlanuvchi ifоdalarni"
+    "answer": "ATTRIB"
   },
   {
     "id": 39,
-    "question": "Ishchi varaqda diagramma chizish uchun nimadan fоydalaniladi?",
+    "question": "Qobiq dasturlarda katalog(Папка) yoki fayldan nusxa olish?",
     "options": [
-      "Vstavka menyusidagi “Diagrammi” guruhidan",
-      "Glavnaya menyusidagi “Risоvanie” guruhidan",
-      "Dannie menyusidagi “Risоvanie” guruhidan",
-      "Dizayn menyusidagi “Diagrammi” guruhidan"
+      "F5",
+      "F6",
+      "F7",
+      "F10"
     ],
-    "answer": "Vstavka menyusidagi “Diagrammi” guruhidan"
+    "answer": "F5"
   },
   {
     "id": 40,
-    "question": "Parametrlarni kiritmasdan, qanday qilib, tez diagramma varag’ini tuzish mumkin?",
+    "question": "Ekranni tozalash buyrugi?",
     "options": [
-      "Diagrammada ko’rsatiladigan diapazоn belgilanadi va [F11] klavishi bоsiladi",
-      "Diagrammada ko’rsatiladigan diapazоn  belgilanadi va [F10] klavishi bоsiladi",
-      "Diagrammada ko’rsatiladigan diapazоn  belgilanadi va [F7] klavishi bоsiladi",
-      "Diagrammada ko’rsatiladigan diapazоn  belgilanadi va [F2] klavishi bоsiladi"
+      "Cls",
+      "Del",
+      "Edit",
+      "Type"
     ],
-    "answer": "Diagrammada ko’rsatiladigan diapazоn belgilanadi va [F11] klavishi bоsiladi"
+    "answer": "Cls"
   },
   {
     "id": 41,
-    "question": "A ustunning birinchi 3 ta yacheykasida sоn bоr, shu sоnlarning o’rtachasini qaysi ifоda yordamida aniqlash mumkin?",
+    "question": "MsDOS da fayllarni solishtirish buyrugi?",
     "options": [
-      "=SRZNACH(A1:A3)",
-      "=SUMM(A1:A3)",
-      "=MAKS(A1:A3)",
-      "=MIN(A1:A3)"
+      "FC",
+      "RD",
+      "EDIT",
+      "TYPE"
     ],
-    "answer": "=SRZNACH(A1:A3)"
+    "answer": "FC"
   },
   {
     "id": 42,
-    "question": "Yacheykaga matn kiritish uchun avval qanday belgi yozish kerak?",
+    "question": "MsDOS da *.rtf kengaytmali fayl ichidagi ma'lumotni tahrirlash buyrigi?",
     "options": [
-      "xech qanday belgi",
-      "(‘) apоstrоf belgisi",
-      "(=) tenglik belgisi",
-      "(#) belgisi"
+      "Edit faylning ichida",
+      "Md faylni",
+      "Rd",
+      "Type"
     ],
-    "answer": "xech qanday belgi"
+    "answer": "Edit faylning ichida"
   },
   {
     "id": 43,
-    "question": "Quyida ko’rsatilgan funktsiyalar kategоriyasini qaysi biri Excel da mavjud emas?",
+    "question": "1987 yilda MS-DOSning nechanchi versiyasi paydo bo'lgan?",
     "options": [
-      "Fizik",
-      "Matematik",
-      "Mantiqiy",
-      "Statistik"
+      "MS-DOS3.3",
+      "MS-DOS3.1",
+      "MS-DOS3.2",
+      "MS-DOS3.0"
     ],
-    "answer": "Fizik"
+    "answer": "MS-DOS3.3"
   },
   {
     "id": 44,
-    "question": "Funktsiyani argumenti sifatida nimalarni ishlatish mumkin?",
+    "question": "MS-DOS3.3 versiyasi necha dyumli disk bilan ishlagan?",
     "options": [
-      "Yacheykalar diapazоnini, O’zgarmas sоnni, Bоshqa funktsiyani",
-      "Bоshqa funktsiyani",
-      "O’zgarmas sоnni, Bоshqa funktsiyani",
-      "Yacheykalar diapazоnini, O’zgarmas sоnni"
+      "3,5 dyum",
+      "4,4 dyum",
+      "5,5 dyum",
+      "4,5 dyum"
     ],
-    "answer": "Yacheykalar diapazоnini, O’zgarmas sоnni, Bоshqa funktsiyani"
+    "answer": "3,5 dyum"
   },
   {
     "id": 45,
-    "question": "Yacheykaga qanday qiymatlarni yozish mumkin?",
+    "question": "MS-DOS3.3 versiyasi necha MgBaytli disk bilan ishlagan?",
     "options": [
-      "Sоnli, Matnli, Formula",
-      "videoli, eksponensial",
-      "audioli, mantiqiy va arifmetik",
-      "Faqat sonli, grafikli"
+      "1,44 Mgbayt",
+      "3,5 Mgbayt",
+      "2,35 Mgbayt",
+      "1,56 Mgbayt"
     ],
-    "answer": "Sоnli, Matnli, Formula"
+    "answer": "1,44 Mgbayt"
   },
   {
     "id": 46,
-    "question": "Fоrmulada yacheykani manzilini ko’rsatish nima deb ataladi?",
+    "question": "MSDOSda ekranni tozalash buyrugi?",
     "options": [
-      "Havоla (ssilka)",
-      "Funktsiya",
-      "Оperatоr",
-      "Yacheykaning nоmi"
+      "CLS",
+      "CMD",
+      "COLOR",
+      "COMP"
     ],
-    "answer": "Havоla (ssilka)"
+    "answer": "CLS"
   },
   {
     "id": 47,
-    "question": "Elektrоn jadvalning eng kichik elementi…",
+    "question": "\"MD\"-nima?",
     "options": [
-      "Yacheyka",
-      "Fоrmula, Son, Matn",
-      "Ishchi varaq (Лист)",
-      "Ustun, Satr"
+      "Papka yaratishga",
+      "Fayl yaratish",
+      "Fayl tahrirlash",
+      "Fayl o'chirish"
     ],
-    "answer": "Yacheyka"
+    "answer": "Papka yaratishga"
   },
   {
     "id": 48,
-    "question": "SUMM() funktsiyasi nima maqsadda ishlatiladi?",
+    "question": "\"Copy con\"-nima?",
     "options": [
-      "Ko’rsatilgan sоnlarning yig’indisini tоpish uchun",
-      "Ko’rsatilgan sоnlarning kvadratlarini yig’indisini tоpish uchun",
-      "Ko’rsatilgan sоnlarning miqdоrini tоpish uchun",
-      "Ko’rsatilgan sоnlarning o’rtachasini tоpish uchun"
+      "Fayl yaratishga",
+      "Papka yaratish",
+      "Fayl tahrirlashda",
+      "Fayl o'chirish"
     ],
-    "answer": "Ko’rsatilgan sоnlarning yig’indisini tоpish uchun"
+    "answer": "Fayl yaratishga"
   },
   {
     "id": 49,
-    "question": "A1 yacheykaga 12 soni, B1 yacheykaga 16 soni, C1 =(A1+B1)/2  nаtijаsini belgilаng.",
+    "question": "\"Edit\"-nima?",
     "options": [
-      "14",
-      "3",
-      "7",
-      "18"
+      "Fayl tahrirlashga",
+      "Papka yaratish",
+      "Fayl yaratish",
+      "Fayl o'chirish"
     ],
-    "answer": "14"
+    "answer": "Fayl tahrirlashga"
   },
   {
     "id": 50,
-    "question": "Elektrоn jаdvаldа B2:E4 yacheykаlаr аjrаtilgаn. Аjrаtilgаn yacheykаlаr sоni nechtа?",
+    "question": "\"DEL\"-nima?",
     "options": [
-      "12",
-      "2",
-      "28",
-      "9"
+      "Fayl o'chirish",
+      "Papka yaratish",
+      "Fayl yaratishda",
+      "Fayl tahrirlash"
     ],
-    "answer": "12"
+    "answer": "Fayl o'chirish"
   },
   {
     "id": 51,
-    "question": "A1, B1, C1, D1 yacheykаlargа mos ravishda 16, 8, 3, 4 sonlari kiritilgan bo’lsa, E1 yacheykaga =(A1+B1)/C1 -D1 fоrmulа kiritilsа uning qiymаtini tоping.",
+    "question": "\"Type\"-nima?",
     "options": [
-      "4",
-      "11",
-      "8",
-      "2"
+      "Faylning ichidagi matni ko'rish",
+      "Fayldan nusxa olish",
+      "Fayl nomini o'zgartirish",
+      "Papkani o'chirish"
     ],
-    "answer": "4"
+    "answer": "Faylning ichidagi matni ko'rish"
   },
   {
     "id": 52,
-    "question": "Microsoft Excel dаsturiy muhitidа yangi ishchi vаrаq yarаtish uchun qаysi tugmаlаrni birgаlikdа bоsish kerаk?",
+    "question": "\"COPY\"-nima?",
     "options": [
-      "Shift + F11",
-      "Ctrl + F11",
-      "Shift + F10",
-      "Ctrl + N"
+      "Faylga nusxa olish",
+      "Fayl ichidagi matni ko'rish",
+      "Fayl nomini o'zgartirish",
+      "Papkani o'chirish"
     ],
-    "answer": "Shift + F11"
+    "answer": "Faylga nusxa olish"
   },
   {
     "id": 53,
-    "question": "Microsoft Excel dаsturiy muhitidа yacheykаni ichidа keyingi sаtrgа o’tish uchun qаysi tugmа yoki tugmаlаr birgаlikdа bоsilаdi?",
+    "question": "\"REN\"-nima?",
     "options": [
-      "Alt + Enter",
-      "Ctrl",
-      "Enter",
-      "Shift + Enter"
+      "Fayl nomining o'zgartirish",
+      "Fayl ichidagi matni ko'rish",
+      "Fayldan nusxa olish",
+      "Papkani o'chirish"
     ],
-    "answer": "Alt + Enter"
+    "answer": "Fayl nomining o'zgartirish"
   },
   {
     "id": 54,
-    "question": "Microsoft Excel dаsturiy muhitidа yacheykаdаgi belgilаr o’rnidа “reshetkа” (# # # ) pаydо bo’lsа bu nimаdаn dаlоlаt berаdi?",
+    "question": "\"RD\"-nima?",
     "options": [
-      "Tаnlаngаn fоrmаtdаgi sоnlаr ustun kengligigа sig’mаgаn",
-      "Kiritilgan formulada hatolik bor",
-      "Kiritilgan formulada yacheyka manzili noto’g’ri ko’rsatigan",
-      "Kiritilgan matn ma’lumot ustun kengligigа sig’mаgаn"
+      "Papkaning o'chirish",
+      "Fayl ichidagi matni ko'rish",
+      "Fayldan nusxa olish",
+      "Fayl nomini o'zgartirish"
     ],
-    "answer": "Tаnlаngаn fоrmаtdаgi sоnlаr ustun kengligigа sig’mаgаn"
+    "answer": "Papkaning o'chirish"
   },
   {
     "id": 55,
-    "question": "Yacheykаdаgi mа’lumоtlаrni tаhrirlаsh uchun qаysi tugmаni bоsish kerаk?",
+    "question": "DOS yuklanib bo'lgandan so'ng birinchi qaysi fayl ishga tushadi.",
     "options": [
-      "F2",
-      "Shift + F2",
-      "Ctrl + F2",
-      "F4"
+      "COMMAND.COM",
+      "CONFIG.SYS",
+      "AUTOXEC.BAT",
+      "MSDOS.SYS"
     ],
-    "answer": "F2"
+    "answer": "COMMAND.COM"
   },
   {
     "id": 56,
-    "question": "Elektron jadvalda sonning kvadrat ildizini  aniqlang",
+    "question": "Standart old va fon ranglarini o'rnatadigan buyruq.",
     "options": [
-      "KOREN(son)",
-      "ABS(son )",
-      "SIN(son)",
-      "Asin(son)"
+      "Color",
+      "Red",
+      "Rem",
+      "Bleak"
     ],
-    "answer": "KOREN(son)"
+    "answer": "Color"
   },
   {
     "id": 57,
-    "question": "Elektron jadvalda e (e ≈2,718282) ning songa mos darajasini  aniqlang .",
+    "question": "Bir yoki bir nechta faylni boshqa joyga nusxalash?",
     "options": [
-      "Exp(son)",
-      "Koren(son)",
-      "Asin(son)",
-      "Sin(son)"
+      "Copy",
+      "Copy con",
+      "Md",
+      "Rd"
     ],
-    "answer": "Exp(son)"
+    "answer": "Copy"
   },
   {
     "id": 58,
-    "question": "Elektron jadvalda sinusi songa mos  bo’lgan  funksiyani  aniqlang .",
+    "question": "\"FORMAT\"-nima?",
     "options": [
-      "sin(son)",
-      "asin(son)",
-      "exp(son)",
-      "abs(son )"
+      "Diskni formatlash",
+      "Fayldan formatlash",
+      "Diskni tahrirlash",
+      "Papkani formatlash"
     ],
-    "answer": "sin(son)"
+    "answer": "Diskni formatlash"
   },
   {
     "id": 59,
-    "question": "Kompyuter tarmoqlarini aniqlang.",
+    "question": "DOS buyruqlari haqidagi yordam ma'lumotlarini ko'rsatadigan buyruq?",
     "options": [
-      "Local, mintaqaviy, global",
-      "Simli, global, simsiz",
-      "Simsiz, mintaqaviy",
-      "Simli,simsiz"
+      "Cls",
+      "Help",
+      "Edit",
+      "Type"
     ],
-    "answer": "Local, mintaqaviy, global"
+    "answer": "Cls"
   },
   {
     "id": 60,
-    "question": "Xalqaro o’rgimchak to’ri qaysi qisqartirishga mos keladi?",
+    "question": "\"CLS\"-nima?",
     "options": [
-      "WWW",
-      "TCP",
-      "BMA",
-      "HTTP"
+      "Ekranning tozalash",
+      "Fayldan nusxa olish",
+      "Fayl nomini o'zgartirish",
+      "Papkani o'chirish"
     ],
-    "answer": "WWW"
+    "answer": "Ekranning tozalash"
   },
   {
     "id": 61,
-    "question": "Web sahifaning biror qismiga yoki boshqa Web-sahifaga bog‘liqligini ko‘rsatuvchi ilova … deb ataladi.",
+    "question": "Ommaviy ish faylining bajarilishini to'xtatib turadi va xabarni ko'rsatadigan buyruq.",
     "options": [
-      "Gipermatn",
-      "axborot",
-      "Modem",
-      "Multimedia"
+      "Pause",
+      "Help",
+      "Edit",
+      "Type"
     ],
-    "answer": "Gipermatn"
+    "answer": "Pause"
   },
   {
     "id": 62,
-    "question": "Web-brauzerni aniqlang: 1. MS Word  2. MS Internet Explorer 3. MS Paint 4. Excel",
+    "question": "Matn fayli chop etish buyrugi?",
     "options": [
-      "2",
-      "1",
-      "3",
-      "4"
+      "Print",
+      "Edit",
+      "Ren",
+      "Type"
     ],
-    "answer": "2"
+    "answer": "Print"
   },
   {
     "id": 63,
-    "question": "Brouzer so’zining ma’nosi?",
+    "question": "Kompyuterning barcha qurilmalarini o'zaro ishlashini va ularni ishlatishga foydalanuvchilarga ruxsat beruvchi dasturlar to'plami?",
     "options": [
-      "Ko’rishni ta’mihlash, ko’rsatish",
-      "Tarmoq bilan ishlah uchun dastur",
-      "Imkon berish",
-      "Global"
+      "Operatsion tizimining",
+      "Fayl siquvchi dastur",
+      "Floppi – CD, DVD, HDD;",
+      "Drayver"
     ],
-    "answer": "Ko’rishni ta’mihlash, ko’rsatish"
+    "answer": "Operatsion tizimining"
   },
   {
     "id": 64,
-    "question": "HTML tilining buyruqlari qanday ataladi?",
+    "question": "Kompyuter qurilmalariga xizmat ko'rsatuvchi darsturlar qanday nomlanadi?",
     "options": [
-      "Teg",
-      "Menyu",
-      "Deskriptor",
-      "Title"
+      "Drayverga",
+      "Operatsion tizim",
+      "Fayl siquvchi dastur",
+      "Floppi – CD, DVD, HDD;"
     ],
-    "answer": "Teg"
+    "answer": "Drayverga"
   },
   {
     "id": 65,
-    "question": "E-mail nima?",
+    "question": "Arxivlovchi-dastur bu?",
     "options": [
-      "Elektron pochta",
-      "Telealoqa",
-      "Belgilash",
-      "Katalog"
+      "Faylning siquvchi dastur",
+      "Operatsion tizim",
+      "Floppi – CD, DVD, HDD;",
+      "Faylni saqlovchi dastur"
     ],
-    "answer": "Elektron pochta"
+    "answer": "Faylning siquvchi dastur"
   },
   {
     "id": 66,
-    "question": "Ma’lumotlar bazasini yaratish muhiti qaysi javoblarning birida to‘gri keltirilgan.",
+    "question": "Quyidagi axborot tashuvchi disklarni hajmi bo'yicha o'sib borish tartibida ko'rsatilgan variantni tanlang?",
     "options": [
-      "Access",
-      "Delphi",
-      "HTML",
-      "WordPad"
+      "Floppiga – CD, DVD, HDD",
+      "Floppi – HDD, DVD, CD",
+      "Fayl siquvchi dastur",
+      "Drayver"
     ],
-    "answer": "Access"
+    "answer": "Floppiga – CD, DVD, HDD"
   },
   {
     "id": 67,
-    "question": "Modem qaysi texnologiyaga kerakli texnik qurilma?",
+    "question": "Axborotlarni quyida keltirilgan usullardan qaysi biri yordamida bir kompyuterdan ikkinchisiga uzutib bo'lmaydi?",
     "options": [
-      "Telekommunikatsiya texnologiyasi",
-      "Programmalash texnologiyasi;",
-      "Ofis texnologiyasi;",
-      "Ma’lumotlar bazasi texnologiyasi;"
+      "Elektr manbaaga simlar orqali",
+      "Kompyuterni lokal tarmoqqa ulash",
+      "Administrator",
+      "Oddiy foydalanuvchi"
     ],
-    "answer": "Telekommunikatsiya texnologiyasi"
+    "answer": "Elektr manbaaga simlar orqali"
   },
   {
     "id": 68,
-    "question": "Hukumatga oid domen nomi bu..",
+    "question": "Operatsion tizim va kompyuter funktsiyalaridan foydalanish xamda ularni boshqarish bo'yicha to'liq huquqga ega bo'lgan foydalanuvchini turini ko'rsating?",
     "options": [
-      "Gov",
-      "Edu",
-      "Gan",
-      "Com"
+      "Administratorga",
+      "Elektr manbaa simlari orqali",
+      "Kompyuterni lokal tarmoqqa ulash",
+      "Oddiy foydalanuvchi"
     ],
-    "answer": "Gov"
+    "answer": "Administratorga"
   },
   {
     "id": 69,
-    "question": "Ta’limga oid domen nomi bu..",
+    "question": "Tarmoq platasi (adapteri) nima uchun ishlatiladi?",
     "options": [
-      "Edu",
-      "Gan.",
-      "Gov",
-      "Com"
+      "Kompyuterning lokal tarmoqqa ulash",
+      "Elektr manbaa simlari orqali",
+      "Administrator",
+      "Oddiy foydalanuvchi"
     ],
-    "answer": "Edu"
+    "answer": "Kompyuterning lokal tarmoqqa ulash"
   },
   {
     "id": 70,
-    "question": "Elektron manzilni belgilovchi maxsus belgini ko‘rsating?",
+    "question": "Faqatgina o'zining qayd mahlumoti sozlashlarini o'zgartirish huquqiga ega bo'lgan, ammo dasturlarni o'rnatish va operatsion tizim funktsiyalarini sozlash bo'yicha cheklovlari mavjud bo'lgan foydalanuvchi turini ko'rsating?",
     "options": [
-      "@",
-      "&",
-      "!",
-      "%"
+      "Oddiy foydalanuvchining",
+      "Elektr manbaa simlari orqali",
+      "Mehmon foydalanuvchi",
+      "Administrator"
     ],
-    "answer": "@"
+    "answer": "Oddiy foydalanuvchining"
   },
   {
     "id": 71,
-    "question": "IP nima?",
+    "question": "Tizimga parolsiz kirish huquqi mavjud, ammo kompyuter va operatsion tizimni boshqarish bo'yicha hech qanday imkoniyatga ega bo'lmagan foydalanuvchi turini ko'rsating?",
     "options": [
-      "Internet Protocol-tarmoqlararo qaydnoma",
-      "Internet Protocol- shaxsiy qaydnoma",
-      "Internet Protocol - kommunikatsion funksiya",
-      "Internet Protocol - Informatsion funksiya"
+      "Mehmon foydalanuvchining",
+      "Login va parol",
+      "Administrator",
+      "Oddiy foydalanuvchi"
     ],
-    "answer": "Internet Protocol-tarmoqlararo qaydnoma"
+    "answer": "Mehmon foydalanuvchining"
   },
   {
     "id": 72,
-    "question": "Sayt deganda nimani tushunasiz?",
+    "question": "Tizimga kirish uchun har bir foydalanuvchidan qanday mahlumotlar kiritish talab qilinadi?",
     "options": [
-      "Internetdagi bitta nomga ega bo‘lgan sahifani",
-      "Excel ishchi kitobida tuzilgan fayl",
-      "WORD matn muxarririda tuzilgan hujjatli fayl",
-      "POWER POINT taqdimot dasturida tuzilgan fayl"
+      "Login va parolga",
+      "Mehmon foydalanuvchi",
+      "Administrator",
+      "Oddiy foydalanuvchi"
     ],
-    "answer": "Internetdagi bitta nomga ega bo‘lgan sahifani"
+    "answer": "Login va parolga"
   },
   {
     "id": 73,
-    "question": "HTML tili nima?",
+    "question": "Tizimga kirishda foydalanuvchining logini va paroli noto'g'ri kiritilsa qanday jarayon sodir bo'ladi?",
     "options": [
-      "Web-sahifalar tuzishda ishlatiladigan gipermatnga asoslangan dasturlash tili",
-      "Ekranda ob’ektlarning ko‘rinishini formasi va o‘lchamlari, xamda joylashishini multiplikatsion ko‘rinishda o‘zgarishi.",
-      "Internet xizmati",
-      "Web-sahifa turi"
+      "Login va parolning qaytadan kiritish so'raladi",
+      "Login va parolni qaytadan kiritish so'ralmaydi",
+      "Loginni qaytadan kiritish so'raladi",
+      "Parolni qaytadan kiritish so'raladi"
     ],
-    "answer": "Web-sahifalar tuzishda ishlatiladigan gipermatnga asoslangan dasturlash tili"
+    "answer": "Login va parolning qaytadan kiritish so'raladi"
   },
   {
     "id": 74,
-    "question": "HTML tilida teg nima?",
+    "question": "Tizimga kirishda foydalanuvchining logini va paroli to'g'ri kiritilsa qanday jarayon sodir bo'ladi?",
     "options": [
-      "< va > belgilari orasiga yoziladigan simvollar to‘plami",
-      "Bunday tushuncha mavjud emas",
-      "Html tilida tuzilgan dastur",
-      "Web-sahifa turi"
+      "Tizimga yuklanadi va ekranda ish stoli tasviri paydo bo'ladi",
+      "Kompyuterni xotirasiga dasturlarning joriy holati yozib olinadi",
+      "Loginni qaytadan kiritish so'raladi",
+      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'lmaydi"
     ],
-    "answer": "< va > belgilari orasiga yoziladigan simvollar to‘plami"
+    "answer": "Tizimga yuklanadi va ekranda ish stoli tasviri paydo bo'ladi"
   },
   {
     "id": 75,
-    "question": "Quyidagi dasturlardan qaysi biri yordamida Web sahifa tuzish mumkin?",
+    "question": "Kompyuter kutish rejimiga o'tganda qanday jarayon sodir bo'ladi?",
     "options": [
-      "FrontPage Express",
-      "Chat",
-      "Internet Explorer",
-      "Reget"
+      "Kompyuterning xotirasiga dasturlarning joriy holati yozib olinadi, ventilyatorlar o'chiriladi va kompyuter elektr manbani tejash rejimiga o'tadi",
+      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'ladi",
+      "Loginni qaytadan kiritish so'raladi",
+      "Tizim yuklanadi va ekranda ish stoli tasviri paydo bo'lmaydi"
     ],
-    "answer": "FrontPage Express"
+    "answer": "Kompyuterning xotirasiga dasturlarning joriy holati yozib olinadi, ventilyatorlar o'chiriladi va kompyuter elektr manbani tejash rejimiga o'tadi"
   },
   {
     "id": 76,
-    "question": "«Net» so‘zining ma’nosi nima?",
+    "question": "Nomi, kengaytmasi va hajmiga ega bo'lgan u yoki bu turdagi axborotlarni o'zida jamlagan obhekt qanday nomlanadi?",
     "options": [
-      "Tarmoq",
-      "To‘r",
-      "Manzil",
-      "Hujjat"
+      "Faylga",
+      "Dasturda",
+      "Papkada",
+      "Yorliq"
     ],
-    "answer": "Tarmoq"
+    "answer": "Faylga"
   },
   {
     "id": 77,
-    "question": "HTML hujjatlarning kengaytmasi qanday?",
+    "question": "O'zining mos belgisiga va nomiga ega, biror dastur yoki papkaga bo'lgan murojatni amalga oshiruvchi obhekt qanday nomlanadi?",
     "options": [
-      ".html yoki .htm",
-      ".txt yoki .doc",
-      ".php yoki .asp",
-      ".doc"
+      "Yorliqga",
+      "Faylda",
+      "Dastur",
+      "Papkada"
     ],
-    "answer": ".html yoki .htm"
+    "answer": "Yorliqga"
   },
   {
     "id": 78,
-    "question": "HTML hujjatning qaysi joyida <title>, <link> va <meta> teglar e’lon qilinadi",
+    "question": "Diskda o'z nomiga ega bo'lgan va o'zida turli fayl obhektlarini va yorliqlarni jamlagan obhekt qanday nomlanadi?",
     "options": [
-      "<head>  qismida",
-      "<body>  qismida",
-      "<footer> qismida",
-      "mazkur teglar hujjatning ixtiyoriy joyida e’lon qilinishi mumkin"
+      "Papkaga",
+      "Faylda",
+      "Dasturda",
+      "Yorliqda"
     ],
-    "answer": "<head>  qismida"
+    "answer": "Papkaga"
   },
   {
     "id": 79,
-    "question": "Sarlavha qaysi teg ichida e’lon qlinishi kerak:",
+    "question": "Bir gurux fayllar va papkalarni ketma-ket belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?",
     "options": [
-      "<Title>...</Title>",
-      "<Head>...</Head>",
-      "<Br>",
-      "<B>...</B>"
+      "Shiftga",
+      "Ctrl",
+      "Ctrl+c",
+      "Ctrl+v"
     ],
-    "answer": "<Title>...</Title>"
+    "answer": "Shiftga"
   },
   {
     "id": 80,
-    "question": "Elektron pochta orqali pochta xabarini jo’natish uchun albatta nimalar ko’rsatilishi lozim?",
+    "question": "Fayllar va papkalarni ixtiyoriy tartibda belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?",
     "options": [
-      "Pochta manzili",
-      "Fayl birikmalar",
-      "Matn",
-      "Mavzu"
+      "Ctrl",
+      "Shift",
+      "Ctrl+c",
+      "Ctrl+v"
     ],
-    "answer": "Pochta manzili"
+    "answer": "Ctrl"
   },
   {
     "id": 81,
-    "question": "Ispring dasturi tarkibiy qismlarini ko’rsating",
+    "question": "Qaysi tugmalar birikmasi yordamida almashish buferiga obhektlarning nusxasi olinadi?",
     "options": [
-      "Ispring Kinetics, Ispring Suite, Ispring Quizmaker, Ispring Pro.",
-      "Ispring Kinetics, Ispring System, Ispring Bookmaker.",
-      "Ispring Pro, Ispring Bookmaker, Ispring System",
-      "Ispring Pro, Ispring Testmaker, Ispring System, Ispring Bookmaker"
+      "Ctrl+c",
+      "Shift",
+      "Ctrl",
+      "Ctrl+v"
     ],
-    "answer": "Ispring Kinetics, Ispring Suite, Ispring Quizmaker, Ispring Pro."
+    "answer": "Ctrl+c"
   },
   {
     "id": 82,
-    "question": "Ispring nima?",
+    "question": "Qaysi tugmalar birikmasi yordamida obhektlarning nusxasi almashish buferidan tanlangan papkaga qo'yiladi?",
     "options": [
-      "Elektron axborot ta’lim resurslarini yaratish vositasi.",
-      "Turli dasturlar yaratish imkoniyatini beradi.",
-      "Matnlar bilan ishlash imkoniyatini beradi",
-      "Hisoblash ishlarini bajarish."
+      "Ctrl+v",
+      "Shift",
+      "Ctrl",
+      "Ctrl+c"
     ],
-    "answer": "Elektron axborot ta’lim resurslarini yaratish vositasi."
+    "answer": "Ctrl+v"
   },
   {
     "id": 83,
-    "question": "Ma’lumotlar bazasi nima?",
+    "question": "Qanday amal yordamida biror fayl yoki papkani savatga (korzinaga) jo'natmasdan butunlay o'chirish mumkin?",
     "options": [
-      "Bir-biri bilan bog’langan ma’lumotlar to’plami.",
-      "Har qanday ma’lumotlar to’plami.",
-      "Mavjud bo’lgan ma’lumotlar to’plami.",
-      "Bir-birini inkor qiluvchi ma’lumotlar to’plami."
+      "CLS",
+      "Shift+delete",
+      "Delete",
+      "Удалить"
     ],
-    "answer": "Bir-biri bilan bog’langan ma’lumotlar to’plami."
+    "answer": "CLS"
   },
   {
     "id": 84,
-    "question": "Quyidagilarning qaysi biri Ma’lumotlar bazasini yaratish bosqichiga kiradi?",
+    "question": "Qobiq dasturlarda faylni izlash?",
     "options": [
-      "Maqsad va vazifalarni aniqlab olish.",
-      "Anketa yordamida so’rov o’tkazish.",
-      "Konstruktor yordamida strukturani kiritish.",
-      "Ma’lumotlarni tartiblash."
+      "Alt+F7",
+      "Alt+F8",
+      "Alt+F9",
+      "Ctrl+F10"
     ],
-    "answer": "Maqsad va vazifalarni aniqlab olish."
+    "answer": "Alt+F7"
   },
   {
     "id": 85,
-    "question": "Quyidagilarning qaysi biri ma’lumotlar bazasini maydonlari turiga kirmaydi?",
+    "question": "*.doc kengaytmali fayl qaysi dastur tizimiga tegishli?",
     "options": [
-      "Eksponentsial.",
-      "Matnli.",
-      "Sonli.",
-      "Sana/vaqt."
+      "Word",
+      "Excel",
+      "PowerPoint",
+      "Access"
     ],
-    "answer": "Eksponentsial."
+    "answer": "Word"
   },
   {
     "id": 86,
-    "question": "Ma’lumotlar bazasini boshqarish tizimi  nima?",
+    "question": "*.xls kengaytmali fayl qaysi dastur tizimiga tegishli?",
     "options": [
-      "Kompyuterda ma’lumotlar bazasi bilan ishlash dasturi.",
-      "Kompyuterda ma’lumotlar bazasi  bilan ishlash qurilmasi",
-      "Kompyuterda ma’lumotlar bazasi bilan ishlash drayveri",
-      "Kompyuterda ma’lumotlar bazasi bilan ishlash operatsion tizimi."
+      "Excel",
+      "Word",
+      "PowerPoint",
+      "Access"
     ],
-    "answer": "Kompyuterda ma’lumotlar bazasi bilan ishlash dasturi."
+    "answer": "Excel"
   },
   {
     "id": 87,
-    "question": "Access ma’lumotlar bazasini boshqarish tizimida forma bo’limini imkoniyati?",
+    "question": "*.ppt kengaytmali fayl qaysi dastur tizimiga tegishli?",
     "options": [
-      "Har bir yozuvni alohida oynada ko’rish va ma’lumot kiritish uchun.",
-      "Har bir qatorni alohida  ko’rish va ma’lumot kiritish uchun.",
-      "Har bir ma’lumot birligini alohida oynada ko’rish va ma’lumot kiritish uchun",
-      "Har bir ob’yektni alohida oynada ko’rish va ma’lumot kiritish uchun."
+      "PowerPoint",
+      "Word",
+      "Excel",
+      "Access"
     ],
-    "answer": "Har bir yozuvni alohida oynada ko’rish va ma’lumot kiritish uchun."
-  },
-  {
-    "id": 88,
-    "question": "y=аx3  +7 ifodani  C++ da hisoblash uchun quyida keltirilgan operatorlarning to’g’risini tanlang?",
-    "options": [
-      "y = a * (pow( x,3)) + 7",
-      "y = a(pow( x,3)) + 7",
-      "y = a * ( x,3) + 7",
-      "y = a * ( ( x,3))  pow+7"
-    ],
-    "answer": "y = a * (pow( x,3)) + 7"
-  },
-  {
-    "id": 89,
-    "question": "C++ dasturlash tilida chiqarish operatori to'g'ri yozilgan qatorni aniqlang?",
-    "options": [
-      "cout<<x",
-      "cout>>x",
-      "cout<x",
-      "cin<<x"
-    ],
-    "answer": "cout<<x"
-  },
-  {
-    "id": 90,
-    "question": "C++ dasturlash tilida kiritish operatori to'g'ri yozilgan qatorni aniqlang?",
-    "options": [
-      "cin>>x",
-      "sin>>x",
-      "cin<<x",
-      "sin<<x"
-    ],
-    "answer": "cin>>x"
-  },
-  {
-    "id": 91,
-    "question": "C++ dasturlash tilida satr ko'rinishidagi o'zgaruvchilar ustida amallar bajarilsa qaysi direktiva ishlatiladi?",
-    "options": [
-      "string.h",
-      "conio.h",
-      "math.h",
-      "stdio.h"
-    ],
-    "answer": "string.h"
-  },
-  {
-    "id": 92,
-    "question": "C++ dasturlash tilida lg x funksiyasi qanday yoziladi?",
-    "options": [
-      "log10(x)",
-      "log(x)",
-      "log(10x)",
-      "lg10(x)"
-    ],
-    "answer": "log10(x)"
-  },
-  {
-    "id": 93,
-    "question": "C++ da dasturni natijasini chiqarish usulini aniqlang?",
-    "options": [
-      "F10",
-      "F3",
-      "F13",
-      "F8"
-    ],
-    "answer": "F10"
-  },
-  {
-    "id": 94,
-    "question": "C++ da dasturni kompillyatsiya qilish uchun qanday usul  tanlanadi?",
-    "options": [
-      "F9",
-      "F2",
-      "F8",
-      "F14"
-    ],
-    "answer": "F9"
-  },
-  {
-    "id": 95,
-    "question": "C++ da yangi oyna hosil qilish usulini tanlang?",
-    "options": [
-      "File-New",
-      "File-open",
-      "File-soxranit,",
-      "File-save"
-    ],
-    "answer": "File-New"
-  },
-  {
-    "id": 96,
-    "question": "C++  dasturidan chiqish usulini tanlang?",
-    "options": [
-      "Exit",
-      "Alt+F5",
-      "Alt+F6",
-      "Vxod"
-    ],
-    "answer": "Exit"
-  },
-  {
-    "id": 97,
-    "question": "C++ da joriy dasturdan chiqish usulini tanlang?",
-    "options": [
-      "Close",
-      "Ctrl+N",
-      "Ctrl+R",
-      "Fclose"
-    ],
-    "answer": "Close"
-  },
-  {
-    "id": 98,
-    "question": "C++ da mavjud faylni ochish usulini tanlang?",
-    "options": [
-      "Ctrl+O",
-      "File-cave",
-      "Ctrl+N",
-      "Ctrl+R"
-    ],
-    "answer": "Ctrl+O"
-  },
-  {
-    "id": 99,
-    "question": "C++ da shartli operator to'liq berilgan  to’g’ri  strukturasini ko’rsating?",
-    "options": [
-      "if ( shart) <operator1> ; else <operator2>",
-      "<operator> if <shart>",
-      "<operator> if <shart>else<operator2>",
-      "shart <operator1> ;  else <operator2>"
-    ],
-    "answer": "if ( shart) <operator1> ; else <operator2>"
-  },
-  {
-    "id": 100,
-    "question": "С++ tilida  ifodani to’g’ri yozilgan qatorni toping",
-    "options": [
-      "abs(x)+sqrt(x)",
-      "sin(x)+sqrt(x)",
-      "abs(x)+pow(x)",
-      "abs(x)+sqr(x)"
-    ],
-    "answer": "abs(x)+sqrt(x)"
-  },
-  {
-    "id": 101,
-    "question": "С++ tilida massivlar to’g’ri e’lon qilingan javobni tanlang?",
-    "options": [
-      "float a [10]",
-      "a:array [1..10] of float;",
-      "a=array [1..10] of real;",
-      "for n:=1 to 10 do float;"
-    ],
-    "answer": "float a [10]"
-  },
-  {
-    "id": 102,
-    "question": "Ma’lumotlarni o’nlik ko’rinishda  kiritish/chiqarish imkonini beruvchi manipulyatorni tanlang.?",
-    "options": [
-      "Dec",
-      "Endl",
-      "Oct",
-      "Bin"
-    ],
-    "answer": "Dec"
-  },
-  {
-    "id": 103,
-    "question": "Ma’lumotlarni sakkizlik  ko’rinishda  kiritish/ chiqarish imkonini beruvchi manipulyatorni tanlang",
-    "options": [
-      "Oct",
-      "Endl",
-      "Dec",
-      "Bin"
-    ],
-    "answer": "Oct"
-  },
-  {
-    "id": 104,
-    "question": "C++ da faylga ma’lumotlarni kiritish   buyrug'ini  tanlang?",
-    "options": [
-      "ios::input",
-      "ios::output",
-      "ios::nocreate",
-      "ios::endl"
-    ],
-    "answer": "ios::input"
-  },
-  {
-    "id": 105,
-    "question": "Algoritmning tasvirlanish usularini tanlang?",
-    "options": [
-      "Matnli, grafikli, dasturli",
-      "Chiziqli, dasturli",
-      "So’z bilan tasvirlanadi",
-      "Dasturli, rasmli"
-    ],
-    "answer": "Matnli, grafikli, dasturli"
-  },
-  {
-    "id": 106,
-    "question": "Algoritm xossasini tanlang?",
-    "options": [
-      "Uzliksizlik",
-      "Grafikli",
-      "Dasturli",
-      "Matnli"
-    ],
-    "answer": "Uzliksizlik"
-  },
-  {
-    "id": 107,
-    "question": "Chiziqli algoritm deb nimaga aytiladi?",
-    "options": [
-      "Tarmoqlanish va takrorlanish bo’lmaydi",
-      "Takrorlanishlar amalga oshiriladi",
-      "Tarmoqlanish jarayoni aks etiriladi",
-      "Masalani yechilishiga aytiladi"
-    ],
-    "answer": "Tarmoqlanish va takrorlanish bo’lmaydi"
-  },
-  {
-    "id": 108,
-    "question": "Ikkilik sanoq tizimida qanday belgilardan foydalaniladi?",
-    "options": [
-      "0 va 1",
-      "10 va 3",
-      "2 va 4",
-      "2 va -1"
-    ],
-    "answer": "0 va 1"
-  },
-  {
-    "id": 109,
-    "question": "Bir bayt necha bitga teng?",
-    "options": [
-      "8",
-      "10",
-      "1",
-      "16"
-    ],
-    "answer": "8"
-  },
-  {
-    "id": 110,
-    "question": "Excel dasturida A1=2, B1=3 bo'lsa C3=(B1+B1)/A1 yacheyka qiymati nechaga teng bo'ladi?",
-    "options": [
-      "3",
-      "4",
-      "2.5",
-      "4.5"
-    ],
-    "answer": "3"
-  },
-  {
-    "id": 111,
-    "question": "C++ dasturlash tilida teng emas amali uchun qaysi belgidan foydalaniladi?",
-    "options": [
-      "!=",
-      "<>",
-      "<=",
-      ">="
-    ],
-    "answer": "!="
-  },
-  {
-    "id": 112,
-    "question": "С++ da  A=9, B=4 bo’lsa, y = sqrt(a)+sqrt(b)  bajarilsa ekranda  qanday natija chiqaradi?",
-    "options": [
-      "5",
-      "4",
-      "6",
-      "8"
-    ],
-    "answer": "5"
-  },
-  {
-    "id": 113,
-    "question": "Ma’lumotlarning mantiqiy tipi tavsiflangan  to’g’ri javobni aniqlang?",
-    "options": [
-      "Boolean ;",
-      "String;",
-      "Integer;",
-      "Char"
-    ],
-    "answer": "Boolean ;"
-  },
-  {
-    "id": 114,
-    "question": "Qaysi javobda ma’lumotlarni butun sonli tipi  tavsiflangan ?",
-    "options": [
-      "Integer;",
-      "String;",
-      "Boolean",
-      "Char"
-    ],
-    "answer": "Integer;"
-  },
-  {
-    "id": 115,
-    "question": "Qaysi javobda ma’lumotlarni haqiqiy sonli tipi  tavsiflangan ?",
-    "options": [
-      "Float",
-      "String;",
-      "Boolean",
-      "Char"
-    ],
-    "answer": "Float"
-  },
-  {
-    "id": 116,
-    "question": "Qaysi javobda ma’lumotlarni belgili  tipi  tavsiflangan ?",
-    "options": [
-      "Char",
-      "String",
-      "Boolean",
-      "Float"
-    ],
-    "answer": "Char"
-  },
-  {
-    "id": 117,
-    "question": "Qaysi javobda ma’lumotlarni satrli  tipi  tavsiflangan ?",
-    "options": [
-      "String",
-      "Char",
-      "Boolean",
-      "Float"
-    ],
-    "answer": "String"
-  },
-  {
-    "id": 118,
-    "question": "Algoritmda hech qanday shart tekshirilmasa, u qanday algoritm bo’ladi?",
-    "options": [
-      "Chiziqli",
-      "Tarmoqlanuvchi",
-      "Takrorlanuvchi",
-      "Massiv"
-    ],
-    "answer": "Chiziqli"
-  },
-  {
-    "id": 119,
-    "question": "Algoritmda shart tekshirilsa, u qanday algoritm bo’ladi?",
-    "options": [
-      "Tarmoqlanuvchi",
-      "Massiv",
-      "Takrorlanuvchi",
-      "Chiziqli"
-    ],
-    "answer": "Tarmoqlanuvchi"
-  },
-  {
-    "id": 120,
-    "question": "Algoritmda ba’zi ko’rsatmalar takrorlansa, u qanday algoritm bo’ladi?",
-    "options": [
-      "Takrorlanuvchi",
-      "Tarmoqlanuvchi",
-      "Massiv",
-      "Chiziqli"
-    ],
-    "answer": "Takrorlanuvchi"
-  },
-  {
-    "id": 121,
-    "question": "1 dan10 gacha sonlar yig’indisini hisoblashda qaysi algoritmdan foydalanamiz?",
-    "options": [
-      "Takrorlanuvchi",
-      "Tarmoqlanuvchi",
-      "Massiv",
-      "Chiziqli"
-    ],
-    "answer": "Takrorlanuvchi"
-  },
-  {
-    "id": 122,
-    "question": "Sonning True yoki false ekanligii aniqlashda qaysi algoritmdan foydalanamiz?",
-    "options": [
-      "Tarmoqlanuvchi",
-      "Takrorlanuvchi",
-      "Massiv",
-      "Chiziqli"
-    ],
-    "answer": "Tarmoqlanuvchi"
-  },
-  {
-    "id": 123,
-    "question": "Sonning qiymatini bittaga ortirishda qaysi algoritmdan foydalanamiz?",
-    "options": [
-      "Takrorlanuvchi",
-      "Tarmoqlanuvchi",
-      "Massiv",
-      "Chiziqli"
-    ],
-    "answer": "Takrorlanuvchi"
-  },
-  {
-    "id": 124,
-    "question": "Algoritmni grafik shaklda ifodalashda ma’lumotlarni hisoblash  qanday tasvirlanadi?",
-    "options": [
-      "To’rtburchak",
-      "Parallelogram",
-      "Romb",
-      "Elips"
-    ],
-    "answer": "To’rtburchak"
-  },
-  {
-    "id": 125,
-    "question": "Algoritmni grafik shaklda ifodalashda ma’lumotlari kiritish va chiqarish qanday tasvirlanadi?",
-    "options": [
-      "Parallelogram",
-      "Romb",
-      "To’rtburchak",
-      "Elips"
-    ],
-    "answer": "Parallelogram"
-  },
-  {
-    "id": 126,
-    "question": "Algoritmni grafik shaklda ifodalashda shart tekshirish qanday tasvirlanadi?",
-    "options": [
-      "Romb",
-      "Parallelogram",
-      "To’rtburchak",
-      "Elips"
-    ],
-    "answer": "Romb"
-  },
-  {
-    "id": 127,
-    "question": "C++ da Sinx  qiymatini hisoblovchi standart funksiyani  to’g’ri ifodalanishini aniqlang",
-    "options": [
-      "Sin(x)",
-      "Cos(x)",
-      "Exp(x)",
-      "Ln(x)"
-    ],
-    "answer": "Sin(x)"
-  },
-  {
-    "id": 128,
-    "question": "C++ da Cosx  qiymatini hisoblovchi standart funksiyani  to’g’ri ifodalanishini aniqlang",
-    "options": [
-      "Cos(x)",
-      "Sin(x)",
-      "Exp(x)",
-      "Ln(x)"
-    ],
-    "answer": "Cos(x)"
-  },
-  {
-    "id": 129,
-    "question": "C++ da tgx  qiymatini hisoblovchi standart funksiyani  to’g’ri ifodalanishini aniqlang",
-    "options": [
-      "Tan(x)",
-      "Sin(x)",
-      "Exp(x)",
-      "Ln(x)"
-    ],
-    "answer": "Tan(x)"
-  },
-  {
-    "id": 130,
-    "question": "C++ da lnx  qiymatini hisoblovchi standart funksiyani  to’g’ri ifodalanishini aniqlang",
-    "options": [
-      "Log(x)",
-      "Sin(x)",
-      "Exp(x)",
-      "Cos(x)"
-    ],
-    "answer": "Log(x)"
-  },
-  {
-    "id": 131,
-    "question": "Qaysi javobda sonning absolyut qiymatini hisoblovchi standart funksiya keltirilgan ?",
-    "options": [
-      "Abs(x)",
-      "Sin(x)",
-      "Exp(x)",
-      "Abc(x)"
-    ],
-    "answer": "Abs(x)"
-  },
-  {
-    "id": 132,
-    "question": "Qaysi javobda sonning darajasini hisoblovchi standart funksiya keltirilgan ?",
-    "options": [
-      "pow(x,n)",
-      "sin(x)",
-      "exp(x)",
-      "cos(x)"
-    ],
-    "answer": "pow(x,n)"
-  },
-  {
-    "id": 133,
-    "question": "Qaysi javobda sonning kvadrat ildizini hisoblovchi standart funksiya keltirilgan ?",
-    "options": [
-      "Sqrt(x)",
-      "Sin(x)",
-      "Exp(x)",
-      "Cos(x)"
-    ],
-    "answer": "Sqrt(x)"
-  },
-  {
-    "id": 134,
-    "question": "C++ tilida sonning  kub ildizini hisoblovchi standart funksiyani aniqlang ?",
-    "options": [
-      "Pow(x,1./3.)",
-      "Sin(x)",
-      "Exp(x)",
-      "Cos(x)"
-    ],
-    "answer": "Pow(x,1./3.)"
-  },
-  {
-    "id": 135,
-    "question": "C++ tilida  ex  qiymatini hisoblovchi standart funksiyani aniqlang ?",
-    "options": [
-      "exp(x)",
-      "sin(x)",
-      "pow(x)",
-      "cos(x)"
-    ],
-    "answer": "exp(x)"
-  },
-  {
-    "id": 136,
-    "question": "Qaysi javobda sonning qiymatini bittaga kamaytiruvchi standart protsedura keltirilgan ?",
-    "options": [
-      "Dec(x)",
-      "Sin(x)",
-      "Pow(x)",
-      "Cos(x)"
-    ],
-    "answer": "Dec(x)"
-  },
-  {
-    "id": 137,
-    "question": "Qaysi javobda sonning qiymatini bittaga orttiruvchi standart protsedura keltirilgan ?",
-    "options": [
-      "Inc(x)",
-      "Sin(x)",
-      "Pow(x)",
-      "Cos(x)"
-    ],
-    "answer": "Inc(x)"
-  },
-  {
-    "id": 138,
-    "question": "Qaysi javobda ma’lumotlarni chiqarish operatori ko’rsatilgan ?",
-    "options": [
-      "Cout",
-      "Read",
-      "Write",
-      "Clrser"
-    ],
-    "answer": "Cout"
-  },
-  {
-    "id": 139,
-    "question": "Qaysi javobda ma’lumotlarni kiritish operatori ko’rsatilgan ?",
-    "options": [
-      "Cin",
-      "Read",
-      "Write",
-      "Clrser"
-    ],
-    "answer": "Cin"
-  },
-  {
-    "id": 140,
-    "question": "C++ dasturida  tarmoqlanish operatorini  aniqlang ?",
-    "options": [
-      "If…else",
-      "For",
-      "Repeat",
-      "Until"
-    ],
-    "answer": "If…else"
-  },
-  {
-    "id": 141,
-    "question": "C++ dasturida parametrli  takrorlanish operatorini  aniqlang ?",
-    "options": [
-      "For",
-      "If…else",
-      "Goto",
-      "Then"
-    ],
-    "answer": "For"
-  },
-  {
-    "id": 142,
-    "question": "Matnli faylar kengaytmasi bu-",
-    "options": [
-      "Txt",
-      "Jbg",
-      "Wri",
-      "Exe"
-    ],
-    "answer": "Txt"
-  },
-  {
-    "id": 143,
-    "question": "Klaviatura bu-",
-    "options": [
-      "Ma’lumotlarni kiritish qurilmasi",
-      "Ma’lumotlarni chiqarish qurilmasi",
-      "Ma’lumotlarni chop etish qurilmasi",
-      "Ma’lumotlarni tasvirlash qurilmasi"
-    ],
-    "answer": "Ma’lumotlarni kiritish qurilmasi"
-  },
-  {
-    "id": 144,
-    "question": "CD-R va CD-RW disk yurituvchilarining farqi nimada?",
-    "options": [
-      "CD-R disk yurituvchisi ma’lumotlarni o’qishga, CD-RW esa  ma’lumotlarni o’qish va yozishga mo’ljallangan",
-      "CD-R disk yurituvchisi ma’lumotlarni o’qish va yozishga, CD-RW   esa ma’lumotlarni o’qishga mo’ljallangan",
-      "CD-R va CD-RW  faqat ma’lumotlarni o’qishga mo’ljallangan",
-      "CD-R va CD-RW faqat ma’lumotlarni yozishga mo’ljallangan"
-    ],
-    "answer": "CD-R disk yurituvchisi ma’lumotlarni o’qishga, CD-RW esa  ma’lumotlarni o’qish va yozishga mo’ljallangan"
-  },
-  {
-    "id": 145,
-    "question": "Butun toifadagi o’zgaruvchilarni aniqlang?",
-    "options": [
-      "x=5",
-      "x=0.23",
-      "x=’a’",
-      "x=’@’"
-    ],
-    "answer": "x=5"
-  },
-  {
-    "id": 146,
-    "question": "Xaqiqiy toifadagi o’zgaruvchilarni aniqlang?",
-    "options": [
-      "x=0.23",
-      "x=5;",
-      "x=%",
-      "x=’&’"
-    ],
-    "answer": "x=0.23"
-  },
-  {
-    "id": 147,
-    "question": "# include <iostream> -  vazifasini aniqlang?",
-    "options": [
-      "Kiritish/chiqarish oqimini boshqarish.",
-      "Matematik funktsiyalar amalga oshrilsa",
-      "Matnli fayllarni  kiritish uchun",
-      "Grafiklarni tasvirlashda"
-    ],
-    "answer": "Kiritish/chiqarish oqimini boshqarish."
-  },
-  {
-    "id": 148,
-    "question": "# include <math.h> -  vazifasini aniqlang?",
-    "options": [
-      "Matematik funktsiyalar amalga oshrilsa.",
-      "Kiritish/chiqarish uchun, oddiy amallar bajarilsa",
-      "Matnli fayllarni  kiritish uchun",
-      "Grafiklarni tasvirlashda"
-    ],
-    "answer": "Matematik funktsiyalar amalga oshrilsa."
-  },
-  {
-    "id": 149,
-    "question": "Quyidagi mantiqiy  munosabat operatorining  to’g’risini aniqlang?",
-    "options": [
-      "100==50  “false”",
-      "100==>50  “true”",
-      "100<*=50  “false”",
-      "100<=>50  “true”"
-    ],
-    "answer": "100==50  “false”"
-  },
-  {
-    "id": 150,
-    "question": "Quyidagi teng emas munosabat operatorining  to’g’risini aniqlang?.",
-    "options": [
-      "100!=50  “true”",
-      "100==>50  “true”",
-      "100<*=50  “false”",
-      "100<=>50  “true”"
-    ],
-    "answer": "100!=50  “true”"
-  },
-  {
-    "id": 151,
-    "question": "For takrоrlash оperatоrining to’g’risini aniqlang?",
-    "options": [
-      "For (i=1;  i<=10; i++)",
-      "For(i==1;  i<=10; i--)",
-      "For(i=>1;  i<=10; i**)",
-      "For(i=<1;  i<=10; i//)"
-    ],
-    "answer": "For (i=1;  i<=10; i++)"
-  },
-  {
-    "id": 152,
-    "question": "O'lchami ko'rsatilgan massivni to'liq shaklini aniqlang?",
-    "options": [
-      "int k[5] = { 2, 3, 7, 8, 6};",
-      "k int [5] = { 2, 3,  8, 6};",
-      "k[5] = { 2, 3, 7, 8, };",
-      "k[5] =int  {  7, 8, 6};"
-    ],
-    "answer": "int k[5] = { 2, 3, 7, 8, 6};"
-  },
-  {
-    "id": 153,
-    "question": "Bir o`lchamli massivni  tasvirlanishini aniqlang?",
-    "options": [
-      "float   a[5]={0};",
-      "float   a[5]=(1,2,3,4);",
-      "float   a[5]=[0,1,2,3,4]",
-      "a[5]=[0,1,2,3,4]"
-    ],
-    "answer": "float   a[5]={0};"
-  },
-  {
-    "id": 154,
-    "question": "Ikki o`lchamli  massivlarni tasvirlanishini aniqlang?",
-    "options": [
-      "int  a[3][3],  b[2][2];",
-      "a int{3)[3],  b[2)[4};",
-      "int  a{3)[3],  b[2)[4};",
-      "int  a(3][3),"
-    ],
-    "answer": "int  a[3][3],  b[2][2];"
-  },
-  {
-    "id": 155,
-    "question": "С++ da A=6, B=9 bo’lsa, y=(A+B)/2  bajarilsa ekranda  qanday natija chiqaradi?",
-    "options": [
-      "7.5",
-      "4",
-      "15.2",
-      "6"
-    ],
-    "answer": "7.5"
-  },
-  {
-    "id": 156,
-    "question": "С++ da A=6, B=9 bo’lsa, y=(A*B)/2  bajarilsa ekranda  qanday natija chiqaradi?",
-    "options": [
-      "27",
-      "40",
-      "35",
-      "6"
-    ],
-    "answer": "27"
-  },
-  {
-    "id": 157,
-    "question": "С++ da  A=4, B=2 bo’lsa,  y = (sqrt(a)+b)/2  bajarilsa ekranda  qanday natija chiqaradi?",
-    "options": [
-      "2",
-      "4",
-      "8",
-      "1"
-    ],
-    "answer": "2"
-  },
-  {
-    "id": 158,
-    "question": "Y=Arcsinx +tgx  ifodani C++ da  yozilish tartibini aniqlang?",
-    "options": [
-      "y=asin(x)+tan(x)",
-      "y=sin(x)+tg(x)",
-      "y= Arcsinx +tgx",
-      "y=tan(x)+sin(x)"
-    ],
-    "answer": "y=asin(x)+tan(x)"
-  },
-  {
-    "id": 159,
-    "question": "Y=Arccosx   funktsiyani  C++ da  yozilish tartibini aniqlang?",
-    "options": [
-      "Y=acos(x)",
-      "Y=cos(x)",
-      "Y=arcos(x)",
-      "Y=cos*(x)"
-    ],
-    "answer": "Y=acos(x)"
-  },
-  {
-    "id": 160,
-    "question": "Y=aLgx  standart funktsiyani C++ da  yozilish tartibini aniqlang?",
-    "options": [
-      "a*Log10(x)",
-      "a*Lg10(x)",
-      "a*Log*(x)",
-      "10*Log(x)"
-    ],
-    "answer": "a*Log10(x)"
-  },
-  {
-    "id": 161,
-    "question": "Uzun butun son o’zgaruvchi tipini ko’rsating?",
-    "options": [
-      "Int",
-      "float",
-      "bool",
-      "short"
-    ],
-    "answer": "Int"
-  },
-  {
-    "id": 162,
-    "question": "Qisqa butun son o’zgaruvchi tipini ko’rsating?",
-    "options": [
-      "short int",
-      "short float",
-      "short bool",
-      "short char"
-    ],
-    "answer": "short int"
-  },
-  {
-    "id": 163,
-    "question": "C++ tili kim tomonidan yaratilgan ?",
-    "options": [
-      "Bjarne Stroustrup",
-      "Blez Paskal",
-      "Martin  Richards",
-      "Ken  Thompson"
-    ],
-    "answer": "Bjarne Stroustrup"
-  },
-  {
-    "id": 164,
-    "question": "C++  dasturi kodi fayllari kengaytmasini aniqlang?",
-    "options": [
-      "Cpp",
-      "C++",
-      "Chh",
-      "Chp"
-    ],
-    "answer": "Cpp"
-  },
-  {
-    "id": 165,
-    "question": "O’zgarmaslar (const) deb nimaga aytiladi?",
-    "options": [
-      "Hisoblash jarayonida  qiymati   o'zgamaydigan kattaliklarga aytiladi.",
-      "Hisoblash jarayonida  qiymatini   o'zgaradigan kattaliklarga aytiladi.",
-      "Hisoblash jarayonida  takorlanadigan kattaliklarga aytiladi.",
-      "Hisoblash jarayonida  takrorlanadigan kattaliklarga aytiladi."
-    ],
-    "answer": "Hisoblash jarayonida  qiymati   o'zgamaydigan kattaliklarga aytiladi."
-  },
-  {
-    "id": 166,
-    "question": "Multimedia ma’lumotlari nimalardan iborat",
-    "options": [
-      "Animatsiya, tovush va video",
-      "Matn va tovush",
-      "Son, matn va rasm",
-      "Matn va rasm"
-    ],
-    "answer": "Animatsiya, tovush va video"
-  },
-  {
-    "id": 167,
-    "question": "Kompyuter tarmoqlari deganda nima tushiniladi?",
-    "options": [
-      "Aloqa kanallari orqali yagona tizimga bog‘langan kompyuterlar",
-      "Axborotni ishlab chiqaruvchi va undan foydalanuvchi ob’ektlar",
-      "Abonentlar orasida aloqa o‘rnatuvchi tarmoq",
-      "Telefon orqali aloqa o‘rnatuvchi tarmoq"
-    ],
-    "answer": "Aloqa kanallari orqali yagona tizimga bog‘langan kompyuterlar"
-  },
-  {
-    "id": 168,
-    "question": "Web sayt nima ?",
-    "options": [
-      "O’zaro bog‘langan web sahifalar to‘plami",
-      "Internetda joylashtirilgan bitta rasm",
-      "Elektron ma’lumotlar bazasi",
-      "Kompyuterdagi xotirasidagi elektron xujjat"
-    ],
-    "answer": "O’zaro bog‘langan web sahifalar to‘plami"
-  },
-  {
-    "id": 169,
-    "question": "Identifikator (nom) deb nimaga aytiladi?",
-    "options": [
-      "Dasturchi tomonidan dasturdagi o’zgaruvchini belgilash  uchun ixtiyoriy tanlangan nom",
-      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan hisoblash jarayon",
-      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan operator.",
-      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan faqat butun o'garuvchi."
-    ],
-    "answer": "Dasturchi tomonidan dasturdagi o’zgaruvchini belgilash  uchun ixtiyoriy tanlangan nom"
-  },
-  {
-    "id": 170,
-    "question": "y=0.32*10-2 C++ tilidi to’g’ri yozilishini aniqlang?",
-    "options": [
-      "y=0.32e-2",
-      "y=0.32e+2",
-      "y=0.32*-2",
-      "y=0.322"
-    ],
-    "answer": "y=0.32e-2"
-  },
-  {
-    "id": 171,
-    "question": "Massiv bu-",
-    "options": [
-      "bir xil toifali chekli qiymatlarning tartiblangan to`plamidir",
-      "mantiqiy toifali chekli qiymatlarning tartiblangan to`plamidir",
-      "butun toifali chekli qiymatlarning tartiblangan to`plamidir",
-      "haqiqiy toifali chekli qiymatlarning tartiblangan to`plamidir"
-    ],
-    "answer": "bir xil toifali chekli qiymatlarning tartiblangan to`plamidir"
-  },
-  {
-    "id": 172,
-    "question": "C++ dasturida faylni o’qish uchun ochish usulini aniqlang?",
-    "options": [
-      "f = fopen(“bir.txt\", “r\")",
-      "f = fopen(“bir.txt\", “w\")",
-      "f = fopen(“bir.txt\", “a\")",
-      "f = fopen(“bir.txt\", “b\")"
-    ],
-    "answer": "f = fopen(“bir.txt\", “r\")"
-  },
-  {
-    "id": 173,
-    "question": "C++ dasturida faylni yozish uchun ochish usulini aniqlang?",
-    "options": [
-      "f = fopen(“bir.txt\", “w\")",
-      "f = fopen(“bir.txt\", “r\")",
-      "f = fopen(“bir.txt\", “a\")",
-      "f = fopen(“bir.txt\", “b\")"
-    ],
-    "answer": "f = fopen(“bir.txt\", “w\")"
-  },
-  {
-    "id": 174,
-    "question": "C++ dasturida Faylni yopish usulini aniqlang?",
-    "options": [
-      "close ( f );",
-      "food ( f );",
-      "write( f );",
-      "read ( f );"
-    ],
-    "answer": "close ( f );"
-  },
-  {
-    "id": 175,
-    "question": "Ikkilik sanoq tizimida 1102+1012  qo’shilsa   nechaga teng bo'ladi?",
-    "options": [
-      "1011",
-      "101",
-      "0100",
-      "0010"
-    ],
-    "answer": "1011"
-  },
-  {
-    "id": 176,
-    "question": "C++ dasturida takrorlash usulini aniqlang?",
-    "options": [
-      "do... whil",
-      "food ( f );",
-      "write( f );",
-      "read ( f );"
-    ],
-    "answer": "do... whil"
-  },
-  {
-    "id": 177,
-    "question": "Ushbu matematik   ifodani C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "sqrt(x)",
-      "sqr(x)",
-      "",
-      "(x*x)"
-    ],
-    "answer": "sqrt(x)"
-  },
-  {
-    "id": 178,
-    "question": "C++ tilida qiymat berish buyrug’ini aniqlang?",
-    "options": [
-      "a=sqrt(x)",
-      "a==sqr(x)",
-      "a=",
-      "(x*x)"
-    ],
-    "answer": "a=sqrt(x)"
-  },
-  {
-    "id": 179,
-    "question": "Ushbu matematik   ifodani C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "pow(x,1./m)",
-      "sqr(x)",
-      "pow(1/m,1)",
-      "sqrt(x)"
-    ],
-    "answer": "pow(x,1./m)"
-  },
-  {
-    "id": 180,
-    "question": "Ushbu matematik    ifodani C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "abs(x)",
-      "sqr(x)",
-      "pow(1/m,1)",
-      "sqrt(x)"
-    ],
-    "answer": "abs(x)"
-  },
-  {
-    "id": 181,
-    "question": "Arccos2x     ifodani C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "acos(2*x)",
-      "acos(2x)",
-      "acos2(x)",
-      "acos(x)"
-    ],
-    "answer": "acos(2*x)"
-  },
-  {
-    "id": 182,
-    "question": "Arctg2x     ifodani  C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "Pow(atan(x),2)",
-      "Atan2(x)",
-      "Atan(2x)",
-      "Atan(2*x)"
-    ],
-    "answer": "Pow(atan(x),2)"
-  },
-  {
-    "id": 183,
-    "question": "Arctgx+3    ifodani  C++ dasturida  yozilishini aniqlang?",
-    "options": [
-      "Atan(x+3)",
-      "xatan(x)",
-      "atan(x*x)",
-      "atan(xx)"
-    ],
-    "answer": "Atan(x+3)"
-  },
-  {
-    "id": 184,
-    "question": "Hisoblash tarmoqlarning qanday turlarini bilasiz?",
-    "options": [
-      "lan, man, wan",
-      "mintaqaviy, aloxida, quyi",
-      "lokal, taqsimlangan, yuqori",
-      "lokal, dialogli, matnli"
-    ],
-    "answer": "lan, man, wan"
-  },
-  {
-    "id": 185,
-    "question": "Dasturiy ta’minot tarkibiga nimalar kiradi?",
-    "options": [
-      "Tizimli va amaliy dasturiy ta’minot",
-      "Amaliy, grafik dasturlar",
-      "Maxsus dasturlar",
-      "Axborot taminoti"
-    ],
-    "answer": "Tizimli va amaliy dasturiy ta’minot"
-  },
-  {
-    "id": 186,
-    "question": "Skaner nima ?",
-    "options": [
-      "Tasvirlarni elektron shaklga o‘tkazuvchi qurilma",
-      "Tarmoqda ishlash vositasi",
-      "Bosmaga chiqaruvchi qurilma",
-      "Malumotlarni kiritish"
-    ],
-    "answer": "Tasvirlarni elektron shaklga o‘tkazuvchi qurilma"
-  },
-  {
-    "id": 187,
-    "question": "Ikkilik sanoq tizimida 110012 soni o'nlik tizimida nechaga teng bo'ladi?",
-    "options": [
-      "25",
-      "16",
-      "24",
-      "28"
-    ],
-    "answer": "25"
-  },
-  {
-    "id": 188,
-    "question": "Sakkizlik sanoq tizimida 1+7 nechaga teng bo'ladi?",
-    "options": [
-      "10",
-      "8",
-      "7",
-      "11"
-    ],
-    "answer": "10"
-  },
-  {
-    "id": 189,
-    "question": "Funksional tugmalar to’g’ri keltirilgan qatorni toping?",
-    "options": [
-      "F1,…,F12",
-      "Ctrl1,…,ctrl12",
-      "Alt",
-      "Shift"
-    ],
-    "answer": "F1,…,F12"
-  },
-  {
-    "id": 190,
-    "question": "Microsoft Excel dasturida sonning kvadrat ildizini hisoblovchi funksiya qanday nomlanadi?",
-    "options": [
-      "Koren",
-      "Znak",
-      "Kvadrat",
-      "Abs"
-    ],
-    "answer": "Koren"
-  },
-  {
-    "id": 191,
-    "question": "Microsoft Excel dasturida sonni faktorialini hisoblovchi funksiya qanday nomlanadi?",
-    "options": [
-      "FAKTR",
-      "STEPEN",
-      "OSTAT",
-      "KOREN"
-    ],
-    "answer": "FAKTR"
-  },
-  {
-    "id": 192,
-    "question": "Excel dasturida A1=5, B1=3 bo'lsa C3=A1^B1 yacheyka qiymati nechaga teng bo'ladi?",
-    "options": [
-      "125",
-      "18",
-      "225",
-      "15"
-    ],
-    "answer": "125"
-  },
-  {
-    "id": 193,
-    "question": "Axborot ta’lim tarmog’i internetdagi sayt nomini ko’rsating",
-    "options": [
-      "ziyonet.uz",
-      "mtrk.uz",
-      "google.uz",
-      "www"
-    ],
-    "answer": "ziyonet.uz"
-  },
-  {
-    "id": 194,
-    "question": "Milliy axborot qidiruv tizimi internetdagi sayt nomini ko’rsating",
-    "options": [
-      "www.uz",
-      "edu.uz",
-      "ziyonet.uz",
-      "mtrk.uz"
-    ],
-    "answer": "www.uz"
-  },
-  {
-    "id": 195,
-    "question": "Global tarmoqqa ulanish uchun qanday qurilma bo‘lishi kerak ?",
-    "options": [
-      "Modem",
-      "Videokarta",
-      "Tarmoq platasi",
-      "Tovush platasi"
-    ],
-    "answer": "Modem"
-  },
-  {
-    "id": 196,
-    "question": "Internet tarmog‘i nima ?",
-    "options": [
-      "Kompyuterlarning o‘zaro bog‘langan global tarmog‘i",
-      "Shaharlararo kompyuter tarmog‘i",
-      "Markaziy kompyuter bilan bog‘langan tarmoq",
-      "Kompyuterlarning o‘zaro bog‘langan lokal tarmog‘i"
-    ],
-    "answer": "Kompyuterlarning o‘zaro bog‘langan global tarmog‘i"
+    "answer": "PowerPoint"
   }
 ];

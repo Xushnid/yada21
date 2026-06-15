@@ -1,815 +1,106 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test Tizimi - Final</title>
-    <style>
-        :root {
-            --primary: #3b82f6;
-            --primary-dark: #2563eb;
-            --success: #22c55e;
-            --danger: #ef4444;
-            --warning-bg: #fff1f2;
-            --warning-border: #fda4af;
-            --bg: #f1f5f9;
-            --card-bg: #ffffff;
-            --text: #0f172a;
-            --gray: #64748b;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
-        
-        body { background-color: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
-
-        /* Header */
-        header {
-            background: var(--card-bg);
-            padding: 15px 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary); cursor: pointer; text-transform: uppercase; }
-        .nav-btn { background: transparent; border: 1px solid var(--gray); padding: 8px 16px; border-radius: 6px; color: var(--text); cursor: pointer; font-size: 0.9rem; min-height: 44px; }
-
-        /* Mobile Menu Toggle */
-        .menu-toggle {
-            display: none;
-            background: transparent;
-            border: none;
-            cursor: pointer;
-            padding: 8px;
-            min-width: 44px;
-            min-height: 44px;
-        }
-        .menu-toggle span {
-            display: block;
-            width: 24px;
-            height: 3px;
-            background: var(--text);
-            margin: 5px 0;
-            border-radius: 2px;
-            transition: all 0.3s ease;
-        }
-        .menu-toggle.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 5px);
-        }
-        .menu-toggle.active span:nth-child(2) {
-            opacity: 0;
-        }
-        .menu-toggle.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(7px, -6px);
-        }
-
-        /* Container */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px 15px;
-            flex: 1;
-            width: 100%;
-        }
-
-        /* Screens */
-        .screen { display: none; }
-        .screen.active { display: block; animation: fadeEffect 0.3s; }
-        @keyframes fadeEffect { from {opacity: 0; transform: translateY(5px);} to {opacity: 1; transform: translateY(0);} }
-
-        /* Home Cards */
-        .home-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 20px;
-            margin-top: 40px;
-        }
-        @media (min-width: 600px) { .home-grid { grid-template-columns: 1fr 1fr; } }
-        
-        .mode-card {
-            background: var(--card-bg);
-            padding: 40px;
-            border-radius: 16px;
-            text-align: center;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            cursor: pointer;
-            transition: all 0.2s ease;
-            border: 2px solid transparent;
-            user-select: none; /* Matn belgilashni o'chirish */
-        }
-        .mode-card:hover { transform: translateY(-3px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); border-color: var(--primary); }
-        .mode-card:active { transform: scale(0.98); background: #f8fafc; }
-        
-        .mode-card h2 { color: var(--primary); margin-bottom: 10px; font-size: 1.5rem; }
-        .mode-card p { color: var(--gray); font-size: 0.95rem; line-height: 1.5; }
-
-        /* Questions */
-        .question-card {
-            background: var(--card-bg);
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-            margin-bottom: 15px;
-        }
-        .q-header { display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 0.85rem; color: var(--gray); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
-        .q-text { font-size: 1.15rem; font-weight: 600; margin-bottom: 25px; line-height: 1.6; word-wrap: break-word; overflow-wrap: break-word; }
-        
-        .options-list { display: flex; flex-direction: column; gap: 10px; }
-        .option-btn {
-            background: #f8fafc;
-            border: 2px solid #e2e8f0;
-            padding: 16px;
-            border-radius: 10px;
-            text-align: left;
-            cursor: pointer;
-            font-size: 1rem;
-            color: var(--text);
-            transition: all 0.2s;
-            position: relative;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-            white-space: normal;
-            line-height: 1.5;
-        }
-        .option-btn:hover { border-color: #cbd5e1; background: #fff; }
-        
-        /* Study Mode Styles */
-        .option-btn.correct { background: #dcfce7; border-color: var(--success); color: #14532d; }
-        .option-btn.wrong { background: #fee2e2; border-color: var(--danger); color: #7f1d1d; }
-
-        /* Exam Mode Styles */
-        .option-btn.selected { border-color: var(--primary); background: #eff6ff; color: var(--primary-dark); font-weight: 600; }
-
-        /* Exam Navigation Grid */
-        .exam-nav-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
-            gap: 8px;
-            margin-top: 15px;
-        }
-        @media (min-width: 768px) {
-            .exam-nav-grid {
-                grid-template-columns: repeat(10, 1fr);
-            }
-        }
-        @media (max-width: 480px) {
-            .exam-nav-grid {
-                grid-template-columns: repeat(8, 1fr);
-                gap: 6px;
-            }
-        }
-        @media (max-width: 360px) {
-            .exam-nav-grid {
-                grid-template-columns: repeat(6, 1fr);
-                gap: 4px;
-            }
-        }
-        .grid-item {
-            aspect-ratio: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #cbd5e1;
-            border-radius: 6px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: #475569;
-            cursor: pointer;
-            transition: all 0.1s;
-            min-width: 40px;
-            min-height: 40px;
-        }
-        .grid-item.active { background: #fff; border: 2px solid var(--primary); color: var(--primary); transform: scale(1.1); }
-        .grid-item.answered { background: var(--primary); color: #fff; border: none; }
-
-        /* Buttons */
-        .controls { display: flex; gap: 12px; margin-top: 25px; }
-        .btn {
-            flex: 1;
-            padding: 14px;
-            border-radius: 10px;
-            border: none;
-            cursor: pointer;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: background 0.2s;
-            min-height: 48px;
-        }
-        .btn-prev { background: #e2e8f0; color: #334155; }
-        .btn-next { background: var(--primary); color: #fff; }
-        .btn-next:disabled { background: #94a3b8; cursor: not-allowed; opacity: 0.7; }
-        .btn-finish { background: var(--danger); color: #fff; }
-
-        /* Results */
-        .result-summary { text-align: center; background: var(--card-bg); padding: 30px; border-radius: 16px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-bottom: 25px; }
-        .score-display { font-size: 3rem; font-weight: 800; color: var(--primary); margin: 10px 0; }
-        
-        .result-item { background: var(--card-bg); border: 1px solid #e2e8f0; border-radius: 10px; padding: 15px; margin-bottom: 12px; }
-        .result-item.skipped { border: 2px solid var(--warning-border); background: var(--warning-bg); }
-        .skipped-label { color: var(--danger); font-weight: bold; font-size: 0.8rem; display: block; margin-bottom: 5px; text-transform: uppercase; }
-
-        .res-opt { padding: 10px; margin: 5px 0; border-radius: 6px; font-size: 0.95rem; border: 1px solid transparent; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.4; }
-        .result-item h4 { word-wrap: break-word; overflow-wrap: break-word; line-height: 1.5; margin-bottom: 10px; }
-        .res-opt.is-correct { background: #dcfce7; color: #15803d; border-color: #86efac; font-weight: 600; }
-        .res-opt.user-wrong { background: #fee2e2; color: #b91c1c; border-color: #fca5a5; text-decoration: line-through; }
-
-.btn-link {
-            background: var(--primary);
-            color: white;
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: background 0.2s;
-            text-align: center;
-            width: 100%;
-        }
-        
-        .subject-card:hover .btn-link { background: var(--primary-dark); }
-
-        /* Mobile */
-        @media (max-width: 768px) {
-            .container { padding: 15px 10px; }
-            .question-card { padding: 18px 14px; }
-            .q-text { font-size: 1.05rem; margin-bottom: 18px; }
-            .option-btn { padding: 14px 12px; font-size: 0.93rem; min-height: 48px; }
-            .exam-nav-grid { grid-template-columns: repeat(8, 1fr); gap: 6px; }
-            .grid-item { font-size: 0.7rem; min-width: 36px; min-height: 36px; }
-            .result-summary { padding: 20px 15px; }
-            .score-display { font-size: 2.5rem; }
-            .result-item { padding: 12px 10px; }
-            .res-opt { padding: 8px; font-size: 0.88rem; }
-            .menu-toggle { display: block; }
-        }
-
-        @media (max-width: 480px) {
-            .container { padding: 12px 8px; }
-            .question-card { padding: 15px 12px; border-radius: 10px; }
-            .q-header { margin-bottom: 14px; font-size: 0.78rem; flex-wrap: wrap; gap: 5px; }
-            .q-text { font-size: 0.95rem; margin-bottom: 15px; line-height: 1.5; }
-            .options-list { gap: 8px; }
-            .option-btn { padding: 12px 10px; font-size: 0.88rem; border-radius: 8px; line-height: 1.45; min-height: 44px; }
-            .exam-nav-grid { grid-template-columns: repeat(8, 1fr); gap: 4px; }
-            .grid-item { font-size: 0.65rem; min-width: 32px; min-height: 32px; border-radius: 4px; }
-            .controls { gap: 8px; margin-top: 18px; flex-wrap: wrap; }
-            .btn { font-size: 0.85rem; padding: 12px 8px; border-radius: 8px; min-height: 44px; }
-            .mode-card { padding: 25px; }
-            .mode-card h2 { font-size: 1.3rem; }
-            .mode-card p { font-size: 0.88rem; }
-            .result-summary { padding: 18px 12px; border-radius: 12px; }
-            .score-display { font-size: 2.2rem; }
-            .result-item { padding: 10px 8px; border-radius: 8px; }
-            .result-item h4 { font-size: 0.9rem; }
-            .res-opt { padding: 7px 8px; font-size: 0.82rem; }
-            .logo { font-size: 1rem; }
-            header { padding: 12px 15px; }
-        }
-
-        @media (max-width: 360px) {
-            .q-text { font-size: 0.88rem; }
-            .option-btn { padding: 10px 8px; font-size: 0.82rem; min-height: 40px; }
-            .grid-item { font-size: 0.6rem; min-width: 28px; min-height: 28px; }
-            .mode-card { padding: 20px; }
-            .btn { font-size: 0.8rem; padding: 10px 6px; }
-        }
-
-        /* Test Count Selection Modal */
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.5);
-            z-index: 1000;
-            justify-content: center;
-            align-items: center;
-        }
-        .modal-overlay.active {
-            display: flex;
-        }
-        .modal-content {
-            background: var(--card-bg);
-            padding: 30px;
-            border-radius: 16px;
-            max-width: 400px;
-            width: 90%;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-        }
-        .modal-title {
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin-bottom: 20px;
-            text-align: center;
-            color: var(--primary);
-        }
-        .count-options {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-        .count-option {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            cursor: pointer;
-        }
-        .count-option input[type="radio"] {
-            display: none;
-        }
-        .count-label {
-            padding: 12px 8px;
-            border: 2px solid #e2e8f0;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 1.1rem;
-            transition: all 0.2s;
-            min-width: 50px;
-            text-align: center;
-        }
-        .count-option input[type="radio"]:checked + .count-label {
-            border-color: var(--primary);
-            background: #eff6ff;
-            color: var(--primary);
-        }
-        .count-option:hover .count-label {
-            border-color: var(--primary);
-        }
-        .modal-actions {
-            display: flex;
-            gap: 10px;
-        }
-        .modal-actions .btn {
-            flex: 1;
-        }
-
-        @media (max-width: 480px) {
-            .count-options {
-                grid-template-columns: repeat(3, 1fr);
-            }
-            .modal-content {
-                padding: 20px;
-            }
-            .modal-title {
-                font-size: 1.1rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DTBTI</title>
+  <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <header class="app-header">
+    <div id="brand" class="brand">Test portali</div>
+    <div class="header-right">
+      <button id="header-back" class="header-back" type="button" hidden>Rejim tanlashga qaytish</button>
+      <div id="header-title" class="header-title"></div>
+    </div>
+  </header>
 
-    <header>
-        <div class="logo" onclick="app.goHome()">TEST MASTER</div>
-        <button class="menu-toggle" id="menu-toggle" onclick="toggleMobileMenu()">
-            <span></span>
-            <span></span>
-            <span></span>
+  <main class="container">
+    <section id="home-screen" class="screen active">
+      <div class="cards-grid">
+        <button id="start-study" class="mode-card" type="button">
+          <div class="icon-box">📖</div>
+          <h2>O'rganish</h2>
+          <p class="card-text">Savollar ketma-ket beriladi. Javob tanlangach to'g'ri variant ko'rsatiladi.</p>
+          <div class="card-action">Boshlash</div>
         </button>
-        <button class="nav-btn" onclick="app.goHome()">Chiqish</button>
-    </header>
+        <button id="choose-exam" class="mode-card" type="button">
+          <div class="icon-box">✓</div>
+          <h2>Test topshirish</h2>
+          <p class="card-text">Tasodifiy savollar, savollar sonini tanlash va batafsil natija.</p>
+          <div class="card-action">Tanlash</div>
+        </button>
+      </div>
+      <div class="home-actions">
+        <a id="back-home" class="btn btn-secondary home-back-btn" href="../index.html">Asosiy sahifa</a>
+      </div>
+      <p id="subject-title" class="subject-note"></p>
+    </section>
 
-    <div class="container">
-        
-        <!-- 1. BOSH SAHIFA -->
-        <div id="home-screen" class="screen active">
-            <div class="home-grid">
-                <!-- onclick hodisalari JS yuklangandan keyin ishlaydi -->
-                <div class="mode-card" onclick="app.startStudyMode()">
-                    <h2>📖 Yodlash</h2>
-                    <p>Barcha savollar ketma-ketlikda. <br>To'g'ri javobni o'rganish rejimi.</p>
-                </div>
-                <div class="mode-card" onclick="app.openCountModal()">
-                    <h2>📝 Test Yechish</h2>
-                    <p>Random savollar. <br>Natija va xatolarni tahlil qilish.</p>
-                </div>
-				<a href="../index.html"> <div class="btn-link">Ortga</div></a>
-            </div>
+    <section id="study-screen" class="screen">
+      <div class="question-card">
+        <div class="q-header">
+          <span id="study-counter">Savol 1</span>
+          <span>O'rganish</span>
         </div>
+        <div id="study-question-text" class="q-text"></div>
+        <div id="study-options" class="options-list"></div>
+      </div>
+      <div class="controls study-controls">
+        <button id="study-prev" class="btn btn-secondary" type="button">Orqaga</button>
+        <button id="study-next" class="btn btn-primary" type="button" disabled>Keyingi</button>
+      </div>
+    </section>
 
-        <!-- 2. YODLASH SAHIFASI -->
-        <div id="study-screen" class="screen">
-            <div class="question-card">
-                <div class="q-header">
-                    <span id="study-counter">0/0</span>
-                    <span>YODLASH</span>
-                </div>
-                <div id="study-question-text" class="q-text">Savol...</div>
-                <div id="study-options" class="options-list"></div>
-            </div>
-            <div class="controls">
-                <button class="btn btn-prev" onclick="app.studyPrev()">Orqaga</button>
-                <button id="study-next-btn" class="btn btn-next" onclick="app.studyNext()" disabled>Keyingi</button>
-            </div>
+    <section id="exam-screen" class="screen">
+      <div class="question-card">
+        <div class="q-header">
+          <span id="exam-counter">Savol 1</span>
+          <span id="exam-label">Test topshirish</span>
         </div>
+        <div id="exam-question-text" class="q-text"></div>
+        <div id="exam-options" class="options-list"></div>
+      </div>
+      <div id="exam-grid" class="exam-nav-grid"></div>
+      <div class="controls">
+        <button id="exam-prev" class="btn btn-secondary" type="button">Orqaga</button>
+        <button id="exam-finish" class="btn btn-danger" type="button">Yakunlash</button>
+        <button id="exam-next" class="btn btn-primary" type="button">Keyingi</button>
+      </div>
+    </section>
 
-        <!-- 3. TEST YECHISH (EXAM) SAHIFASI -->
-        <div id="exam-screen" class="screen">
-            <div class="question-card">
-                <div class="q-header">
-                    <span id="exam-counter">Savol: 1</span>
-                    <span style="color:var(--danger)">SINOV</span>
-                </div>
-                <div id="exam-question-text" class="q-text">Savol...</div>
-                <div id="exam-options" class="options-list"></div>
-            </div>
+    <section id="result-screen" class="screen">
+      <div class="result-summary">
+        <h2>Natijangiz</h2>
+        <div class="score-display"><span id="res-score">0</span> / <span id="res-total">0</span></div>
+        <p id="res-percent">0%</p>
+        <button id="result-home" class="btn btn-primary" type="button">Rejim tanlashga qaytish</button>
+      </div>
+      <div id="detailed-results" class="result-list"></div>
+    </section>
+  </main>
 
-            <!-- Navigatsiya paneli (kichik kataklar) -->
-            <div id="exam-grid" class="exam-nav-grid"></div>
-
-            <div class="controls">
-                <button class="btn btn-prev" onclick="app.examPrev()">Orqaga</button>
-                <button class="btn btn-finish" onclick="app.finishExam()">Yakunlash</button>
-                <button class="btn btn-next" onclick="app.examNext()">Keyingi</button>
-            </div>
-        </div>
-
-        <!-- 4. NATIJA SAHIFASI -->
-        <div id="result-screen" class="screen">
-            <div class="result-summary">
-                <h3>Sizning Natijangiz</h3>
-                <div class="score-display"><span id="res-score">0</span> / <span id="res-total">0</span></div>
-                <p id="res-percent" style="color:var(--gray); font-weight:600;">0%</p>
-                <button class="btn btn-next" style="margin-top:20px;" onclick="app.goHome()">Bosh sahifaga qaytish</button>
-            </div>
-            <div id="detailed-results"></div>
-        </div>
-
+  <div id="count-modal" class="modal-overlay">
+    <div class="modal-box">
+      <h3>Nechta savol yechilsin?</h3>
+      <p>Savollar tasodifiy tanlanadi.</p>
+      <div class="count-buttons">
+        <button class="count-btn" data-count="10" type="button">10</button>
+        <button class="count-btn" data-count="20" type="button">20</button>
+        <button class="count-btn" data-count="30" type="button">30</button>
+      </div>
+      <button id="modal-cancel" class="modal-cancel" type="button">Bekor qilish</button>
     </div>
+  </div>
 
-    <!-- Test Count Selection Modal -->
-    <div id="count-modal" class="modal-overlay">
-        <div class="modal-content">
-            <div class="modal-title">Testlar sonini tanlang</div>
-            <div class="count-options">
-                <label class="count-option">
-                    <input type="radio" name="testCount" value="10" onchange="app.updateCountPreview()">
-                    <span class="count-label">10</span>
-                </label>
-                <label class="count-option">
-                    <input type="radio" name="testCount" value="20" checked onchange="app.updateCountPreview()">
-                    <span class="count-label">20</span>
-                </label>
-                <label class="count-option">
-                    <input type="radio" name="testCount" value="30" onchange="app.updateCountPreview()">
-                    <span class="count-label">30</span>
-                </label>
-                <label class="count-option">
-                    <input type="radio" name="testCount" value="40" onchange="app.updateCountPreview()">
-                    <span class="count-label">40</span>
-                </label>
-                <label class="count-option">
-                    <input type="radio" name="testCount" value="50" onchange="app.updateCountPreview()">
-                    <span class="count-label">50</span>
-                </label>
-            </div>
-            <div id="count-preview" style="text-align: center; color: var(--gray); margin-bottom: 15px; font-size: 0.9rem;">
-                Tanlangan: 20 ta savol
-            </div>
-            <div class="modal-actions">
-                <button class="btn btn-prev" onclick="app.closeCountModal()">Bekor qilish</button>
-                <button class="btn btn-next" onclick="app.startExamModeWithCount()">Boshlash</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Test ma'lumotlari tashqi JS fayldan yuklanadi -->
-    <script src="../data/test2.js"></script>
-
-    <script>
-       
-        
-       
-
-        // ----------------------------------------------------
-        // DASTUR MANTIG'I
-        // ----------------------------------------------------
-
-        class TestApp {
-            constructor(data) {
-                this.db = data;
-                
-                // Yodlash rejimi o'zgaruvchilari
-                this.studyIndex = 0;
-                
-                // Imtihon rejimi o'zgaruvchilari
-                this.examData = []; 
-                this.examAnswers = {}; 
-                this.examCurrentIndex = 0;
-            }
-
-            // Yordamchi: Ekranni almashtirish
-            showScreen(id) {
-                document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-                document.getElementById(id).classList.add('active');
-                window.scrollTo(0, 0);
-            }
-
-            // Yordamchi: Arrayni aralashtirish (Random)
-            shuffle(array) {
-                let currentIndex = array.length, randomIndex;
-                while (currentIndex != 0) {
-                    randomIndex = Math.floor(Math.random() * currentIndex);
-                    currentIndex--;
-                    [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
-                }
-                return array;
-            }
-
-            goHome() {
-                if(document.getElementById('home-screen').classList.contains('active')) return;
-
-                if(confirm("Bosh sahifaga qaytasizmi? Joriy jarayon bekor qilinadi.")) {
-                    this.showScreen('home-screen');
-                }
-            }
-            
-            // Mobile menu toggle
-            toggleMobileMenu() {
-                const menuToggle = document.getElementById('menu-toggle');
-                menuToggle.classList.toggle('active');
-            }
-            
-            // Test count selection
-            selectedTestCount = 20; // Default value
-            
-            openCountModal() {
-                document.getElementById('count-modal').classList.add('active');
-            }
-            
-            closeCountModal() {
-                document.getElementById('count-modal').classList.remove('active');
-            }
-            
-            updateCountPreview() {
-                const selected = document.querySelector('input[name="testCount"]:checked');
-                this.selectedTestCount = parseInt(selected.value);
-                document.getElementById('count-preview').innerText = `Tanlangan: ${this.selectedTestCount} ta savol`;
-            }
-            
-            startExamModeWithCount() {
-                this.closeCountModal();
-                this.startExamMode(this.selectedTestCount);
-            }
-
-            // ----------------------------------------------------
-            // 1. YODLASH REJIMI
-            // ----------------------------------------------------
-
-            startStudyMode() {
-                if(this.db.length === 0) { alert("Testlar bazasi bo'sh!"); return; }
-                this.studyIndex = 0;
-                this.showScreen('study-screen');
-                this.loadStudyQuestion();
-            }
-
-            loadStudyQuestion() {
-                const q = this.db[this.studyIndex];
-                // Variantlarni har safar aralashtirish
-                const currentOptions = this.shuffle([...q.options]);
-
-                document.getElementById('study-counter').innerText = `${this.studyIndex + 1} / ${this.db.length}`;
-                document.getElementById('study-question-text').innerText = q.question;
-                
-                const optionsContainer = document.getElementById('study-options');
-                optionsContainer.innerHTML = '';
-
-                currentOptions.forEach((opt) => {
-                    const btn = document.createElement('button');
-                    btn.className = 'option-btn';
-                    btn.innerText = opt;
-                    btn.onclick = () => this.checkStudyAnswer(btn, opt, q.answer);
-                    optionsContainer.appendChild(btn);
-                });
-
-                document.getElementById('study-next-btn').disabled = true;
-            }
-
-            checkStudyAnswer(btnElement, selectedOpt, correctOpt) {
-                // Agar allaqachon belgilangan bo'lsa (yashil bo'lsa), qayta bosishni oldini olish
-                if(document.querySelector('.option-btn.correct')) return;
-
-                if (selectedOpt === correctOpt) {
-                    btnElement.classList.add('correct');
-                    document.getElementById('study-next-btn').disabled = false;
-                } else {
-                    btnElement.classList.add('wrong');
-                }
-            }
-
-            studyNext() {
-                if (this.studyIndex < this.db.length - 1) {
-                    this.studyIndex++;
-                    this.loadStudyQuestion();
-                } else {
-                    alert("Tabriklaymiz! Barcha testlarni yodlab bo'ldingiz.");
-                    this.showScreen('home-screen');
-                }
-            }
-
-            studyPrev() {
-                if (this.studyIndex > 0) {
-                    this.studyIndex--;
-                    this.loadStudyQuestion();
-                    // Ortga qaytganda 'Keyingi' tugmasini ochiq qoldiramiz
-                    document.getElementById('study-next-btn').disabled = false;
-                }
-            }
-
-            // ----------------------------------------------------
-            // 2. IMTIHON (TEST YECHISH) REJIMI
-            // ----------------------------------------------------
-
-            startExamMode(count = 20) {
-                if(this.db.length === 0) { alert("Testlar bazasi bo'sh!"); return; }
-
-                // 1. Barcha savollarni aralashtirish
-                const shuffledAll = this.shuffle([...this.db]);
-
-                // 2. Tanlangan miqdordagi savollarni olish
-                const limit = Math.min(shuffledAll.length, count);
-
-                this.examData = shuffledAll.slice(0, limit).map(q => {
-                    return {
-                        ...q,
-                        // Variantlarni shu yerda fiksatsiya qilamiz (bir marta aralashadi)
-                        fixedOptions: this.shuffle([...q.options])
-                    };
-                });
-
-                this.examAnswers = {}; 
-                this.examCurrentIndex = 0;
-                
-                this.renderExamGrid();
-                this.loadExamQuestion();
-                this.showScreen('exam-screen');
-            }
-
-            renderExamGrid() {
-                const grid = document.getElementById('exam-grid');
-                grid.innerHTML = '';
-                
-                // CSS grid ustunlarini dinamik moslash (agar savol kam bo'lsa)
-                // Lekin siz "har safar 50 ta" degansiz, agar kam bo'lsa ham chiroyli turadi
-                
-                this.examData.forEach((_, idx) => {
-                    const el = document.createElement('div');
-                    let className = 'grid-item';
-                    
-                    if (idx === this.examCurrentIndex) className += ' active';
-                    if (this.examAnswers[idx] !== undefined) className += ' answered';
-                    
-                    el.className = className;
-                    el.innerText = idx + 1;
-                    el.onclick = () => this.jumpToQuestion(idx);
-                    grid.appendChild(el);
-                });
-            }
-
-            loadExamQuestion() {
-                const q = this.examData[this.examCurrentIndex];
-                const savedAnswer = this.examAnswers[this.examCurrentIndex];
-
-                // Headerdagi hisoblagich
-                document.getElementById('exam-counter').innerText = `Savol: ${this.examCurrentIndex + 1} / ${this.examData.length}`;
-                document.getElementById('exam-question-text').innerText = q.question;
-                
-                const container = document.getElementById('exam-options');
-                container.innerHTML = '';
-
-                q.fixedOptions.forEach((opt) => {
-                    const btn = document.createElement('button');
-                    btn.className = 'option-btn';
-                    
-                    // Oldin belgilangan javobni tiklash
-                    if (savedAnswer === opt) {
-                        btn.classList.add('selected');
-                    }
-
-                    btn.innerText = opt;
-                    btn.onclick = () => this.selectExamAnswer(opt);
-                    container.appendChild(btn);
-                });
-
-                // Gridni faqat vizual yangilash
-                this.renderExamGrid();
-            }
-
-            selectExamAnswer(optionValue) {
-                // Javobni saqlaymiz
-                this.examAnswers[this.examCurrentIndex] = optionValue;
-                
-                // UI da darhol ko'rsatish
-                const buttons = document.querySelectorAll('#exam-options .option-btn');
-                buttons.forEach(btn => {
-                    if (btn.innerText === optionValue) btn.classList.add('selected');
-                    else btn.classList.remove('selected');
-                });
-                
-                // Gridni rangini yangilash
-                this.renderExamGrid();
-            }
-
-            jumpToQuestion(index) {
-                this.examCurrentIndex = index;
-                this.loadExamQuestion();
-            }
-
-            examNext() {
-                if (this.examCurrentIndex < this.examData.length - 1) {
-                    this.examCurrentIndex++;
-                    this.loadExamQuestion();
-                }
-            }
-
-            examPrev() {
-                if (this.examCurrentIndex > 0) {
-                    this.examCurrentIndex--;
-                    this.loadExamQuestion();
-                }
-            }
-
-            finishExam() {
-                const total = this.examData.length;
-                const answeredCount = Object.keys(this.examAnswers).length;
-                
-                let message = "Testni yakunlab natijalarni ko'rasizmi?";
-                if (answeredCount < total) {
-                    message = `Diqqat! Siz ${total} ta savoldan faqat ${answeredCount} tasiga javob berdingiz.\n\nBaribir yakunlaysizmi?`;
-                }
-
-                if (confirm(message)) {
-                    this.calculateResults();
-                }
-            }
-
-            // ----------------------------------------------------
-            // 3. NATIJALARNI HISOBLASH
-            // ----------------------------------------------------
-
-            calculateResults() {
-                let correctCount = 0;
-                const resultContainer = document.getElementById('detailed-results');
-                resultContainer.innerHTML = '';
-
-                this.examData.forEach((q, idx) => {
-                    const userAnswer = this.examAnswers[idx];
-                    const isCorrect = userAnswer === q.answer;
-                    const isSkipped = userAnswer === undefined;
-                    
-                    if (isCorrect) correctCount++;
-
-                    // HTML element yaratish
-                    const item = document.createElement('div');
-                    item.className = 'result-item';
-                    
-                    if (isSkipped) {
-                        item.classList.add('skipped');
-                    }
-
-                    const skippedHtml = isSkipped ? '<span class="skipped-label">⚠️ Belgilanmagan</span>' : '';
-
-                    let optionsHTML = '';
-                    q.fixedOptions.forEach(opt => {
-                        let classStr = 'res-opt';
-                        let extra = '';
-
-                        if (opt === q.answer) {
-                            classStr += ' is-correct'; // Yashil
-                            extra = " (To'g'ri)";
-                        } else if (opt === userAnswer) {
-                            classStr += ' user-wrong'; // Qizil (User xatosi)
-                        }
-
-                        optionsHTML += `<div class="${classStr}">${opt}${extra}</div>`;
-                    });
-
-                    item.innerHTML = `
-                        ${skippedHtml}
-                        <h4>${idx + 1}. ${q.question}</h4>
-                        ${optionsHTML}
-                    `;
-                    resultContainer.appendChild(item);
-                });
-
-                // Natija raqamlari
-                const total = this.examData.length;
-                document.getElementById('res-score').innerText = correctCount;
-                document.getElementById('res-total').innerText = total;
-                document.getElementById('res-percent').innerText = Math.round((correctCount / total) * 100) + '%';
-                
-                this.showScreen('result-screen');
-            }
-        }
-
-        // Ilovani ishga tushirish
-        // Bu qism HTML yuklangandan so'ng ishlaydi, shuning uchun onclick funksiyalar bemalol "app" ni ko'radi.
-        const app = new TestApp(test2Data);
-
-    </script>
+  <script src="../data/test2.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+    TestPortal.initSubject({
+      subjectName: 'DTBTI',
+      data: test2Data,
+      homeUrl: '../index.html'
+    });
+  </script>
 </body>
 </html>

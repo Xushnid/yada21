@@ -1,1114 +1,2158 @@
-// Informatika testlari
+// Amaliy dasturlar paketi
 const test1Data = [
   {
     "id": 1,
-    "question": "LabVIEW da yuzadagi panel nima?",
+    "question": "Quyidagilar ichidan eng katta axborot o’lchov birligini ko’rsating.",
     "options": [
-      "virtual uskunaning interfaol foydalanadigan interfeysi deb aytiladi",
-      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
-      "foydalanuvchi kiritadigan ma'lumotlar",
-      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
+      "Gigabaytga",
+      "Bit",
+      "Bayt",
+      "Megabayt"
     ],
-    "answer": "virtual uskunaning interfaol foydalanadigan interfeysi deb aytiladi"
+    "answer": "Gigabaytga"
   },
   {
     "id": 2,
-    "question": "LabVIEW da diagrammalar-bloki nima?",
+    "question": "Printer bu",
     "options": [
-      "LabVIEW grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "foydalanuvchi kiritadigan ma'lumotlar",
-      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
+      "Chiqarish qurilmasi",
+      "Ma’lumotni yozish qurilmasi",
+      "Ma’lumotni kiritish qurilmasi",
+      "Ma’lumotni o’qish qurilmasi"
     ],
-    "answer": "LabVIEW grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi"
+    "answer": "Chiqarish qurilmasi"
   },
   {
     "id": 3,
-    "question": "LabVIEW da \"boshqarish elementi\" nima?",
+    "question": "Vinchester bu---",
     "options": [
-      "foydalanuvchi tomonidan kiritadigan ma'lumotlar to'plami",
-      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
+      "Qattiq magnitli disklarga axborot saqlovchi qurilma",
+      "Egiluvchan disklarda ma’lumotlarni saqlovchi qurilma",
+      "Disketa axborot saqlovchi qurilmalar",
+      "Fleshka axborot saqlovchi qurilmalar"
     ],
-    "answer": "foydalanuvchi tomonidan kiritadigan ma'lumotlar to'plami"
+    "answer": "Qattiq magnitli disklarga axborot saqlovchi qurilma"
   },
   {
     "id": 4,
-    "question": "LabVIEW da \"indikator\" nima?",
+    "question": "Atrof qurilmalariga qaysi qurilmalar kiradi.",
     "options": [
-      "foydalanuvchiga yoki ekranga chiqariladigadigan ma'lumotlar",
-      "foydalanuvchi kiritadigan ma'lumotlar",
-      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
-      "virtual uskunaning interfaol foydalanadigan interfeysi"
+      "Skaner va printerlarga",
+      "Monitor va klaviatura",
+      "Monitor va disk yurituvchi",
+      "klaviatura, monitor"
     ],
-    "answer": "foydalanuvchiga yoki ekranga chiqariladigadigan ma'lumotlar"
+    "answer": "Skaner va printerlarga"
   },
   {
     "id": 5,
-    "question": "Odatda diagrammalar-bloki nimalardan iborta bo'ladi?",
+    "question": "Skaner yordamida qanday axborotlarni kiritish mumkin?",
     "options": [
-      "terminallar, bog'lamlar, o'tkazgichlar",
-      "yuzadagi panel, indikatorlar",
-      "bosqarish elementlari, indikatorlar",
-      "indikatorlar, terminallar"
+      "matnga, rasmga, slaydga, grafikaga, chizma ko’rinishiga ifodalangan tasvirlarni",
+      "Faqat matnli ma’lumotlar ifodalangan tasvirlarni qabul qilish uchun ishlatiladi",
+      "Audio ma’lumotlarni o’z ichiga olgan axborotlarni kiritiladi",
+      "Video ma’lumotlar ifodalangan axborotlarni kiritiladi"
     ],
-    "answer": "terminallar, bog'lamlar, o'tkazgichlar"
+    "answer": "matnga, rasmga, slaydga, grafikaga, chizma ko’rinishiga ifodalangan tasvirlarni"
   },
   {
     "id": 6,
-    "question": "LabVIEW da diagrammalar-blokida bir xil tipdagi boshqarish elementlari va indikatorlar nimasi bilan farqlanadi?",
+    "question": "Fayl nima?",
     "options": [
-      "Terminallar ramkasi yog'on yoki maylinligi bilan",
-      "Terminallar ramkasi rangi bilan",
-      "Terminallar shakli bilan",
-      "Terminallardagi yozuv bilan"
+      "Dasturlar, hujjatlar, ma’lumotlarning ketma-ketligini xotirada biror nom bilan saqlanishi",
+      "Ma’lumotlar, xujjatlar , operatsion tizimlar turlari xotirada biror nom bilan saqlanishiga",
+      "Disk nomi xotirada biror nom bilan saqlanishi",
+      "Kompyuter qurilmasi xotirada biror nom bilan saqlanishi"
     ],
-    "answer": "Terminallar ramkasi yog'on yoki maylinligi bilan"
+    "answer": "Dasturlar, hujjatlar, ma’lumotlarning ketma-ketligini xotirada biror nom bilan saqlanishi"
   },
   {
     "id": 7,
-    "question": "LabVIEW da ma'lumotlar bog'lami nima?",
+    "question": "WINDOWS so’zining ma’nosini ayting",
     "options": [
-      "bu dasturning ixtiyoriy bajariluvchi elementining umumiy nomi",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "foydalanuvchi kiritadigan ma'lumotlar",
-      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
+      "Oynalar, lavxalar",
+      "Dasturlar, jildlar",
+      "Asboblar, fayllar",
+      "Diskli operatsion sistema"
     ],
-    "answer": "bu dasturning ixtiyoriy bajariluvchi elementining umumiy nomi"
+    "answer": "Oynalar, lavxalar"
   },
   {
     "id": 8,
-    "question": "LabVIEW da virtual uskunadagi diagrammalar blokida \"Qo'shish\" funktsiyasi joylashgan. Bu diagramma blokida qanday tipdagi ob'yekt turiga kiradi?",
+    "question": "Microsoft Excel – bu:",
     "options": [
-      "Bog'lam;",
-      "Terminallar;",
-      "O'tkazgichlar;",
-      "O'zgaruvchilar;"
+      "elektronning jadvallar bilan ishlash dasturi",
+      "matn muxarriri bilan ishlash dasturi",
+      "ma’lumotlar bazasi bilan ishlash dasturi",
+      "elektron pochta bilan ishlash dasturi"
     ],
-    "answer": "Bog'lam;"
+    "answer": "elektronning jadvallar bilan ishlash dasturi"
   },
   {
     "id": 9,
-    "question": "LabVIEW dasturini bajarilishini boshqarish tamoyili nima?",
+    "question": "Microsoft Excel dasturi yordamida yaratiladigan hujjatlar qanday ataladi?",
     "options": [
-      "Ma'lumotlar oqimi",
-      "Funktsiya",
-      "O'tkazgichlar",
-      "Bog'lamlar"
+      "Ishlarning kitobi",
+      "Hisobot",
+      "Sayt",
+      "Taqdimot"
     ],
-    "answer": "Ma'lumotlar oqimi"
+    "answer": "Ishlarning kitobi"
   },
   {
     "id": 10,
-    "question": "LabVIEW da VIU(virtual ichki uskuna) nima?",
+    "question": "EXCEL dasturidagi asоsiy menyu nimaga xizmat qiladi?",
     "options": [
-      "bu VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
-      "foydalanuvchi kiritadigan ma'lumotlar"
+      "EXCEL dasturining ko’pgina bu’yruqlarini bajarish uchun",
+      "WORD dasturida ishlash uchun qulayliklarni berish uchun",
+      "Jadvalni tuzish va tahrirlash uchun.",
+      "Menyu bilan ishlash uchun"
     ],
-    "answer": "bu VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz"
+    "answer": "EXCEL dasturining ko’pgina bu’yruqlarini bajarish uchun"
   },
   {
     "id": 11,
-    "question": "LabVIEW da \"Belgi (Label)\" nima?",
+    "question": "EXCEL dasturining ish maydоnida ustunlar qanday belgilangan?",
     "options": [
-      "yuzadagi panel va diagrammalar blokidagi komponentlarni nomlovchi matn bloke",
-      "bu VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "LabVIEW grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi"
+      "Harflar bilan",
+      "Raqamlar bilan",
+      "Rasmlar bilan",
+      "Belgilar bilan"
     ],
-    "answer": "yuzadagi panel va diagrammalar blokidagi komponentlarni nomlovchi matn bloke"
+    "answer": "Harflar bilan"
   },
   {
     "id": 12,
-    "question": "LabVIEW da necha xil belgi turi mavjud?",
+    "question": "Elektrоn jadvalga yangi varaq Excel 2010 da qanday qo’shiladi?",
+    "options": [
+      "«Glavnaya» menyusiga",
+      "«Vstavka» menyusi yordamida",
+      "«Dizayn» menyusi yordamida",
+      "«Vid»menyusida"
+    ],
+    "answer": "«Glavnaya» menyusiga"
+  },
+  {
+    "id": 13,
+    "question": "Kompyuter – bu ...",
+    "options": [
+      "axborotlarning bilan ishlovchi ko’p funksional elektron qurilma",
+      "hisob ishlarini bajaruvchi qurilma",
+      "barcha turdagi axborotlarni saqlash va qayta ishlash qurilmasi",
+      "matnlar bilan ishlovchi qurilma"
+    ],
+    "answer": "axborotlarning bilan ishlovchi ko’p funksional elektron qurilma"
+  },
+  {
+    "id": 14,
+    "question": "Kompyuterning asosiy qurilmalarining to’liq ro’yxatini ko’rsating",
+    "options": [
+      "monitorning, klaviatura, sistema blok",
+      "monitor, qattiq disk, chop etish qurilmasi",
+      "skaner, sichqoncha, monitor, chop etish qurilmasi",
+      "sichqoncha, tezkor xotira, flesh"
+    ],
+    "answer": "monitorning, klaviatura, sistema blok"
+  },
+  {
+    "id": 15,
+    "question": "EXM ning I-avlodga kiritilgan asosiy element…",
+    "options": [
+      "Elektronning lampa",
+      "Tranzistor",
+      "Integral sxema",
+      "Katta integral sxema"
+    ],
+    "answer": "Elektronning lampa"
+  },
+  {
+    "id": 16,
+    "question": "Kompyuterning ishlash tezligi birinchi navbatda nimaga bog’liq?",
+    "options": [
+      "protsessor chastotasiga",
+      "elektr toki kuchlanishiga",
+      "monitorning o’chamiga",
+      "vinchester hajmiga"
+    ],
+    "answer": "protsessor chastotasiga"
+  },
+  {
+    "id": 17,
+    "question": "Microsoft Excel dasturida yangi hujjat yaratilganda, odatda avtomatik ravishda dastur tomonidan unga qanday nom beriladi",
+    "options": [
+      "Kniga1, Kniga2, ...",
+      "Dokument1, Dokument2, …",
+      "Excel1, Excel2 …",
+      "Prezentatsiya1, Prezentatsiya2, …"
+    ],
+    "answer": "Kniga1, Kniga2, ..."
+  },
+  {
+    "id": 18,
+    "question": "Elektron jadval yacheykalariga qanday turdagi ma’lumotlarni kiritish mumkin?",
+    "options": [
+      "Matnli, Sonli va Formulaga",
+      "Faqat Matnli ma’lumotlarni",
+      "Aniq formulalar",
+      "Sonli ma’lumotlar"
+    ],
+    "answer": "Matnli, Sonli va Formulaga"
+  },
+  {
+    "id": 19,
+    "question": "Formulali yacheykalar qanday belgi bilan boshlanadi?",
+    "options": [
+      "«=» belgisidan va «+» belgisidan",
+      "«*» belgisidan va «-» belgisidan",
+      "«!» belgisidan va «/» belgisidan",
+      "«-» belgisidan va «*» belgisidan"
+    ],
+    "answer": "«=» belgisidan va «+» belgisidan"
+  },
+  {
+    "id": 20,
+    "question": "EXCEL 2010 dasturi fayllarining kengaytmasi?",
+    "options": [
+      ".xlsx",
+      ".docx",
+      ".ebx",
+      ".xls"
+    ],
+    "answer": ".xlsx"
+  },
+  {
+    "id": 21,
+    "question": "Yacheyka bu ... .",
+    "options": [
+      "Jadvaldagi manzilning ko’rsatiladigan qator va ustun kesishgan joy",
+      "Jadvaldagi birinchi va ikinchi qatorlar oralig’ida joylashgan elemenlardir",
+      "Jadvaldagi ustunlar oralig’ida joylashgan elemenlardir",
+      "Jadvaldagi qator kesishmasi oralig’ida joylashgan elementdir"
+    ],
+    "answer": "Jadvaldagi manzilning ko’rsatiladigan qator va ustun kesishgan joy"
+  },
+  {
+    "id": 22,
+    "question": "L7 deb nomlangan yacheyka manzilini izoh qiling.",
+    "options": [
+      "L- ustunning va 7-qatorning kesishmasida joylashgan yacheyka",
+      "7 ustun va L -qator kesishmasida joylashgan yacheyka",
+      "L ustun va 6-qator kesishmasida joylashgan yacheyka",
+      "L qator va 7-ustun kesishmasida joylashgan yacheyka"
+    ],
+    "answer": "L- ustunning va 7-qatorning kesishmasida joylashgan yacheyka"
+  },
+  {
+    "id": 23,
+    "question": "Excelda SRZNACH(A5:A50) funksiyasi nimani hisoblaydi?",
+    "options": [
+      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning o’rtacha qiymatini hisoblaydi",
+      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning ko’paytmasini hisoblaydi.",
+      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlardan eng kattasini tanlaydi.",
+      "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning yig’indisini hisoblaydi"
+    ],
+    "answer": "A5 dan A50 gacha bo’lgan yacheykalardagi sonli qiymatlarning o’rtacha qiymatini hisoblaydi"
+  },
+  {
+    "id": 24,
+    "question": "Excel 2010 da qaysi bo'limda shrift tanlanadi?",
+    "options": [
+      "\"Glavnaya\"-\"Shrift\"",
+      "\"Dannie\"-\"Chislo\"",
+      "\"Glavnaya\"-\"Stil\"",
+      "\"Fayl\"-\"Shrift\""
+    ],
+    "answer": "\"Glavnaya\"-\"Shrift\""
+  },
+  {
+    "id": 25,
+    "question": "Excel dasturida darajaga ko’tarish amal belgisini ko’rsating?",
+    "options": [
+      "^",
+      "#",
+      "*",
+      "+"
+    ],
+    "answer": "^"
+  },
+  {
+    "id": 26,
+    "question": "Microsoft Excel dasturida xujjatni saqlash qaysi menyu amallari orqali bajariladi",
+    "options": [
+      "Fayl menyusiga Soxranit buyrug’i tanlanadi.",
+      "Fayl menyusidan Sozdat buyrug’ini tanlanadi",
+      "Fayl menyusidan Pechat buyrug’i tanlanadi",
+      "Vid menyusida Sozdat buyrug’i tanlanadi"
+    ],
+    "answer": "Fayl menyusiga Soxranit buyrug’i tanlanadi."
+  },
+  {
+    "id": 27,
+    "question": "Excelda formulalar satrida nima ifodalanadi?",
+    "options": [
+      "Joriy yacheykaga ma'lumotlar yoki formula",
+      "Yacheyka nomi yoki manzili (adresi) ni ifodalanishi",
+      "Formula",
+      "Fayl nomi"
+    ],
+    "answer": "Joriy yacheykaga ma'lumotlar yoki formula"
+  },
+  {
+    "id": 28,
+    "question": "Excelda yacheyka manzili(adresi)dagi $ belgi nimani bildiradi?",
+    "options": [
+      "absolyut manzilning ifodalaydi",
+      "nisbiy manzilni ifodalaydi",
+      "pul birligini ifodalaydi",
+      "Statistik ma’lumotlarni ifodalaydi"
+    ],
+    "answer": "absolyut manzilning ifodalaydi"
+  },
+  {
+    "id": 29,
+    "question": "Yacheyka ichida yozilgan =AD2015+BB140 ifoda nimani bildiradi?",
+    "options": [
+      "AD2015 va BB140 manzilning yacheykalarda joylashgan qiymatlar yigindisini formulasi",
+      "AD2015 va BB140 manzillardagi yacheykalar ko’paytmani ifodalovchi formulani",
+      "AD2015 va BB140 manzillardagi yacheykalarda joylashgan qiymatlarni ifodalovchi formulani",
+      "AD2015 va BB140 manzillardagi yacheykalarga murojaatni ifodalovchi formulani"
+    ],
+    "answer": "AD2015 va BB140 manzilning yacheykalarda joylashgan qiymatlar yigindisini formulasi"
+  },
+  {
+    "id": 30,
+    "question": "Noto'g'ri manzilli javobni toping.",
+    "options": [
+      "2K",
+      "$L2",
+      "M$10",
+      "S"
+    ],
+    "answer": "2K"
+  },
+  {
+    "id": 31,
+    "question": "Ustun kengligini qanday qilib, tez o’zgartirish mumkin?",
+    "options": [
+      "Ustun o’ngga chegarasini cho’zish оrqali",
+      "Ctrl + X klavishini bоsish оrqali",
+      "Yacheykani ajratib оlib, Ctrl + V klavishlarni bоsish оrqali",
+      "Ustun chegarasida sichqoncha chap tugmasi ikki marta bosish оrqali"
+    ],
+    "answer": "Ustun o’ngga chegarasini cho’zish оrqali"
+  },
+  {
+    "id": 32,
+    "question": "Qatоrni balandligini qanday qilib, tez o’zgartirish mumkin?",
+    "options": [
+      "Qatоr nоmerining tagidagi quyi chegarani cho’zish оrqali",
+      "Qatоrni ajratib оlib, F10 va F5 klavishlarini bоsish bilan amalga oshiriladi.",
+      "Qatоrni ajratib оlibF4 klavishlarini tanlash orqali amalga oshiriladi.",
+      "Qatоr va ustun chegarani cho’zish оrqali"
+    ],
+    "answer": "Qatоr nоmerining tagidagi quyi chegarani cho’zish оrqali"
+  },
+  {
+    "id": 33,
+    "question": "Yacheykani absоlyt manzili qanday belgilanadi?",
+    "options": [
+      "Yacheyka manziliga harf va son оldiga $ belgisi qo’yiladi",
+      "Manzilni оldiga hech qanday simvоl qo’yilmaydi",
+      "Yacheykani manzilini ko’rsatishdan оldin # belgisi qo’yiladi",
+      "Yacheykani manzilini ko’rsatishdan оldin ! belgisi qo’yiladi"
+    ],
+    "answer": "Yacheyka manziliga harf va son оldiga $ belgisi qo’yiladi"
+  },
+  {
+    "id": 34,
+    "question": "Excel dasturi xujjatni saqlash usuli.",
+    "options": [
+      "Ctrl+S",
+      "Ctrl+X",
+      "Ctrl+P",
+      "Alt+F5"
+    ],
+    "answer": "Ctrl+S"
+  },
+  {
+    "id": 35,
+    "question": "Juda katta sоnlar qanday fоrmatda beriladi?",
+    "options": [
+      "Ekspоnentsial",
+      "Umumiy",
+      "Pullik",
+      "Finans"
+    ],
+    "answer": "Ekspоnentsial"
+  },
+  {
+    "id": 36,
+    "question": "Excelda formulasini aniqlang",
+    "options": [
+      "exp(a)",
+      "x*a",
+      "sin(a)",
+      "cos(a)"
+    ],
+    "answer": "exp(a)"
+  },
+  {
+    "id": 37,
+    "question": "Yacheykalar diapazоni qanday belgilanadi?",
+    "options": [
+      "Blоkning birinchi va оxirgi yacheykasi manzillari ikki nuqta bilan ajratib yoziladi",
+      "Blokni birinchi va oyxirgi yacheykasi manzili vergul bilan ajratib yoziladigan qismi",
+      "Sichqoncha o’ng tugmasi bоsgan hоlda, butun blоk ajratib оlinadi",
+      "Blоkni birinchi va оxirgi yacheykasi manzillari nuqta bilan ajratiladi"
+    ],
+    "answer": "Blоkning birinchi va оxirgi yacheykasi manzillari ikki nuqta bilan ajratib yoziladi"
+  },
+  {
+    "id": 38,
+    "question": "Excel dasturida fоrmulani hisоblash uchun qanday belgidan foydalaniladi ?",
+    "options": [
+      "(=) yoki (+) belgisiga bilan bоshlanuvchi ifоdalarni",
+      "(‘) apоstrоf belgisi bilan bоshlanuvchi ifоdalarni",
+      "(:) ikki nukta belgisi bilan bоshlanuvchi ifоdalarni",
+      "(?) so’rоq belgisi bilan bоshlanuvchi ifоdalarni"
+    ],
+    "answer": "(=) yoki (+) belgisiga bilan bоshlanuvchi ifоdalarni"
+  },
+  {
+    "id": 39,
+    "question": "Ishchi varaqda diagramma chizish uchun nimadan fоydalaniladi?",
+    "options": [
+      "Vstavka menyusiga “Diagrammi” guruhidan",
+      "Glavnaya menyusidagi “Risоvanie” guruhidan",
+      "Dannie menyusidagi “Risоvanie” guruhidan",
+      "Dizayn menyusidagi “Diagrammi” guruhidan"
+    ],
+    "answer": "Vstavka menyusiga “Diagrammi” guruhidan"
+  },
+  {
+    "id": 40,
+    "question": "Parametrlarni kiritmasdan, qanday qilib, tez diagramma varag’ini tuzish mumkin?",
+    "options": [
+      "Diagrammada ko’rsatiladigan diapazоnga belgilanadi va [F11] klavishi bоsiladi",
+      "Diagrammada ko’rsatiladigan diapazоn belgilanadi va [F10] klavishi bоsiladi",
+      "Diagrammada ko’rsatiladigan diapazоn belgilanadi va [F7] klavishi bоsiladi",
+      "Diagrammada ko’rsatiladigan diapazоn belgilanadi va [F2] klavishi bоsiladi"
+    ],
+    "answer": "Diagrammada ko’rsatiladigan diapazоnga belgilanadi va [F11] klavishi bоsiladi"
+  },
+  {
+    "id": 41,
+    "question": "A ustunning birinchi 3 ta yacheykasida sоn bоr, shu sоnlarning o’rtachasini qaysi ifоda yordamida aniqlash mumkin?",
+    "options": [
+      "=SRZNACH(A1:A3)",
+      "=SUMM(A1:A3)",
+      "=MAKS(A1:A3)",
+      "=MIN(A1:A3)"
+    ],
+    "answer": "=SRZNACH(A1:A3)"
+  },
+  {
+    "id": 42,
+    "question": "Yacheykaga matn kiritish uchun avval qanday belgi yozish kerak?",
+    "options": [
+      "xech qanday belgiga",
+      "(‘) apоstrоf belgisi",
+      "(=) tenglik belgisi",
+      "(#) belgisi"
+    ],
+    "answer": "xech qanday belgiga"
+  },
+  {
+    "id": 43,
+    "question": "Quyida ko’rsatilgan funktsiyalar kategоriyasini qaysi biri Excel da mavjud emas?",
+    "options": [
+      "Fizik",
+      "Matematik",
+      "Mantiqiy",
+      "Statistik"
+    ],
+    "answer": "Fizik"
+  },
+  {
+    "id": 44,
+    "question": "Funktsiyani argumenti sifatida nimalarni ishlatish mumkin?",
+    "options": [
+      "Yacheykalarning diapazоnini, O’zgarmas sоnni, Bоshqa funktsiyani",
+      "Bоshqa funktsiyani",
+      "O’zgarmas sоnni, Bоshqa funktsiyani",
+      "Yacheykalar diapazоnini, O’zgarmas sоnni"
+    ],
+    "answer": "Yacheykalarning diapazоnini, O’zgarmas sоnni, Bоshqa funktsiyani"
+  },
+  {
+    "id": 45,
+    "question": "Yacheykaga qanday qiymatlarni yozish mumkin?",
+    "options": [
+      "Sоnli, Matnli, Formula",
+      "videoli, eksponensial",
+      "mantiqiy va arifmetik",
+      "Faqat sonli, grafikli"
+    ],
+    "answer": "Sоnli, Matnli, Formula"
+  },
+  {
+    "id": 46,
+    "question": "Fоrmulada yacheykani manzilini ko’rsatish nima deb ataladi?",
+    "options": [
+      "Havоla (ssilka)",
+      "Funktsiya",
+      "Оperatоr",
+      "Yacheyka nоmi"
+    ],
+    "answer": "Havоla (ssilka)"
+  },
+  {
+    "id": 47,
+    "question": "Elektrоn jadvalning eng kichik elementi…",
+    "options": [
+      "Yacheykaga",
+      "Fоrmula, Son, Matn",
+      "Ishchi varaq (Лист)",
+      "Ustun, Satr"
+    ],
+    "answer": "Yacheykaga"
+  },
+  {
+    "id": 48,
+    "question": "SUMM() funktsiyasi nima maqsadda ishlatiladi?",
+    "options": [
+      "Ko’rsatilgan sоnlarning yig’indisini tоpish uchun",
+      "Ko’rsatilgan sоnlar kvadratlarini yig’indisini tоpish uchun",
+      "Ko’rsatilgan sоnlar miqdоrini tоpish uchun",
+      "Ko’rsatilgan sоnlarni o’rtachasini tоpish uchun"
+    ],
+    "answer": "Ko’rsatilgan sоnlarning yig’indisini tоpish uchun"
+  },
+  {
+    "id": 49,
+    "question": "A1 yacheykaga 12 soni, B1 yacheykaga 16 soni, C1 =(A1+B1)/2 nаtijаsini belgilаng.",
+    "options": [
+      "14",
+      "16",
+      "17",
+      "18"
+    ],
+    "answer": "14"
+  },
+  {
+    "id": 50,
+    "question": "Elektrоn jаdvаldа B2:E4 yacheykаlаr аjrаtilgаn. Аjrаtilgаn yacheykаlаr sоni nechtа?",
+    "options": [
+      "12",
+      "22",
+      "28",
+      "29"
+    ],
+    "answer": "12"
+  },
+  {
+    "id": 51,
+    "question": "A1, B1, C1, D1 yacheykаlargа mos ravishda 16, 8, 3, 4 sonlari kiritilgan bo’lsa, E1 yacheykaga =(A1+B1)/C1 -D1 fоrmulа kiritilsа uning qiymаtini tоping.",
+    "options": [
+      "4",
+      "11",
+      "8",
+      "6"
+    ],
+    "answer": "4"
+  },
+  {
+    "id": 52,
+    "question": "Microsoft Excel dаsturiy muhitidа yangi ishchi vаrаq yarаtish uchun qаysi tugmаlаrni birgаlikdа bоsish kerаk?",
+    "options": [
+      "Shift + F11",
+      "Ctrl + F12",
+      "Shift + F12",
+      "Ctrl + N"
+    ],
+    "answer": "Shift + F11"
+  },
+  {
+    "id": 53,
+    "question": "Microsoft Excel dаsturiy muhitidа yacheykаni ichidа keyingi sаtrgа o’tish uchun qаysi tugmа yoki tugmаlаr birgаlikdа bоsilаdi?",
+    "options": [
+      "Alt + Enter",
+      "Ctrl",
+      "Enter",
+      "Shift + Enter"
+    ],
+    "answer": "Alt + Enter"
+  },
+  {
+    "id": 54,
+    "question": "Microsoft Excel dаsturiy muhitidа yacheykаdаgi belgilаr o’rnidа “reshetkа” (# # # ) pаydо bo’lsа bu nimаdаn dаlоlаt berаdi?",
+    "options": [
+      "Tаnlаngаn fоrmаtga sоnlаr ustun kengligigа sig’mаgаn",
+      "Kiritilgan formulada hatolik bor",
+      "Kiritilgan formulada yacheyka manzili noto’g’ri ko’rsatigan",
+      "Kiritilgan matn ma’lumot ustun kengligigа sig’mаgаn"
+    ],
+    "answer": "Tаnlаngаn fоrmаtga sоnlаr ustun kengligigа sig’mаgаn"
+  },
+  {
+    "id": 55,
+    "question": "Yacheykаdаgi mа’lumоtlаrni tаhrirlаsh uchun qаysi tugmаni bоsish kerаk?",
+    "options": [
+      "F2",
+      "Shift + F3",
+      "Ctrl + F5",
+      "F4"
+    ],
+    "answer": "F2"
+  },
+  {
+    "id": 56,
+    "question": "Elektron jadvalda sonning kvadrat ildizini aniqlang",
+    "options": [
+      "KOREN(son)",
+      "ABS(son )",
+      "SIN(son)",
+      "Asin(son)"
+    ],
+    "answer": "KOREN(son)"
+  },
+  {
+    "id": 57,
+    "question": "Elektron jadvalda e (e ≈2,718282) ning songa mos darajasini aniqlang .",
+    "options": [
+      "Exp(son)",
+      "Koren(son)",
+      "Asin(son)",
+      "Sin(son)"
+    ],
+    "answer": "Exp(son)"
+  },
+  {
+    "id": 58,
+    "question": "Elektron jadvalda sinusi songa mos bo’lgan funksiyani aniqlang .",
+    "options": [
+      "sin(son)",
+      "asin(son)",
+      "exp(son)",
+      "abs(son )"
+    ],
+    "answer": "sin(son)"
+  },
+  {
+    "id": 59,
+    "question": "Kompyuter tarmoqlarini aniqlang.",
+    "options": [
+      "Local, mintaqaviy, global",
+      "Simli, global, simsiz",
+      "Simsiz, mintaqaviy",
+      "Simli,simsiz"
+    ],
+    "answer": "Local, mintaqaviy, global"
+  },
+  {
+    "id": 60,
+    "question": "Xalqaro o’rgimchak to’ri qaysi qisqartirishga mos keladi?",
+    "options": [
+      "WWW",
+      "TCP",
+      "BMA",
+      "HTTP"
+    ],
+    "answer": "WWW"
+  },
+  {
+    "id": 61,
+    "question": "Web sahifaning biror qismiga yoki boshqa Web-sahifaga bog‘liqligini ko‘rsatuvchi ilova … deb ataladi.",
+    "options": [
+      "Gipermatn",
+      "axborot",
+      "Modem",
+      "Multimedia"
+    ],
+    "answer": "Gipermatn"
+  },
+  {
+    "id": 62,
+    "question": "Web-brauzerni aniqlang: 1. MS Word 2. MS Internet Explorer 3. MS Paint 4. Excel",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": "2"
+  },
+  {
+    "id": 63,
+    "question": "Brouzer so’zining ma’nosi?",
+    "options": [
+      "Ko’rishning ta’mihlash, ko’rsatish",
+      "Tarmoq bilan ishlah uchun dastur",
+      "Imkon berish",
+      "Global"
+    ],
+    "answer": "Ko’rishning ta’mihlash, ko’rsatish"
+  },
+  {
+    "id": 64,
+    "question": "HTML tilining buyruqlari qanday ataladi?",
+    "options": [
+      "Tegga",
+      "Menyu",
+      "Deskriptor",
+      "Title"
+    ],
+    "answer": "Tegga"
+  },
+  {
+    "id": 65,
+    "question": "E-mail nima?",
+    "options": [
+      "Elektron pochta",
+      "Telealoqa",
+      "Belgilash",
+      "Katalog"
+    ],
+    "answer": "Elektron pochta"
+  },
+  {
+    "id": 66,
+    "question": "Ma’lumotlar bazasini yaratish muhiti qaysi javoblarning birida to‘gri keltirilgan.",
+    "options": [
+      "Access",
+      "Delphi",
+      "HTML",
+      "WordPad"
+    ],
+    "answer": "Access"
+  },
+  {
+    "id": 67,
+    "question": "Modem qaysi texnologiyaga kerakli texnik qurilma?",
+    "options": [
+      "Telekommunikatsiya texnologiyasiga",
+      "Programmalash texnologiyasi;",
+      "Ofis texnologiyasi;",
+      "Ma’lumotlar bazasi texnologiyasi;"
+    ],
+    "answer": "Telekommunikatsiya texnologiyasiga"
+  },
+  {
+    "id": 68,
+    "question": "Hukumatga oid domen nomi bu..",
+    "options": [
+      "Gov",
+      "Edu",
+      "Gan",
+      "Com"
+    ],
+    "answer": "Gov"
+  },
+  {
+    "id": 69,
+    "question": "Ta’limga oid domen nomi bu..",
+    "options": [
+      "Edu",
+      "Gan.",
+      "Gov",
+      "Com"
+    ],
+    "answer": "Edu"
+  },
+  {
+    "id": 70,
+    "question": "Elektron manzilni belgilovchi maxsus belgini ko‘rsating?",
+    "options": [
+      "@",
+      "&",
+      "!",
+      "%"
+    ],
+    "answer": "@"
+  },
+  {
+    "id": 71,
+    "question": "IP nima?",
+    "options": [
+      "Internet Protocol-tarmoqlararo qaydnomaga",
+      "Internet Protocol- shaxsiy qaydnoma",
+      "Internet Protocol - kommunikatsion funksiya",
+      "Internet Protocol - Informatsion funksiya"
+    ],
+    "answer": "Internet Protocol-tarmoqlararo qaydnomaga"
+  },
+  {
+    "id": 72,
+    "question": "Sayt deganda nimani tushunasiz?",
+    "options": [
+      "Internetdagi bitta nomga ega bo‘lgan sahifani",
+      "Excel ishchi kitobida tuzilgan fayl",
+      "WORD matn muxarririda tuzilgan hujjatli fayl",
+      "POWER POINT taqdimot dasturida tuzilgan fayl"
+    ],
+    "answer": "Internetdagi bitta nomga ega bo‘lgan sahifani"
+  },
+  {
+    "id": 73,
+    "question": "HTML tili nima?",
+    "options": [
+      "Web-sahifalar tuzishga ishlatiladigan gipermatnga asoslangan dasturlash tili",
+      "Ekranda ob’ektlarni ko‘rinishini formasi va o‘lchamlari, xamda joylashishini multiplikatsion ko‘rinishda o‘zgarishi.",
+      "Internet xizmati",
+      "Web-sahifa turi"
+    ],
+    "answer": "Web-sahifalar tuzishga ishlatiladigan gipermatnga asoslangan dasturlash tili"
+  },
+  {
+    "id": 74,
+    "question": "HTML tilida teg nima?",
+    "options": [
+      "< va > belgilari orasiga yoziladigan simvollar to‘plami",
+      "Bunday tushuncha mavjud emas",
+      "Html tilida tuzilgan dastur",
+      "Web-sahifa turi"
+    ],
+    "answer": "< va > belgilari orasiga yoziladigan simvollar to‘plami"
+  },
+  {
+    "id": 75,
+    "question": "Quyidagi dasturlardan qaysi biri yordamida Web sahifa tuzish mumkin?",
+    "options": [
+      "FrontPage Express",
+      "Chat",
+      "Internet Explorer",
+      "Reget"
+    ],
+    "answer": "FrontPage Express"
+  },
+  {
+    "id": 76,
+    "question": "«Net» so‘zining ma’nosi nima?",
+    "options": [
+      "Tarmoq",
+      "To‘r",
+      "Manzil",
+      "Hujjat"
+    ],
+    "answer": "Tarmoq"
+  },
+  {
+    "id": 77,
+    "question": "HTML hujjatlarning kengaytmasi qanday?",
+    "options": [
+      ".html yoki .htm",
+      ".txt yoki .doc",
+      ".php yoki .asp",
+      ".doc"
+    ],
+    "answer": ".html yoki .htm"
+  },
+  {
+    "id": 78,
+    "question": "HTML hujjatning qaysi joyida <title>, <link> va <meta> teglar e’lon qilinadi",
+    "options": [
+      "<head> qismida",
+      "<body> qismida",
+      "<footer> qismida",
+      "mazkur teglar hujjatning ixtiyoriy joyida e’lon qilinishi mumkin"
+    ],
+    "answer": "<head> qismida"
+  },
+  {
+    "id": 79,
+    "question": "Sarlavha qaysi teg ichida e’lon qlinishi kerak:",
+    "options": [
+      "<Title>...</Title>",
+      "<Head>...</Head>",
+      "<Br>",
+      "<B>...</B>"
+    ],
+    "answer": "<Title>...</Title>"
+  },
+  {
+    "id": 80,
+    "question": "Elektron pochta orqali pochta xabarini jo’natish uchun albatta nimalar ko’rsatilishi lozim?",
+    "options": [
+      "Pochta manziliga",
+      "Fayl birikmalar",
+      "Matn",
+      "Mavzu"
+    ],
+    "answer": "Pochta manziliga"
+  },
+  {
+    "id": 81,
+    "question": "Ispring dasturi tarkibiy qismlarini ko’rsating",
+    "options": [
+      "Ispring Kinetics, Ispring Suite, Ispring Quizmaker, Ispring Pro.",
+      "Ispring Kinetics, Ispring System, Ispring Bookmaker.",
+      "Ispring Pro, Ispring Bookmaker, Ispring System",
+      "Ispring Pro, Ispring Testmaker, Ispring Bookmaker"
+    ],
+    "answer": "Ispring Kinetics, Ispring Suite, Ispring Quizmaker, Ispring Pro."
+  },
+  {
+    "id": 82,
+    "question": "Ispring nima?",
+    "options": [
+      "Elektron axborot ta’lim resurslarini yaratish vositasi.",
+      "Turli dasturlar yaratish imkoniyatini beradi.",
+      "Matnlar bilan ishlash imkoniyatini beradi",
+      "Hisoblash ishlarini bajarish."
+    ],
+    "answer": "Elektron axborot ta’lim resurslarini yaratish vositasi."
+  },
+  {
+    "id": 83,
+    "question": "Ma’lumotlar bazasi nima?",
+    "options": [
+      "Bir-biriga bilan bog’langan ma’lumotlar to’plami.",
+      "Har qanday ma’lumotlar to’plami.",
+      "Mavjud bo’lgan ma’lumotlar to’plami.",
+      "Bir-birini inkor qiluvchi ma’lumotlar to’plami."
+    ],
+    "answer": "Bir-biriga bilan bog’langan ma’lumotlar to’plami."
+  },
+  {
+    "id": 84,
+    "question": "Quyidagilarning qaysi biri Ma’lumotlar bazasini yaratish bosqichiga kiradi?",
+    "options": [
+      "Maqsad va vazifalarning aniqlab olish.",
+      "Anketa yordamida so’rov o’tkazish.",
+      "Konstruktor yordamida strukturani kiritish.",
+      "Ma’lumotlarni tartiblash."
+    ],
+    "answer": "Maqsad va vazifalarning aniqlab olish."
+  },
+  {
+    "id": 85,
+    "question": "Quyidagilarning qaysi biri ma’lumotlar bazasini maydonlari turiga kirmaydi?",
+    "options": [
+      "Eksponentsial.",
+      "Matnli.",
+      "Sonli.",
+      "Sana/vaqt."
+    ],
+    "answer": "Eksponentsial."
+  },
+  {
+    "id": 86,
+    "question": "Ma’lumotlar bazasini boshqarish tizimi nima?",
+    "options": [
+      "Kompyuterda ma’lumotlar bazasining bilan ishlash dasturi.",
+      "Kompyuterda ma’lumotlar bazasi bilan ishlash qurilmasi",
+      "Kompyuterda ma’lumotlar bazasi bilan ishlash drayveri",
+      "Kompyuterda ma’lumotlar bazasi bilan ishlash operatsion tizimi."
+    ],
+    "answer": "Kompyuterda ma’lumotlar bazasining bilan ishlash dasturi."
+  },
+  {
+    "id": 87,
+    "question": "Access ma’lumotlar bazasini boshqarish tizimida forma bo’limini imkoniyati?",
+    "options": [
+      "Har bir yozuvning alohida oynada ko’rish va ma’lumot kiritish uchun.",
+      "Har bir qatorni alohida ko’rish va ma’lumot kiritish uchun.",
+      "Har bir ma’lumot birligini alohida oynada ko’rish va ma’lumot kiritish uchun",
+      "Har bir ob’yektni alohida oynada ko’rish va ma’lumot kiritish uchun."
+    ],
+    "answer": "Har bir yozuvning alohida oynada ko’rish va ma’lumot kiritish uchun."
+  },
+  {
+    "id": 88,
+    "question": "y=аx3 +7 ifodani C++ da hisoblash uchun quyida keltirilgan operatorlarning to’g’risini tanlang?",
+    "options": [
+      "y = a * (pow( x,3)) + 7",
+      "y = a(pow( x,3)) + 7",
+      "y = a * ( x,3) + 7",
+      "y = a * ( ( x,3)) pow+7"
+    ],
+    "answer": "y = a * (pow( x,3)) + 7"
+  },
+  {
+    "id": 89,
+    "question": "C++ dasturlash tilida chiqarish operatori to'g'ri yozilgan qatorni aniqlang?",
+    "options": [
+      "cout<<x",
+      "cout>>x",
+      "cout<x",
+      "cin<<x"
+    ],
+    "answer": "cout<<x"
+  },
+  {
+    "id": 90,
+    "question": "C++ dasturlash tilida kiritish operatori to'g'ri yozilgan qatorni aniqlang?",
+    "options": [
+      "cin>>x",
+      "sin>>x",
+      "cin<<x",
+      "sin<<x"
+    ],
+    "answer": "cin>>x"
+  },
+  {
+    "id": 91,
+    "question": "C++ dasturlash tilida satr ko'rinishidagi o'zgaruvchilar ustida amallar bajarilsa qaysi direktiva ishlatiladi?",
+    "options": [
+      "string.h",
+      "conio.h",
+      "math.h",
+      "stdio.h"
+    ],
+    "answer": "string.h"
+  },
+  {
+    "id": 92,
+    "question": "C++ dasturlash tilida lg x funksiyasi qanday yoziladi?",
+    "options": [
+      "log10(x)",
+      "log(x)",
+      "log(10x)",
+      "lg10(x)"
+    ],
+    "answer": "log10(x)"
+  },
+  {
+    "id": 93,
+    "question": "C++ da dasturni natijasini chiqarish usulini aniqlang?",
+    "options": [
+      "F10",
+      "F12",
+      "F13",
+      "F11"
+    ],
+    "answer": "F10"
+  },
+  {
+    "id": 94,
+    "question": "C++ da dasturni kompillyatsiya qilish uchun qanday usul tanlanadi?",
+    "options": [
+      "F9",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "answer": "F9"
+  },
+  {
+    "id": 95,
+    "question": "C++ da yangi oyna hosil qilish usulini tanlang?",
+    "options": [
+      "File-New",
+      "File-open",
+      "File-soxranit,",
+      "File-save"
+    ],
+    "answer": "File-New"
+  },
+  {
+    "id": 96,
+    "question": "C++ dasturidan chiqish usulini tanlang?",
+    "options": [
+      "Exit",
+      "Alt+F5",
+      "Alt+F6",
+      "Vxod"
+    ],
+    "answer": "Exit"
+  },
+  {
+    "id": 97,
+    "question": "C++ da joriy dasturdan chiqish usulini tanlang?",
+    "options": [
+      "Close",
+      "Ctrl+N",
+      "Ctrl+R",
+      "Fclose"
+    ],
+    "answer": "Close"
+  },
+  {
+    "id": 98,
+    "question": "C++ da mavjud faylni ochish usulini tanlang?",
+    "options": [
+      "Ctrl+O",
+      "File-cave",
+      "Ctrl+N",
+      "Ctrl+R"
+    ],
+    "answer": "Ctrl+O"
+  },
+  {
+    "id": 99,
+    "question": "C++ da shartli operator to'liq berilgan to’g’ri strukturasini ko’rsating?",
+    "options": [
+      "if ( shart) <operator1> ; else <operator2>",
+      "<operator> if <shart>",
+      "<operator> if <shart>else<operator2>",
+      "shart <operator1> ; else <operator2>"
+    ],
+    "answer": "if ( shart) <operator1> ; else <operator2>"
+  },
+  {
+    "id": 100,
+    "question": "С++ tilida ifodani to’g’ri yozilgan qatorni toping",
+    "options": [
+      "abs(x)+sqrt(x)",
+      "sin(x)+sqrt(x)",
+      "abs(x)+pow(x)",
+      "abs(x)+sqr(x)"
+    ],
+    "answer": "abs(x)+sqrt(x)"
+  },
+  {
+    "id": 101,
+    "question": "С++ tilida massivlar to’g’ri e’lon qilingan javobni tanlang?",
+    "options": [
+      "float a [10]",
+      "a:array [1..10] of float;",
+      "a=array [1..10] of real;",
+      "for n:=1 to 10 do float;"
+    ],
+    "answer": "float a [10]"
+  },
+  {
+    "id": 102,
+    "question": "Ma’lumotlarni o’nlik ko’rinishda kiritish/chiqarish imkonini beruvchi manipulyatorni tanlang.?",
+    "options": [
+      "Dec",
+      "Endl",
+      "Oct",
+      "Bin"
+    ],
+    "answer": "Dec"
+  },
+  {
+    "id": 103,
+    "question": "Ma’lumotlarni sakkizlik ko’rinishda kiritish/ chiqarish imkonini beruvchi manipulyatorni tanlang",
+    "options": [
+      "Oct",
+      "Endl",
+      "Dec",
+      "Bin"
+    ],
+    "answer": "Oct"
+  },
+  {
+    "id": 104,
+    "question": "C++ da faylga ma’lumotlarni kiritish buyrug'ini tanlang?",
+    "options": [
+      "ios::input",
+      "ios::output",
+      "ios::nocreate",
+      "ios::endl"
+    ],
+    "answer": "ios::input"
+  },
+  {
+    "id": 105,
+    "question": "Algoritmning tasvirlanish usularini tanlang?",
+    "options": [
+      "Matnga, grafikga, dasturga",
+      "Chiziqli, dasturli",
+      "So’z bilan tasvirlanadi",
+      "Dasturli, rasmli"
+    ],
+    "answer": "Matnga, grafikga, dasturga"
+  },
+  {
+    "id": 106,
+    "question": "Algoritm xossasini tanlang?",
+    "options": [
+      "Uzliksizlik",
+      "Grafikli",
+      "Dasturli",
+      "Matnli"
+    ],
+    "answer": "Uzliksizlik"
+  },
+  {
+    "id": 107,
+    "question": "Chiziqli algoritm deb nimaga aytiladi?",
+    "options": [
+      "Tarmoqlanish va takrorlanish bo’lmaydi",
+      "Takrorlanishlar amalga oshiriladi",
+      "Tarmoqlanish jarayoni aks etiriladi",
+      "Masalani yechilishiga aytiladi"
+    ],
+    "answer": "Tarmoqlanish va takrorlanish bo’lmaydi"
+  },
+  {
+    "id": 108,
+    "question": "Ikkilik sanoq tizimida qanday belgilardan foydalaniladi?",
+    "options": [
+      "0 va 1",
+      "10 va 3",
+      "2 va 4",
+      "2 va -1"
+    ],
+    "answer": "0 va 1"
+  },
+  {
+    "id": 109,
+    "question": "Bir bayt necha bitga teng?",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "16"
+    ],
+    "answer": "8"
+  },
+  {
+    "id": 110,
+    "question": "Excel dasturida A1=2, B1=3 bo'lsa C3=(B1+B1)/A1 yacheyka qiymati nechaga teng bo'ladi?",
     "options": [
       "3",
       "4",
-      "5",
-      "6"
+      "5.5",
+      "4.5"
     ],
     "answer": "3"
   },
   {
-    "id": 13,
-    "question": "LabVIEW da belgilarning birinchi turi qanday nomlanadi?",
+    "id": 111,
+    "question": "C++ dasturlash tilida teng emas amali uchun qaysi belgidan foydalaniladi?",
     "options": [
-      "Shaxsiy;",
-      "O'tkazgichlar;",
-      "Erkin joylashgan;",
-      "VIU(virtual ichki uskuna) belgilari;"
+      "!=",
+      "<>",
+      "<=",
+      ">="
     ],
-    "answer": "Shaxsiy;"
+    "answer": "!="
   },
   {
-    "id": 14,
-    "question": "LabVIEW da belgilarning ikkinchi turi qanday nomlanadi?",
+    "id": 112,
+    "question": "С++ da A=9, B=4 bo’lsa, y = sqrt(a)+sqrt(b) bajarilsa ekranda qanday natija chiqaradi?",
     "options": [
-      "O'tkazgichlar;",
-      "Shaxsiy belgilar;",
-      "Erkin hoylashgan belgilar;",
-      "VIU(virtual ichki uskuna) belgilari;"
+      "5",
+      "7",
+      "6",
+      "8"
     ],
-    "answer": "O'tkazgichlar;"
+    "answer": "5"
   },
   {
-    "id": 15,
-    "question": "LabVIEW da belgilarning uchinchi turi qanday nomlanadi?",
+    "id": 113,
+    "question": "Ma’lumotlarning mantiqiy tipi tavsiflangan to’g’ri javobni aniqlang?",
     "options": [
-      "Erkin;",
-      "Shaxsiy;",
-      "O'tkazgichlar;",
-      "VIU(virtual ichki uskuna) belgilari;"
+      "Boolean ;",
+      "String;",
+      "Integer;",
+      "Char"
     ],
-    "answer": "Erkin;"
+    "answer": "Boolean ;"
   },
   {
-    "id": 16,
-    "question": "LabVIEW da \"Sarlavha\" nima?",
+    "id": 114,
+    "question": "Qaysi javobda ma’lumotlarni butun sonli tipi tavsiflangan ?",
     "options": [
-      "matn hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi",
-      "komponentlarni nomlovchi matn bloki",
-      "virtual uskunaning interfaol foydalanadigan interfeysi",
-      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi"
+      "Integer;",
+      "String;",
+      "Boolean",
+      "Char"
     ],
-    "answer": "matn hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi"
+    "answer": "Integer;"
   },
   {
-    "id": 17,
-    "question": "LabVIEW da \"O'tkazuvchilar belgisi\" nima?",
+    "id": 115,
+    "question": "Qaysi javobda ma’lumotlarni haqiqiy sonli tipi tavsiflangan ?",
     "options": [
-      "diagrammalar blokini izohlash uchun juda qulay vositadir",
-      "indikatorni izohlaydi",
-      "komponentlarni nomlovchi matn bloki",
-      "uskunaning interfaol foydalanadigan interfeysi"
+      "Float",
+      "String;",
+      "Boolean",
+      "Char"
     ],
-    "answer": "diagrammalar blokini izohlash uchun juda qulay vositadir"
+    "answer": "Float"
   },
   {
-    "id": 18,
-    "question": "LabVIEW tuzilishlarda faqatgina o'tkazgich va tuzilish chegarasi kesishgan nuqtada .. yaratiladi. U nima?",
+    "id": 116,
+    "question": "Qaysi javobda ma’lumotlarni belgili tipi tavsiflangan ?",
     "options": [
-      "\"tunnel\";",
-      "\"bog'lam\";",
-      "\"hodisalar\";",
-      "\"avtoindekslash\";"
+      "Char",
+      "String",
+      "Boolean",
+      "Float"
     ],
-    "answer": "\"tunnel\";"
+    "answer": "Char"
   },
   {
-    "id": 19,
-    "question": "LabVIEW da yaratilgan virtual uskunani qaysi manzilda(kompyuter xotirasi papkasida) saqlash maslahat berilmaydi?",
+    "id": 117,
+    "question": "Qaysi javobda ma’lumotlarni satrli tipi tavsiflangan ?",
     "options": [
-      "vi.lib;",
-      "library.vi;",
-      "Project.lib;",
-      "Lib.project;"
+      "String",
+      "Char",
+      "Boolean",
+      "Float"
     ],
-    "answer": "vi.lib;"
+    "answer": "String"
   },
   {
-    "id": 20,
-    "question": "LabVIEW da \"Qadamba-qadam\" bajarilish nima uchun kerak?",
+    "id": 118,
+    "question": "Algoritmda hech qanday shart tekshirilmasa, u qanday algoritm bo’ladi?",
     "options": [
-      "Xatolarni topish uchun;",
-      "Natijalarni ko'rish uchun;",
-      "Virtual uskunani bajartirish uchun;",
-      "VIU(virtual ichki uskunani) chaqirish uchun;"
+      "Chiziqliga",
+      "Tarmoqlanuvchi",
+      "Takrorlanuvchi",
+      "Massiv"
     ],
-    "answer": "Xatolarni topish uchun;"
+    "answer": "Chiziqliga"
   },
   {
-    "id": 21,
-    "question": "LabVIEW da \"To'xtatish nuqtasi\" nima uchun kerak?",
+    "id": 119,
+    "question": "Algoritmda shart tekshirilsa, u qanday algoritm bo’ladi?",
     "options": [
-      "Xatolarni topish uchun;",
-      "Natijalarni ko'rish uchun;",
-      "Virtual uskunani bajartirish uchun;",
-      "VIU(virtual ichki uskunani) chaqirish uchun;"
+      "Tarmoqlanuvchiga",
+      "Massiv",
+      "Takrorlanuvchi",
+      "Chiziqli"
     ],
-    "answer": "Xatolarni topish uchun;"
+    "answer": "Tarmoqlanuvchiga"
   },
   {
-    "id": 22,
-    "question": "LabVIEW da asosiy necha xildagi tsikllar mavjud?",
+    "id": 120,
+    "question": "Algoritmda ba’zi ko’rsatmalar takrorlansa, u qanday algoritm bo’ladi?",
+    "options": [
+      "Takrorlanuvchi",
+      "Tarmoqlanuvchi",
+      "Massiv",
+      "Chiziqli"
+    ],
+    "answer": "Takrorlanuvchi"
+  },
+  {
+    "id": 121,
+    "question": "1 dan10 gacha sonlar yig’indisini hisoblashda qaysi algoritmdan foydalanamiz?",
+    "options": [
+      "Takrorlanuvchi",
+      "Tarmoqlanuvchi",
+      "Massiv",
+      "Chiziqli"
+    ],
+    "answer": "Takrorlanuvchi"
+  },
+  {
+    "id": 122,
+    "question": "Sonning True yoki false ekanligii aniqlashda qaysi algoritmdan foydalanamiz?",
+    "options": [
+      "Tarmoqlanuvchiga",
+      "Takrorlanuvchi",
+      "Massiv",
+      "Chiziqli"
+    ],
+    "answer": "Tarmoqlanuvchiga"
+  },
+  {
+    "id": 123,
+    "question": "Sonning qiymatini bittaga ortirishda qaysi algoritmdan foydalanamiz?",
+    "options": [
+      "Takrorlanuvchiga",
+      "Tarmoqlanuvchida",
+      "Massiv",
+      "Chiziqli"
+    ],
+    "answer": "Takrorlanuvchiga"
+  },
+  {
+    "id": 124,
+    "question": "Algoritmni grafik shaklda ifodalashda ma’lumotlarni hisoblash qanday tasvirlanadi?",
+    "options": [
+      "To’rtburchak",
+      "Parallelogram",
+      "Romb",
+      "Elips"
+    ],
+    "answer": "To’rtburchak"
+  },
+  {
+    "id": 125,
+    "question": "Algoritmni grafik shaklda ifodalashda ma’lumotlari kiritish va chiqarish qanday tasvirlanadi?",
+    "options": [
+      "Parallelogram",
+      "Romb",
+      "To’rtburchak",
+      "Elips"
+    ],
+    "answer": "Parallelogram"
+  },
+  {
+    "id": 126,
+    "question": "Algoritmni grafik shaklda ifodalashda shart tekshirish qanday tasvirlanadi?",
+    "options": [
+      "Romb",
+      "Parallelogram",
+      "To’rtburchak",
+      "Elips"
+    ],
+    "answer": "Romb"
+  },
+  {
+    "id": 127,
+    "question": "C++ da Sinx qiymatini hisoblovchi standart funksiyani to’g’ri ifodalanishini aniqlang",
+    "options": [
+      "Sin(x)",
+      "Cos(x)",
+      "Exp(x)",
+      "Ln(x)"
+    ],
+    "answer": "Sin(x)"
+  },
+  {
+    "id": 128,
+    "question": "C++ da Cosx qiymatini hisoblovchi standart funksiyani to’g’ri ifodalanishini aniqlang",
+    "options": [
+      "Cos(x)",
+      "Sin(x)",
+      "Exp(x)",
+      "Ln(x)"
+    ],
+    "answer": "Cos(x)"
+  },
+  {
+    "id": 129,
+    "question": "C++ da tgx qiymatini hisoblovchi standart funksiyani to’g’ri ifodalanishini aniqlang",
+    "options": [
+      "Tan(x)",
+      "Sin(x)",
+      "Exp(x)",
+      "Ln(x)"
+    ],
+    "answer": "Tan(x)"
+  },
+  {
+    "id": 130,
+    "question": "C++ da lnx qiymatini hisoblovchi standart funksiyani to’g’ri ifodalanishini aniqlang",
+    "options": [
+      "Log(x)",
+      "Sin(x)",
+      "Exp(x)",
+      "Cos(x)"
+    ],
+    "answer": "Log(x)"
+  },
+  {
+    "id": 131,
+    "question": "Qaysi javobda sonning absolyut qiymatini hisoblovchi standart funksiya keltirilgan ?",
+    "options": [
+      "Abs(x)",
+      "Sin(x)",
+      "Exp(x)",
+      "Abc(x)"
+    ],
+    "answer": "Abs(x)"
+  },
+  {
+    "id": 132,
+    "question": "Qaysi javobda sonning darajasini hisoblovchi standart funksiya keltirilgan ?",
+    "options": [
+      "pow(x,n)",
+      "sin(x)",
+      "exp(x)",
+      "cos(x)"
+    ],
+    "answer": "pow(x,n)"
+  },
+  {
+    "id": 133,
+    "question": "Qaysi javobda sonning kvadrat ildizini hisoblovchi standart funksiya keltirilgan ?",
+    "options": [
+      "Sqrt(x)",
+      "Sin(x)",
+      "Exp(x)",
+      "Cos(x)"
+    ],
+    "answer": "Sqrt(x)"
+  },
+  {
+    "id": 134,
+    "question": "C++ tilida sonning kub ildizini hisoblovchi standart funksiyani aniqlang ?",
+    "options": [
+      "Pow(x,1./3.)",
+      "Sin(x)",
+      "Exp(x)",
+      "Cos(x)"
+    ],
+    "answer": "Pow(x,1./3.)"
+  },
+  {
+    "id": 135,
+    "question": "C++ tilida ex qiymatini hisoblovchi standart funksiyani aniqlang ?",
+    "options": [
+      "exp(x)",
+      "sin(x)",
+      "pow(x)",
+      "cos(x)"
+    ],
+    "answer": "exp(x)"
+  },
+  {
+    "id": 136,
+    "question": "Qaysi javobda sonning qiymatini bittaga kamaytiruvchi standart protsedura keltirilgan ?",
+    "options": [
+      "Dec(x)",
+      "Sin(x)",
+      "Pow(x)",
+      "Cos(x)"
+    ],
+    "answer": "Dec(x)"
+  },
+  {
+    "id": 137,
+    "question": "Qaysi javobda sonning qiymatini bittaga orttiruvchi standart protsedura keltirilgan ?",
+    "options": [
+      "Inc(x)",
+      "Sin(x)",
+      "Pow(x)",
+      "Cos(x)"
+    ],
+    "answer": "Inc(x)"
+  },
+  {
+    "id": 138,
+    "question": "Qaysi javobda ma’lumotlarni chiqarish operatori ko’rsatilgan ?",
+    "options": [
+      "Cout",
+      "Read",
+      "Write",
+      "Clrser"
+    ],
+    "answer": "Cout"
+  },
+  {
+    "id": 139,
+    "question": "Qaysi javobda ma’lumotlarni kiritish operatori ko’rsatilgan ?",
+    "options": [
+      "Cin",
+      "Read",
+      "Write",
+      "Clrser"
+    ],
+    "answer": "Cin"
+  },
+  {
+    "id": 140,
+    "question": "C++ dasturida tarmoqlanish operatorini aniqlang ?",
+    "options": [
+      "If…else",
+      "For",
+      "Repeat",
+      "Until"
+    ],
+    "answer": "If…else"
+  },
+  {
+    "id": 141,
+    "question": "C++ dasturida parametrli takrorlanish operatorini aniqlang ?",
+    "options": [
+      "For",
+      "If…else",
+      "Goto",
+      "Then"
+    ],
+    "answer": "For"
+  },
+  {
+    "id": 142,
+    "question": "Matnli faylar kengaytmasi bu-",
+    "options": [
+      "Txt",
+      "Jbg",
+      "Wri",
+      "Exe"
+    ],
+    "answer": "Txt"
+  },
+  {
+    "id": 143,
+    "question": "Klaviatura bu-",
+    "options": [
+      "Ma’lumotlarni kiritish qurilmasi",
+      "Ma’lumotlarni chiqarish qurilmasi",
+      "Ma’lumotlarni chop etish qurilmasi",
+      "Ma’lumotlarni tasvirlash qurilmasi"
+    ],
+    "answer": "Ma’lumotlarni kiritish qurilmasi"
+  },
+  {
+    "id": 144,
+    "question": "CD-R va CD-RW disk yurituvchilarining farqi nimada?",
+    "options": [
+      "CD-R disk yurituvchisi ma’lumotlarni o’qishga, CD-RW esa ma’lumotlarni o’qish va yozishga mo’ljallangan",
+      "CD-R disk yurituvchisi ma’lumotlarni o’qish va yozishga, CD-RW esa ma’lumotlarni o’qishga mo’ljallangan",
+      "CD-R va CD-RW faqat ma’lumotlarni o’qishga mo’ljallangan",
+      "CD-R va CD-RW faqat ma’lumotlarni yozishga mo’ljallangan"
+    ],
+    "answer": "CD-R disk yurituvchisi ma’lumotlarni o’qishga, CD-RW esa ma’lumotlarni o’qish va yozishga mo’ljallangan"
+  },
+  {
+    "id": 145,
+    "question": "Butun toifadagi o’zgaruvchilarni aniqlang?",
+    "options": [
+      "x=5",
+      "x=0.23",
+      "x=’a’",
+      "x=’@’"
+    ],
+    "answer": "x=5"
+  },
+  {
+    "id": 146,
+    "question": "Xaqiqiy toifadagi o’zgaruvchilarni aniqlang?",
+    "options": [
+      "x=0.23",
+      "x=5;",
+      "x=%",
+      "x=’&’"
+    ],
+    "answer": "x=0.23"
+  },
+  {
+    "id": 147,
+    "question": "# include <iostream> - vazifasini aniqlang?",
+    "options": [
+      "Kiritish/chiqarish oqimining boshqarish.",
+      "Matematik funktsiyalar amalga oshrilsa",
+      "Matnli fayllarni kiritish uchun",
+      "Grafiklarni tasvirlashda"
+    ],
+    "answer": "Kiritish/chiqarish oqimining boshqarish."
+  },
+  {
+    "id": 148,
+    "question": "# include <math.h> - vazifasini aniqlang?",
+    "options": [
+      "Matematik funktsiyalar amalga oshrilsa.",
+      "Kiritish/chiqarish uchun, oddiy amallar bajarilsa",
+      "Matnli fayllarni kiritish uchun",
+      "Grafiklarni tasvirlashda"
+    ],
+    "answer": "Matematik funktsiyalar amalga oshrilsa."
+  },
+  {
+    "id": 149,
+    "question": "Quyidagi mantiqiy munosabat operatorining to’g’risini aniqlang?",
+    "options": [
+      "100==50 “false”",
+      "100==>50 “true”",
+      "100<*=50 “false”",
+      "100<=>50 “true”"
+    ],
+    "answer": "100==50 “false”"
+  },
+  {
+    "id": 150,
+    "question": "Quyidagi teng emas munosabat operatorining to’g’risini aniqlang?.",
+    "options": [
+      "100!=50 “true”",
+      "100==>50 “true”",
+      "100<*=50 “false”",
+      "100<=>50 “true”"
+    ],
+    "answer": "100!=50 “true”"
+  },
+  {
+    "id": 151,
+    "question": "For takrоrlash оperatоrining to’g’risini aniqlang?",
+    "options": [
+      "For (i=1; i<=10; i++)",
+      "For(i==1; i<=10; i--)",
+      "For(i=>1; i<=10; i**)",
+      "For(i=<1; i<=10; i//)"
+    ],
+    "answer": "For (i=1; i<=10; i++)"
+  },
+  {
+    "id": 152,
+    "question": "O'lchami ko'rsatilgan massivni to'liq shaklini aniqlang?",
+    "options": [
+      "int k[5] = { 2, 3, 7, 8, 6};",
+      "k int [5] = { 2, 3, 8, 6};",
+      "k[5] = { 2, 3, 7, 8, };",
+      "k[5] =int { 7, 8, 6};"
+    ],
+    "answer": "int k[5] = { 2, 3, 7, 8, 6};"
+  },
+  {
+    "id": 153,
+    "question": "Bir o`lchamli massivni tasvirlanishini aniqlang?",
+    "options": [
+      "float a[5]={0};",
+      "float a[5]=(1,2,3,4);",
+      "float a[5]=[0,1,2,3,4]",
+      "a[5]=[0,1,2,3,4]"
+    ],
+    "answer": "float a[5]={0};"
+  },
+  {
+    "id": 154,
+    "question": "Ikki o`lchamli massivlarni tasvirlanishini aniqlang?",
+    "options": [
+      "int a[3][3], b[2][2];",
+      "a int{3)[3], b[2)[4};",
+      "int a{3)[3], b[2)[4};",
+      "int a(3][3),"
+    ],
+    "answer": "int a[3][3], b[2][2];"
+  },
+  {
+    "id": 155,
+    "question": "С++ da A=6, B=9 bo’lsa, y=(A+B)/2 bajarilsa ekranda qanday natija chiqaradi?",
+    "options": [
+      "7.5",
+      "14",
+      "15.2",
+      "16"
+    ],
+    "answer": "7.5"
+  },
+  {
+    "id": 156,
+    "question": "С++ da A=6, B=9 bo’lsa, y=(A*B)/2 bajarilsa ekranda qanday natija chiqaradi?",
+    "options": [
+      "27",
+      "40",
+      "35",
+      "36"
+    ],
+    "answer": "27"
+  },
+  {
+    "id": 157,
+    "question": "С++ da A=4, B=2 bo’lsa, y = (sqrt(a)+b)/2 bajarilsa ekranda qanday natija chiqaradi?",
     "options": [
       "2",
-      "3",
       "4",
+      "8",
       "5"
     ],
     "answer": "2"
   },
   {
-    "id": 23,
-    "question": "LabVIEW da tuzilishlar nima?",
+    "id": 158,
+    "question": "Y=Arcsinx +tgx ifodani C++ da yozilish tartibini aniqlang?",
     "options": [
-      "Oddiy dasturlash tillari operatorlariga o'xshab virtual uskuna bajarilishini boshqaradi",
-      "diagrammalar blokini izohlash uchun juda qulay vositadir",
-      "matn hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi",
-      "komponentlarni nomlovchi matn bloki"
+      "y=asin(x)+tan(x)",
+      "y=sin(x)+tg(x)",
+      "y= Arcsinx +tgx",
+      "y=tan(x)+sin(x)"
     ],
-    "answer": "Oddiy dasturlash tillari operatorlariga o'xshab virtual uskuna bajarilishini boshqaradi"
+    "answer": "y=asin(x)+tan(x)"
   },
   {
-    "id": 24,
-    "question": "LabVIEW da tsiklarning birinchi turi(iteratsiyalar sonini qayd etish) tuzilishi nomini to'g'ri belgilang?",
+    "id": 159,
+    "question": "Y=Arccosx funktsiyani C++ da yozilish tartibini aniqlang?",
     "options": [
-      "For Loop;",
-      "While Loop;",
-      "Case Structures;",
-      "Event Structures;"
+      "Y=acos(x)",
+      "Y=cos(x)",
+      "Y=arcos(x)",
+      "Y=cos*(x)"
     ],
-    "answer": "For Loop;"
+    "answer": "Y=acos(x)"
   },
   {
-    "id": 25,
-    "question": "LabVIEW da tsiklarning ikkinchi turi(shart bo'yicha tsikl) tuzilishi nomini to'g'ri belgilang?",
+    "id": 160,
+    "question": "Y=aLgx standart funktsiyani C++ da yozilish tartibini aniqlang?",
     "options": [
-      "While Loop;",
-      "Events For Loop;",
-      "Case Structures;",
-      "Event Structures;"
+      "a*Log10(x)",
+      "a*Lg10(x)",
+      "a*Log*(x)",
+      "10*Log(x)"
     ],
-    "answer": "While Loop;"
+    "answer": "a*Log10(x)"
   },
   {
-    "id": 26,
-    "question": "LabVIEW da For Loop tsiklini takroran bajarilishi tsikl tarkibiga kirgan massivga bog'liqmi?",
+    "id": 161,
+    "question": "Uzun butun son o’zgaruvchi tipini ko’rsating?",
     "options": [
-      "Avtoindekslashga bog'liq;",
-      "For Loop tsikliga ishlatishga bog'liq;",
-      "While Loop tsikliga ishlatishga bog'liq;",
-      "Terminalga berilgan iteratsiyalar soni qiymatiga bog'liq;"
+      "Int",
+      "float",
+      "bool",
+      "short"
     ],
-    "answer": "Avtoindekslashga bog'liq;"
+    "answer": "Int"
   },
   {
-    "id": 27,
-    "question": "LabVIEW da For Loop tsiklini muddatdan oldin to'xtatish mumkin?",
+    "id": 162,
+    "question": "Qisqa butun son o’zgaruvchi tipini ko’rsating?",
     "options": [
-      "Maxsus terminal yordamida;",
-      "While Loop tsiklini qo'llashga bo'gliq;",
-      "Terminalga berilgan iteratsiyalar soni qiymatiga bog'liq;",
-      "Avtoindekslashni qo'llashga bog'liq;"
+      "short int",
+      "short float",
+      "short bool",
+      "short char"
     ],
-    "answer": "Maxsus terminal yordamida;"
+    "answer": "short int"
   },
   {
-    "id": 28,
-    "question": "LabVIEW da While Loop tsikli standart holatda qaysi mantiqiy qiymatda takrorlash to'xtatiladi?",
+    "id": 163,
+    "question": "C++ tili kim tomonidan yaratilgan ?",
     "options": [
-      "True",
-      "False",
-      "And",
-      "Or"
+      "Bjarne Stroustrup",
+      "Blez Paskal",
+      "Martin Richards",
+      "Ken Thompson"
     ],
-    "answer": "True"
+    "answer": "Bjarne Stroustrup"
   },
   {
-    "id": 29,
-    "question": "LabVIEW da While Loop tsiklini \"yo'q\" mantiqiy qiymatda takrorlash to'xtatilishini ta'minlash maqsadida yordamchi menyuning qaysi optsiyasidan foydalanish zarur?",
+    "id": 164,
+    "question": "C++ dasturi kodi fayllari kengaytmasini aniqlang?",
     "options": [
-      "Continue if True",
-      "if False",
-      "Stop if True",
-      "Stop if False"
+      "Cpp",
+      "C++",
+      "Chh",
+      "Chp"
     ],
-    "answer": "Continue if True"
+    "answer": "Cpp"
   },
   {
-    "id": 30,
-    "question": "LabVIEW da iteratsiyalar sonini qayd etish tsiklini muddatdan oldin shart bo'yicha to'xtatish imkoniyatini ta'minlash uchun yordamchi menyuning qaysi optsiyasidan foydalanish zarur?",
+    "id": 165,
+    "question": "O’zgarmaslar (const) deb nimaga aytiladi?",
     "options": [
-      "conditional terminal",
-      "Continue if True",
-      "Continue if False",
-      "Stop if True"
+      "Hisoblash jarayonida qiymatiga o'zgamaydigan kattaliklarga aytiladi.",
+      "Hisoblash jarayonida qiymatini o'zgaradigan kattaliklarga aytiladi.",
+      "Hisoblash jarayonida takorlanadigan kattaliklarga aytiladi.",
+      "Hisoblash jarayonida takrorlanadigan kattaliklarga aytiladi."
     ],
-    "answer": "conditional terminal"
+    "answer": "Hisoblash jarayonida qiymatiga o'zgamaydigan kattaliklarga aytiladi."
   },
   {
-    "id": 31,
-    "question": "\"Shart bo'yicha tsikl doimo bir marotaba bo'lsa hamki bajariladi, iteratsiyalar sonini qayd etish tsikli esa bir marotaba ham bajarilmasligi mumkin\" degan fikr to'grimi?",
+    "id": 166,
+    "question": "Multimedia ma’lumotlari nimalardan iborat",
     "options": [
-      "While Loop va For Loop tsiklida",
-      "Faqat while loop tsiklida",
-      "Faqat 1-qism tog'ri",
-      "Faqat 2-qism to'g'ri"
+      "Animatsiya, tovush va video",
+      "Matn va tovush",
+      "Son, matn va rasm",
+      "Matn va rasm"
     ],
-    "answer": "While Loop va For Loop tsiklida"
+    "answer": "Animatsiya, tovush va video"
   },
   {
-    "id": 32,
-    "question": "LabVIEW da siljuvchan registrlarni tsikl tuzilishlarining yordamchi menyuning qaysi optsiyasi yordamida paydo qilish mumkin?",
+    "id": 167,
+    "question": "Kompyuter tarmoqlari deganda nima tushiniladi?",
     "options": [
-      "Add shift register terminali",
-      "conditional terminal",
-      "Continue if True",
-      "Stop if True"
+      "Aloqa kanallarining yagona tizimga bog‘langan kompyuterlar",
+      "Axborotni ishlab chiqaruvchi va undan foydalanuvchi ob’ektlar",
+      "Abonentlar orasida aloqa o‘rnatuvchi tarmoq",
+      "Telefon orqali aloqa o‘rnatuvchi tarmoq"
     ],
-    "answer": "Add shift register terminali"
+    "answer": "Aloqa kanallarining yagona tizimga bog‘langan kompyuterlar"
   },
   {
-    "id": 33,
-    "question": "Variant tuzilmasini ishlatganda standart qanday variantlar avtomatik mavjud bo'ladi?",
+    "id": 168,
+    "question": "Web sayt nima?",
     "options": [
-      "True va False",
-      "Sonli",
-      "0,1",
-      "0-9"
+      "O’zaro bog‘langan web sahifalar to‘plami",
+      "Internetda joylashtirilgan bitta rasm",
+      "Elektron ma’lumotlar bazasi",
+      "Kompyuterdagi xotirasidagi elektron xujjat"
     ],
-    "answer": "True va False"
+    "answer": "O’zaro bog‘langan web sahifalar to‘plami"
   },
   {
-    "id": 34,
-    "question": "Formula bog'lamiga qiymat kiritish uchun yordamchi menyuning qaysi optsiyasidan foydalanish kerak?",
+    "id": 169,
+    "question": "Identifikator (nom) deb nimaga aytiladi?",
     "options": [
-      "Add Input;",
-      "Add Output;",
-      "Add Input Value;",
-      "Add Output Value;"
+      "Dasturchi tomonidan dasturga o’zgaruvchini belgilash uchun ixtiyoriy tanlangan nom",
+      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan hisoblash jarayon",
+      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan operator.",
+      "Dasturchi tomonidan dastur elementlari uchun ixtiyoriy tanlangan faqat butun o'garuvchi."
     ],
-    "answer": "Add Input;"
+    "answer": "Dasturchi tomonidan dasturga o’zgaruvchini belgilash uchun ixtiyoriy tanlangan nom"
   },
   {
-    "id": 35,
-    "question": "Formula bog'lamida har bir formula ifodasi oxirida qaysi belgi bilan yakunlanishi zarur?",
+    "id": 170,
+    "question": "y=0.32*10-2 C++ tilidi to’g’ri yozilishini aniqlang?",
     "options": [
-      ";",
-      ":",
-      ",",
-      "."
+      "y=0.32e-2",
+      "y=0.32e+2",
+      "y=0.32*-2",
+      "y=0.322"
     ],
-    "answer": ";"
+    "answer": "y=0.32e-2"
   },
   {
-    "id": 36,
-    "question": "Formula bog'lami tarkibida shart bo'yicha hisoblashlarni amalga oshirish imkoniyati mavjudmi?",
+    "id": 171,
+    "question": "Massiv bu-",
     "options": [
-      "Maxsus ifoda yordamida;",
-      "Maxsus terminal yordamida;",
-      "Variant tuzilmasini ishlatish orqali;",
-      "Tsikllarni qo'llagan holatda ishlatilganda;"
+      "bir xil toifali chekli qiymatlarning tartiblangan to`plamidir",
+      "mantiqiy toifali chekli qiymatlarning tartiblangan to`plamidir",
+      "butun toifali chekli qiymatlarning tartiblangan to`plamidir",
+      "haqiqiy toifali chekli qiymatlarning tartiblangan to`plamidir"
     ],
-    "answer": "Maxsus ifoda yordamida;"
+    "answer": "bir xil toifali chekli qiymatlarning tartiblangan to`plamidir"
   },
   {
-    "id": 37,
-    "question": "LabVIEW da massiv elementlari tartibi doim nechadan boshlanadi?",
+    "id": 172,
+    "question": "C++ dasturida faylni o’qish uchun ochish usulini aniqlang?",
     "options": [
-      "0;",
-      "1;",
-      "Siz ko'rsatgan qiymatdan;",
-      "LabVIEW tomonidan o'zi belgilanadi"
+      "f = fopen(“bir.txt\", “r\")",
+      "f = fopen(“bir.txt\", “w\")",
+      "f = fopen(“bir.txt\", “a\")",
+      "f = fopen(“bir.txt\", “b\")"
     ],
-    "answer": "0;"
+    "answer": "f = fopen(“bir.txt\", “r\")"
   },
   {
-    "id": 38,
-    "question": "LabVIEW da massivlarni yuzadagi panelda yaratish uchun qaysi paneldan foydalanish kerak?",
+    "id": 173,
+    "question": "C++ dasturida faylni yozish uchun ochish usulini aniqlang?",
     "options": [
-      "Modern >> Array Matrix&Cluster",
-      "Modern >> Numberic",
-      "Modern >> Boolean",
-      "Modern >> String & Path"
+      "f = fopen(“bir.txt\", “w\")",
+      "f = fopen(“bir.txt\", “r\")",
+      "f = fopen(“bir.txt\", “a\")",
+      "f = fopen(“bir.txt\", “b\")"
     ],
-    "answer": "Modern >> Array Matrix&Cluster"
+    "answer": "f = fopen(“bir.txt\", “w\")"
   },
   {
-    "id": 39,
-    "question": "massiv tipini aniqlang?",
+    "id": 174,
+    "question": "C++ dasturida Faylni yopish usulini aniqlang?",
     "options": [
-      "Aniqlanmagan",
-      "Sonli",
-      "Matnli",
-      "Boolean"
+      "close ( f );",
+      "food ( f );",
+      "write( f );",
+      "read ( f );"
     ],
-    "answer": "Aniqlanmagan"
+    "answer": "close ( f );"
   },
   {
-    "id": 40,
-    "question": "LabVIEW da massiv shablonini yuzadagi panelda joylashtirilganda va uning tipi aniq bo'lmaganda diagramma blokida uning terminali qaysi rangda bo'ladi?",
+    "id": 175,
+    "question": "Ikkilik sanoq tizimida 1102+1012 qo’shilsa nechaga teng bo'ladi?",
     "options": [
-      "Qora",
-      "Oq",
-      "Qizil",
-      "Ko'k"
+      "1011",
+      "101",
+      "0100",
+      "0010"
     ],
-    "answer": "Qora"
+    "answer": "1011"
   },
   {
-    "id": 41,
-    "question": "LabVIEW da massiv terminalini oddiy terminallardan nimasi bilan farqlash mumkin ?",
+    "id": 176,
+    "question": "C++ dasturida takrorlash usulini aniqlang?",
     "options": [
-      "Kvadrat qavslar mavjudligi",
-      "Qora rangda bo'lishi",
-      "O'tkazgich qalinligi",
-      "O'tkazgich mayinligi"
+      "do... whil",
+      "food ( f );",
+      "write( f );",
+      "read ( f );"
     ],
-    "answer": "Kvadrat qavslar mavjudligi"
+    "answer": "do... whil"
   },
   {
-    "id": 42,
-    "question": "LabVIEW da diagramma blokida massiv o'tkazgichlari oddiy o'tkazgichlaridan nimasi bilan farqlanadi?",
+    "id": 177,
+    "question": "Ushbu matematik ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "Qalinligi;",
-      "Mayinroqligi;",
-      "Rangi bo'lgani;",
-      "O'tkagcihdagi uchlarida tunelalrning mavjudligi;"
+      "sqrt(x)",
+      "sqr(x)",
+      "(x*x)"
     ],
-    "answer": "Qalinligi;"
+    "answer": "sqrt(x)"
   },
   {
-    "id": 43,
-    "question": "LabVIEW da avtoindekslash nima uchun zarur?",
+    "id": 178,
+    "question": "C++ tilida qiymat berish buyrug’ini aniqlang?",
     "options": [
-      "Massiv elementlariga tsikl ichida avtomatik tartib raqami bo'yicha murojaatlash uchun",
-      "Massiv elementlarini qayta raqamlash uchun",
-      "Massiv lementlarini o'chirish uchun",
-      "Massiv elementlarini birlashtirish uchun"
+      "a=sqrt(x)",
+      "a==sqr(x)",
+      "a=",
+      "(x*x)"
     ],
-    "answer": "Massiv elementlariga tsikl ichida avtomatik tartib raqami bo'yicha murojaatlash uchun"
+    "answer": "a=sqrt(x)"
   },
   {
-    "id": 44,
-    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 37 elementdan iborat bir o'lchamli massiv avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "id": 179,
+    "question": "Ushbu matematik ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "37",
-      "100",
-      "63",
-      "137"
+      "pow(x,1./m)",
+      "sqr(x)",
+      "pow(1/m,1)",
+      "sqrt(x)"
     ],
-    "answer": "37"
+    "answer": "pow(x,1./m)"
   },
   {
-    "id": 45,
-    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 137 elementdan iborat bir o'lchamli massiv avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "id": 180,
+    "question": "Ushbu matematik ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "100",
-      "237",
-      "200",
-      "137"
+      "abs(x)",
+      "sqr(x)",
+      "pow(1/m,1)",
+      "sqrt(x)"
     ],
-    "answer": "100"
+    "answer": "abs(x)"
   },
   {
-    "id": 46,
-    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 37 va 45 elementlardan iborat bir o'lchamli massivlar avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "id": 181,
+    "question": "Arccos2x ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "37",
-      "100",
-      "200",
-      "137"
+      "acos(2*x)",
+      "acos(2x)",
+      "acos2(x)",
+      "acos(x)"
     ],
-    "answer": "37"
+    "answer": "acos(2*x)"
   },
   {
-    "id": 47,
-    "question": "LabVIEW da klasterning massivdan farqi nimada?",
+    "id": 182,
+    "question": "Arctg2x ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "Elementlar har xilligi;",
-      "Elementlar sonining ko'pligi;",
-      "Elementlar turining bir xilligi;",
-      "Elementlarni tartiblash 1 dan boshlanadi;"
+      "Pow(atan(x),2)",
+      "Atan2(x)",
+      "Atan(2x)",
+      "Atan(2*x)"
     ],
-    "answer": "Elementlar har xilligi;"
+    "answer": "Pow(atan(x),2)"
   },
   {
-    "id": 48,
-    "question": "Otsillogrammada nurlarni aks etish ob'yekti necha yangilash rejimiga ega?",
+    "id": 183,
+    "question": "Arctgx+3 ifodani C++ dasturida yozilishini aniqlang?",
     "options": [
-      "3",
-      "4",
-      "5",
-      "6"
+      "Atan(x+3)",
+      "xatan(x)",
+      "atan(x*x)",
+      "atan(xx)"
     ],
-    "answer": "3"
+    "answer": "Atan(x+3)"
   },
   {
-    "id": 49,
-    "question": "Otsillogrammada nurlarni aks etish ob'yekti birinchi yangilash rejimi qanday nomalanadi?",
+    "id": 184,
+    "question": "Hisoblash tarmoqlarning qanday turlarini bilasiz?",
     "options": [
-      "Panoramali;",
-      "vaqtli (scope chart mode);",
-      "markerli vaqt (sweep chart mode);",
-      "Xomaki rejim turi;"
+      "lan, man, wan",
+      "mintaqaviy, aloxida, quyi",
+      "lokal, taqsimlangan, yuqori",
+      "lokal, dialogli, matnli"
     ],
-    "answer": "Panoramali;"
+    "answer": "lan, man, wan"
   },
   {
-    "id": 50,
-    "question": "Otsillogrammada nurlarni aks etish ob'yekti ikkinchi yangilash rejimi qanday nomalanadi?",
+    "id": 185,
+    "question": "Dasturiy ta’minot tarkibiga nimalar kiradi?",
     "options": [
-      "vaqtli (scope chart mode);",
-      "Panoramali(stript chart mode);",
-      "markerli vaqt (sweep chart mode);",
-      "Elementlarni tartiblash 1 dan boshlanadi;"
+      "Tizimli va amaliyiga dasturiy ta’minot",
+      "Amaliy, grafik dasturlar",
+      "Maxsus dasturlar",
+      "Axborot taminoti"
     ],
-    "answer": "vaqtli (scope chart mode);"
+    "answer": "Tizimli va amaliyiga dasturiy ta’minot"
   },
   {
-    "id": 51,
-    "question": "Otsillogrammada nurlarni aks etish ob'yekti uchinchi yangilash rejimi qanday nomalanadi?",
+    "id": 186,
+    "question": "Skaner nima ?",
     "options": [
-      "markerli vaqt (sweep chart mode)",
-      "Panoramali(stript chart mode)",
-      "vaqtli (scope chart mode)",
-      "Xomaki"
+      "Tasvirlarning elektron shaklga o‘tkazuvchi qurilma",
+      "Tarmoqda ishlash vositasi",
+      "Bosmaga chiqaruvchi qurilma",
+      "Malumotlarni kiritish"
     ],
-    "answer": "markerli vaqt (sweep chart mode)"
+    "answer": "Tasvirlarning elektron shaklga o‘tkazuvchi qurilma"
   },
   {
-    "id": 52,
-    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning necha xil rejimi mavjud?",
+    "id": 187,
+    "question": "Ikkilik sanoq tizimida 110012 soni o'nlik tizimida nechaga teng bo'ladi?",
     "options": [
-      "4",
-      "5",
-      "6",
-      "7"
+      "25",
+      "26",
+      "27",
+      "28"
     ],
-    "answer": "4"
+    "answer": "25"
   },
   {
-    "id": 53,
-    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning birinchi rejimi qasi rejim?",
+    "id": 188,
+    "question": "Sakkizlik sanoq tizimida 1+7 nechaga teng bo'ladi?",
     "options": [
-      "Norm Display;",
-      "Codes Display;",
-      "Password Display;",
-      "HEX Code Display;"
+      "10",
+      "18",
+      "17",
+      "12"
     ],
-    "answer": "Norm Display;"
+    "answer": "10"
   },
   {
-    "id": 54,
-    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning ikkinchi rejimi qasi rejim?",
+    "id": 189,
+    "question": "Funksional tugmalar to’g’ri keltirilgan qatorni toping?",
     "options": [
-      "Codes Display;",
-      "Normal Display;",
-      "Password Display;",
-      "HEX Code Display;"
+      "F1,…,F12",
+      "Ctrl1,…,ctrl12",
+      "Alt",
+      "Shift"
     ],
-    "answer": "Codes Display;"
+    "answer": "F1,…,F12"
   },
   {
-    "id": 55,
-    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning uchinchi rejimi qasi rejim?",
+    "id": 190,
+    "question": "Microsoft Excel dasturida sonning kvadrat ildizini hisoblovchi funksiya qanday nomlanadi?",
     "options": [
-      "Password Display",
-      "Normal Display",
-      "Codes Display",
-      "HEX Display"
+      "Koren",
+      "Znak",
+      "Kvadrat",
+      "Abs"
     ],
-    "answer": "Password Display"
+    "answer": "Koren"
   },
   {
-    "id": 56,
-    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning to'rtinchi rejimi qasi rejim?",
+    "id": 191,
+    "question": "Microsoft Excel dasturida sonni faktorialini hisoblovchi funksiya qanday nomlanadi?",
     "options": [
-      "HEX Display;",
-      "Normal Display;",
-      "Codes Mode Display;",
-      "Password Display;"
+      "FAKTR",
+      "STEPEN",
+      "OSTAT",
+      "KOREN"
     ],
-    "answer": "HEX Display;"
+    "answer": "FAKTR"
   },
   {
-    "id": 57,
-    "question": "Yuzadagi panelda matnli boshqarish elementi joylashtirilgan va unda \"Dasturlash tillari bazasida texnik ilovalar\" yozuvi kiritilgan. Bundan tashqari yuzadagi panelda sonli indikator ham joylashtirilgan. Diagrammalar blokida terminallar orasida String Length funktsiyasini qo'llash natijasida sonli indikatorda nima akslanadi?",
+    "id": 192,
+    "question": "Excel dasturida A1=5, B1=3 bo'lsa C3=A1^B1 yacheyka qiymati nechaga teng bo'ladi?",
     "options": [
-      "43;",
-      "Dasturlash tillari bazasida texnik ilovalar;",
-      "Dasturlash tillari;",
-      "100;"
+      "125",
+      "180",
+      "225",
+      "155"
     ],
-    "answer": "43;"
+    "answer": "125"
   },
   {
-    "id": 58,
-    "question": "LabVIEW fayllardan ma'lumotlarni tezkor o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "id": 193,
+    "question": "Axborot ta’lim tarmog’i internetdagi sayt nomini ko’rsating",
     "options": [
-      "Write to Measurement File va Read From Measurement File",
-      "Write to Spreadsheet File va Read From Spreadsheet File",
-      "Write to Text File va Read from Text File",
-      "Read from Binary File va Write to Binary"
+      "ziyonet.uz",
+      "mtrk.uz",
+      "google.uz",
+      "www"
     ],
-    "answer": "Write to Measurement File va Read From Measurement File"
+    "answer": "ziyonet.uz"
   },
   {
-    "id": 59,
-    "question": "File LabVIEW fayllardan jadval ko'rinishidagi(formati) ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "id": 194,
+    "question": "Milliy axborot qidiruv tizimi internetdagi sayt nomini ko’rsating",
     "options": [
-      "Write to Spreadsheet File va Read From Spreadsheet File",
-      "File va Read From Measurement File",
-      "Write to Text File va Read from Text File",
-      "Read from Binary File va Write to Binary File"
+      "www.uz",
+      "edu.uz",
+      "ziyonet.uz",
+      "mtrk.uz"
     ],
-    "answer": "Write to Spreadsheet File va Read From Spreadsheet File"
+    "answer": "www.uz"
   },
   {
-    "id": 60,
-    "question": "LabVIEW fayllardan matnli ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "id": 195,
+    "question": "Global tarmoqqa ulanish uchun qanday qurilma bo‘lishi kerak ?",
     "options": [
-      "Write to Text File va Read from Text File",
-      "Read From Measurement File",
-      "Read From Spreadsheet File",
-      "Write to Binary File"
+      "Modem",
+      "Videokarta",
+      "Tarmoq platasi",
+      "Tovush platasi"
     ],
-    "answer": "Write to Text File va Read from Text File"
+    "answer": "Modem"
   },
   {
-    "id": 61,
-    "question": "LabVIEW fayllardan ikkilik sanoq tizimidagi ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "id": 196,
+    "question": "Internet tarmog‘i nima ?",
     "options": [
-      "Read from Binary File va Write to Binary File",
-      "Read From Measurement File",
-      "Read From Spreadsheet File",
-      "Read from Text File"
+      "Kompyuterlarning o‘zaro bog‘langan global tarmog‘i",
+      "Shaharlararo kompyuter tarmog‘i",
+      "Markaziy kompyuter bilan bog‘langan tarmoq",
+      "Kompyuterlarni o‘zaro bog‘langan lokal tarmog‘i"
     ],
-    "answer": "Read from Binary File va Write to Binary File"
-  },
-  {
-    "id": 62,
-    "question": "LabVIEW da necha xil o'zgaruvchilar va turlari mavjud?",
-    "options": [
-      "3 xil: mahalluy, global va tarmoqli",
-      "2 xil: mahalliy va global",
-      "3 xil: mahalliy, global va shartli",
-      "1 xil: mahalliy"
-    ],
-    "answer": "3 xil: mahalluy, global va tarmoqli"
-  },
-  {
-    "id": 63,
-    "question": "Mahalliy o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
-    "options": [
-      "diagrammalar blokining turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi",
-      "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtning o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi",
-      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
-      "Mahalliy tarmoqda ishlaydi"
-    ],
-    "answer": "diagrammalar blokining turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi"
-  },
-  {
-    "id": 64,
-    "question": "Global o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
-    "options": [
-      "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtnign o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi",
-      "diagrammalar blokining turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi",
-      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
-      "Internet tarmog'ida ishlaydi"
-    ],
-    "answer": "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtnign o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi"
-  },
-  {
-    "id": 65,
-    "question": "Tarmoq o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
-    "options": [
-      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
-      "Internet tarmog'ida ishlaydi",
-      "Mahalliy tarmoqda ishlaydi",
-      "Korporativ tarmoqda ishlaydi"
-    ],
-    "answer": "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi"
-  },
-  {
-    "id": 66,
-    "question": "Bir o'zgaruvchi yordamida parallel tsikllarni nazorat etish uchun qanday o'zgaruvchilardan foydalanish mumkin?",
-    "options": [
-      "Mahalliy;",
-      "Global (World);",
-      "Tarmoq(umumiy);",
-      "Tsikl o'zgaruvchisi;"
-    ],
-    "answer": "Mahalliy;"
-  },
-  {
-    "id": 67,
-    "question": "Ixtiyoriy boshqarish elementi indikator va aksincha boshqarish elementi sifatida ishaltilishi uchun qanday o'zgaruvchilardan foydalanish mumkin?",
-    "options": [
-      "Mahalliy;",
-      "Global (World);",
-      "Tarmoq(umumiy);",
-      "Tsikl o'zgaruvchisi;"
-    ],
-    "answer": "Mahalliy;"
-  },
-  {
-    "id": 68,
-    "question": "O'QISH rejimidagi mahalliy o'zgaruvchi bu - .",
-    "options": [
-      "Boshqarish elementi",
-      "Indikator",
-      "Variant tuzilmasin",
-      "Tsikl"
-    ],
-    "answer": "Boshqarish elementi"
-  },
-  {
-    "id": 69,
-    "question": "YOZISH rejimidagi mahalliy o'zgaruvchi bu - .",
-    "options": [
-      "Indikator;",
-      "Boshqarish elementi;",
-      "Variant tuzilmasin;",
-      "Formul bog'lami;"
-    ],
-    "answer": "Indikator;"
-  },
-  {
-    "id": 70,
-    "question": "Xususiyatlar paneli nima uchun ishlatiladi?",
-    "options": [
-      "Yuzadagi panel ob'yektlarini(boshqarish elementi va indikatorlar) xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy-dinamik(dastur ishlayotganda) o'zgartirish uchun",
-      "Yuzadagi panel ob'yektlarini(boshqarish elementi va indikatorlar) xususiyatlari(masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) o'zgartirish uchun",
-      "Diagramma blokidagi terminallarni xususiyatlari(masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) o'zgartirish uchun",
-      "Diagramma blokidagi terminallarni xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy (dastur ishlayotganda) o'zgartirish uchun"
-    ],
-    "answer": "Yuzadagi panel ob'yektlarini(boshqarish elementi va indikatorlar) xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy-dinamik(dastur ishlayotganda) o'zgartirish uchun"
-  },
-  {
-    "id": 71,
-    "question": "Xususiyatlar bog'lamini qanday chiqarish kerak?",
-    "options": [
-      "Yordamchi menyudan Create >> Property Node",
-      "Yordamchi menyudan Property Node",
-      "Yordamchi menyudan Invoke node",
-      "Yordamchi menyudan Create >> Node"
-    ],
-    "answer": "Yordamchi menyudan Create >> Property Node"
-  },
-  {
-    "id": 72,
-    "question": "Hodisa tuzilmasini diagramma blokida qayerdan toppish mumkin?",
-    "options": [
-      "Programming >> Structures bo'limidan Event Structure",
-      "Modern >> Structures bo'limidan Event Structure",
-      "Programming bo'limidan Event Structure",
-      "Modern bo'limidan Event Structure"
-    ],
-    "answer": "Programming >> Structures bo'limidan Event Structure"
-  },
-  {
-    "id": 73,
-    "question": "\"Sonli o'zgaruvchi qiymatini o'zgartirdingiz\" bu qanday hodisa bo'ladimi?",
-    "options": [
-      "Faol hodisa;",
-      "Passiv hodisa;",
-      "Yo'q bu harakat;",
-      "Yo'q bu vaziyat;"
-    ],
-    "answer": "Faol hodisa;"
-  },
-  {
-    "id": 74,
-    "question": "Hodisa tuzilmasini diagramma blokida joylashtirganizda avtomatik qanday hodisaga moslangan bo'ladi?",
-    "options": [
-      "Vaqt o'tishi hodisasiga;",
-      "Tugma bosilishi hodisasiga;",
-      "Dasturni ishga tushurish hodisasiga;",
-      "Hech qanday hodisaga moslanmagan;"
-    ],
-    "answer": "Vaqt o'tishi hodisasiga;"
-  },
-  {
-    "id": 75,
-    "question": "Vaqt o'tishi hodisasiga moslangan hodisa tuzilmasida vaqtga qanday qiymat avtomatik berilgan bo'ladi?",
-    "options": [
-      "-1",
-      "1",
-      "0",
-      "1000"
-    ],
-    "answer": "-1"
-  },
-  {
-    "id": 76,
-    "question": "Vaqt o'tishi hodisasiga moslangan hodisa tuzilmasida \"-1\" qiymati belgilangan bo'lsa hodisa tuzilmasi qanhca vaqt kutadi yoki qachon bajariladi?",
-    "options": [
-      "Cheksiz kutadi;",
-      "0 millisekund kutadi;",
-      "Umuman kutmaydi;",
-      "1000 millsekund kutadi;"
-    ],
-    "answer": "Cheksiz kutadi;"
-  },
-  {
-    "id": 77,
-    "question": "Hodisa tuzilmasiga yangi hodisani qayd etish uchun nima qilish kerak?",
-    "options": [
-      "Yordamchi menyudan Add Event Case. ni tanlash zarur;",
-      "Yordamchi menyudan Edit Events Handled by this Case ni tanlash zarur;",
-      "Yordamchi menyudan Duplicate Event Case ni tanlash zarur;",
-      "Yordamchi menyudan Delete Event Case ni tanlash zarur bo'ladi;"
-    ],
-    "answer": "Yordamchi menyudan Add Event Case. ni tanlash zarur;"
-  },
-  {
-    "id": 78,
-    "question": "Hodisa tuzilmasiga joriy hodisani o'zgartirish uchun nima qilish kerak?",
-    "options": [
-      "Yordamchi menyudan Edit Events Handled by this Case ni tanlash zarur",
-      "Yordamchi menyudan Add Event Case. ni tanlash zarur",
-      "Yordamchi menyudan Duplicate Event Case ni tanlash zarur",
-      "Yordamchi menyudan Delete Event Case ni tanlash zarur"
-    ],
-    "answer": "Yordamchi menyudan Edit Events Handled by this Case ni tanlash zarur"
-  },
-  {
-    "id": 79,
-    "question": "Hodisa tuzilmasiga joriy hodisadan nusxa olish uchun nima qilish kerak?",
-    "options": [
-      "Yordamchi menyudan Duplicate Event Case ni tanlash zarur",
-      "Yordamchi menyudan Add Event Case. ni tanlash zarur",
-      "Yordamchi menyudan Edit by this Case ni tanlash zarur",
-      "Yordamchi menyudan Delete Event Case ni tanlash zarur"
-    ],
-    "answer": "Yordamchi menyudan Duplicate Event Case ni tanlash zarur"
-  },
-  {
-    "id": 80,
-    "question": "Hodisa tuzilmasiga joriy hodisani o'chirish uchun nima qilish kerak?",
-    "options": [
-      "Yordamchi menyudan Delete Event Case ni tanlash zarur",
-      "Yordamchi menyudan Add Event Case ni tanlash zarur",
-      "Yordamchi menyudan Edit this Case ni tanlash zarur",
-      "Yordamchi menyudan Duplicate Case ni tanlash zarur"
-    ],
-    "answer": "Yordamchi menyudan Delete Event Case ni tanlash zarur"
-  },
-  {
-    "id": 81,
-    "question": "Hodisa tuzilmasida qanday qo'shimcha terminallar mavjud va qaysilar?",
-    "options": [
-      "2 ta: ma'lumotlari bog'lami(Event Data Node) va hodisa filtrlari bog'lami(Event Filter Node)",
-      "1 ta: hodisa qidiruvi bog'lami(Event Find Node)",
-      "1 ta: ma'lumotlari bog'lami(Event Data Node)",
-      "1 ta: hodisa filtrlari bog'lami(Event Filter Node)"
-    ],
-    "answer": "2 ta: ma'lumotlari bog'lami(Event Data Node) va hodisa filtrlari bog'lami(Event Filter Node)"
-  },
-  {
-    "id": 82,
-    "question": "LabVIEW da necha turdagi hodisalar mavjud va qaysilar?",
-    "options": [
-      "2 turdagi: Xabar-hodisalar va filtr hodisalar",
-      "1 turdagi: Qidiruv hodisalar",
-      "1 turdagi: Xabar-hodisalar",
-      "1 turdagi: Filtr hodisalar"
-    ],
-    "answer": "2 turdagi: Xabar-hodisalar va filtr hodisalar"
-  },
-  {
-    "id": 83,
-    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari an'anaviy dasturashdagi qaysi konstruktsiya bilan mos keladi?",
-    "options": [
-      "Izoh;",
-      "Shart operatori;",
-      "Tsikl operatori;",
-      "O'chirish operatori;"
-    ],
-    "answer": "Izoh;"
-  },
-  {
-    "id": 84,
-    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari turi nechta va qaysilar?",
-    "options": [
-      "2 ta: Diagram Disable va Conditional Disable",
-      "2 ta: Diagram Disable va Case Disable",
-      "1 ta: Diagram Disable",
-      "1 ta: Conditional Disable"
-    ],
-    "answer": "2 ta: Diagram Disable va Conditional Disable"
-  },
-  {
-    "id": 85,
-    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari qayerda joylashgan?",
-    "options": [
-      "Programming >> Structures",
-      "Tools >> Modern",
-      "Programming",
-      "Modern"
-    ],
-    "answer": "Programming >> Structures"
-  },
-  {
-    "id": 86,
-    "question": "LabVIEW da kodlarni olib tashlash tuzilmalarida 2 ta variantni faollashtirish mumkinmi?",
-    "options": [
-      "Faqat birta tuzilmani faollashtirish mumkin",
-      "Birorta variantni faollashtirmaslik mumkin",
-      "3 tani faollashtirish mumkin",
-      "2 tadan ko'p bo'lmaydi"
-    ],
-    "answer": "Faqat birta tuzilmani faollashtirish mumkin"
-  },
-  {
-    "id": 87,
-    "question": "LabVIEW da kodlarni olib tashlash tuzilmalarida faol variantni qanday bilish mumkin?",
-    "options": [
-      "* belgisini mavjudligi",
-      "? belgisi mavjudligi",
-      "+ belgisi mavjudligi",
-      "- belgisi mavjudligi"
-    ],
-    "answer": "* belgisini mavjudligi"
-  },
-  {
-    "id": 88,
-    "question": "Siz boshqa an'anaviy dasturlash tillarida yozilgan dasturlar yoki kodlarni LabVIEW da foydalanishingiz mukinmi va necha usul orqali mumkin?",
-    "options": [
-      "3 usul orqali",
-      "4 usul orqali",
-      "5 usul orqali",
-      "6 usul orqali"
-    ],
-    "answer": "3 usul orqali"
-  },
-  {
-    "id": 89,
-    "question": "LabvIEW da tezkor VIU larni yaratish uchun qaysi buyruqdan foydalanish kerak?",
-    "options": [
-      "Edit - Create Sub VI",
-      "Create Sub VI",
-      "Edit Sub VI",
-      "Make Sub VI"
-    ],
-    "answer": "Edit - Create Sub VI"
-  },
-  {
-    "id": 90,
-    "question": "LabvIEW da tezkor VIU larni yaratish uchun birinchi navbatda qanday ishni bajarish zarur?",
-    "options": [
-      "Diagramma blokidan kerakli sxema qismini tanlash kerak",
-      "elementlari va indikatorlarni tanlash kerak",
-      "Diagramma blokidan tsiklni tanlash kerak",
-      "Diagramma blokidan variant tuzilmasini tanlash kerak"
-    ],
-    "answer": "Diagramma blokidan kerakli sxema qismini tanlash kerak"
-  },
-  {
-    "id": 91,
-    "question": "LabVIEW da tezkor VIU larni yaratish uchun birinchi shart qanday?",
-    "options": [
-      "28 ta dan kirish va chiqishga ega bo'lmasligi kerak",
-      "36 ta dan kirish va chiqishga ega bo'lmasligi kerak",
-      "34 ta dan kirish va chiqishga ega bo'lmasligi kerak",
-      "44 ta dan kirish va chiqishga ega bo'lmasligi kerak"
-    ],
-    "answer": "28 ta dan kirish va chiqishga ega bo'lmasligi kerak"
-  },
-  {
-    "id": 92,
-    "question": "LabVIEW da tezkor VIU larni yaratish uchun ikkinchi shart qanday?",
-    "options": [
-      "Tuzilma ichida va tashqarisida elementlarni tanlamaslik kerak;",
-      "Foor Loop tsikli ichida va tashqarisida elementlarni tanlamaslik kerak;",
-      "Variant tuzilmasi ichida va tashqarisida elementlarni tanlamaslik kerak;",
-      "While Loop tsikli ichida va tashqarisida elementlarni tanlamaslik kerak;"
-    ],
-    "answer": "Tuzilma ichida va tashqarisida elementlarni tanlamaslik kerak;"
-  },
-  {
-    "id": 93,
-    "question": "Yuzadagi panel an'naviy dasturiy ta'minotda qanday tushuncha bilan mos keladi?",
-    "options": [
-      "Interfeys;",
-      "dastur kodi;",
-      "Terminallar;",
-      "Indikatorlar;"
-    ],
-    "answer": "Interfeys;"
-  },
-  {
-    "id": 94,
-    "question": "Yuzadagi panel asosan qanday elementlardan iborat bo'ladi?",
-    "options": [
-      "boshqarish elementlari va indikatorlar",
-      "faqat boshqarish elementlari",
-      "faqat indikatorlar",
-      "dastur kodi"
-    ],
-    "answer": "boshqarish elementlari va indikatorlar"
-  },
-  {
-    "id": 95,
-    "question": "Virtual uskunalarda boshqarish elementi nima?",
-    "options": [
-      "ma'lumotlar manbaasi;",
-      "ma'lumotlarni qabul qiluvchilar;",
-      "dastur kodi (source code);",
-      "plastik deformtsiyalash sinfi;"
-    ],
-    "answer": "ma'lumotlar manbaasi;"
-  },
-  {
-    "id": 96,
-    "question": "Virtual uskunalarda indikator elementi nima?",
-    "options": [
-      "ma'lumotlarni qabul qiluvchilar",
-      "ma'lumotlar manbaasi",
-      "dastur kodi",
-      "deformtsiyalash sinfi"
-    ],
-    "answer": "ma'lumotlarni qabul qiluvchilar"
-  },
-  {
-    "id": 97,
-    "question": "Diagrammalar bloki oynasi (an'anaviy dasturiy ta'minotdagi kod bilan taqqoslaganda) o'zida nimani saqlaydi?",
-    "options": [
-      "grafik kodi;",
-      "boshqarish elementlarini;",
-      "Indikatorlarni;",
-      "Terminallarni;"
-    ],
-    "answer": "grafik kodi;"
-  },
-  {
-    "id": 98,
-    "question": "LabVIEW da dasturni bajarilishini boshqarish tamoyili nima hisoblanadi?",
-    "options": [
-      "ma'lumotlar oqimi (dataflow)",
-      "G kod",
-      "boshqarish elementlari",
-      "Indikatorlar"
-    ],
-    "answer": "ma'lumotlar oqimi (dataflow)"
-  },
-  {
-    "id": 99,
-    "question": "Virtual uskuna nima?",
-    "options": [
-      "LabVIEW dasturi bo'lib, fizik o'lchash asbobi yoki instrumentini tashqi kshrinishi va funktsiяsini modellashtiradi",
-      "Ishlab chiquvchi xayolidagi mavjud uskuna",
-      "Tekis aylanuvchan uskuna",
-      "Sonlarni qayta ishlovchi uskuna"
-    ],
-    "answer": "LabVIEW dasturi bo'lib, fizik o'lchash asbobi yoki instrumentini tashqi kshrinishi va funktsiяsini modellashtiradi"
-  },
-  {
-    "id": 100,
-    "question": "Virtual uskunaning asosiy to'rt komponentini toping?",
-    "options": [
-      "Yuzadagi panel, diagramma-bloki, ikonka, bog'lash paneli;",
-      "Yuzadagi panel, diagramma-bloki, elementlar palitrasi, funktsiyalar palitrasi;",
-      "Instrumentlar palitrasi, elementlar palitrasi, funktsiyalar palitrasi, ikonka;",
-      "Yuzadagi panel, diagramma-bloki, ikonka, Virtual ichki uskunalar;"
-    ],
-    "answer": "Yuzadagi panel, diagramma-bloki, ikonka, bog'lash paneli;"
-  },
-  {
-    "id": 101,
-    "question": "Virtual uskunada yuzadagi panel nimani bildiradi?",
-    "options": [
-      "fizik uskuna paneli asosida modellashtirilgan virtual uskuna interfaol interfeysi",
-      "Virtual uskuna yuza qismida joylashgan panel",
-      "Hozirgi paytda boshqa oynalardan yuqorida bo'lgan oyna",
-      "Yuzadagi panel, diagramma-bloki, ikonka, VIU"
-    ],
-    "answer": "fizik uskuna paneli asosida modellashtirilgan virtual uskuna interfaol interfeysi"
+    "answer": "Kompyuterlarning o‘zaro bog‘langan global tarmog‘i"
   }
 ];

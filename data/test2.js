@@ -1,1086 +1,239 @@
-// Davlat tili testlari
+// DTBTI
 const test2Data = [
   {
     "id": 1,
-    "question": "Hamma kompyuterlar bir aloqa liniyasiga parallel ulanadi va har bir kompyuterdan axborot bir vaqtda hamma qolgan kompyuterlarga uzatiladi",
+    "question": "LabVIEW da yuzadagi panel nima?",
     "options": [
-      "shina (bus)",
-      "yulduz (zvezda, star)",
-      "xalqa (koltso, zing)",
-      "oy (luna, moon)"
+      "virtual uskunaning interfaol foydalanadigan interfeysi deb aytiladi",
+      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
+      "foydalanuvchi kiritadigan ma'lumotlar",
+      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
     ],
-    "answer": "shina (bus)"
+    "answer": "virtual uskunaning interfaol foydalanadigan interfeysi deb aytiladi"
   },
   {
     "id": 2,
-    "question": "Bitta markaziy kompyuterga chetda qolgan kompyuterlar ulanadi, shu bilan birga har biri o'zining alohida aloqa liniyalaridan foydalanadi",
+    "question": "LabVIEW da diagrammalar-bloki nima?",
     "options": [
-      "yulduz (zvezda, star)",
-      "shina (bus)",
-      "xalqa (koltso, zing)",
-      "oy (luna, moon)"
+      "LabVIEW grafikga dasturlash tilida yaratilgan dastur kodi deb aytiladi",
+      "virtual uskuna interfaol foydalanadigan interfeysi",
+      "foydalanuvchi kiritadigan ma'lumotlar",
+      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
     ],
-    "answer": "yulduz (zvezda, star)"
+    "answer": "LabVIEW grafikga dasturlash tilida yaratilgan dastur kodi deb aytiladi"
   },
   {
     "id": 3,
-    "question": "Har bir kompyuter axborotni har doim faqat bitta zanjirda kelayotgan kompyuterga uzatadi, axborotni esa faqat zanjirdagi oldinda kelayotgan kompyuterdan oladi",
+    "question": "LabVIEW da \"boshqarish elementi\" nima?",
     "options": [
-      "xalqa (koltso, zing)",
-      "yulduz (zvezda, star)",
-      "shina (bus)",
-      "oy (luna, moon)"
+      "foydalanuvchiga tomonidan kiritadigan ma'lumotlar to'plami",
+      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
+      "virtual uskunaning interfaol foydalanadigan interfeysi",
+      "foydalanuvchiga chiqariladigadigan ma'lumotlar"
     ],
-    "answer": "xalqa (koltso, zing)"
+    "answer": "foydalanuvchiga tomonidan kiritadigan ma'lumotlar to'plami"
   },
   {
     "id": 4,
-    "question": "IP (Internet Protocol) – deb nimaga aytiladi?",
+    "question": "LabVIEW da \"indikator\" nima?",
     "options": [
-      "axborot uzatish uchun TCP/IP - protokoli",
-      "paketlarni uzatish va yo'naltirish uchun mo'ljallangan Net Ware firma protokoli",
-      "Internet global tarmoq protokoli, u uzoqdagi xostlarni qayd qilish va ularda axborotga ishlov berish vazifasini bajaradi",
-      "bir necha sistemada fayl va katalog xizmati CCITT protokoli"
+      "foydalanuvchiga yoki ekranga chiqariladigadigan ma'lumotlar",
+      "foydalanuvchi kiritadigan ma'lumotlar",
+      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
+      "virtual uskunaning interfaol foydalanadigan interfeysi"
     ],
-    "answer": "axborot uzatish uchun TCP/IP - protokoli"
+    "answer": "foydalanuvchiga yoki ekranga chiqariladigadigan ma'lumotlar"
   },
   {
     "id": 5,
-    "question": "“Yulduz” turidagi barcha topologiyalarning umumiy kamchiligi boshqa topologiyalarga qaraganda ...",
+    "question": "Odatda diagrammalar-bloki nimalardan iborta bo'ladi?",
     "options": [
-      "juda katta kabel sariflanishidir",
-      "juda katta vaqt sariflanishidir",
-      "juda katta suyuqlik sariflanishidir",
-      "juda katta kuch sariflanishidir"
+      "terminallarga, bog'lamlarga, o'tkazgichlarga",
+      "yuzadagi paneldan, indikatorlardan",
+      "bosqarish elementlari, indikatorlar",
+      "indikatorlar, terminallar"
     ],
-    "answer": "juda katta kabel sariflanishidir"
+    "answer": "terminallarga, bog'lamlarga, o'tkazgichlarga"
   },
   {
     "id": 6,
-    "question": "Kompyutеrlarning o'zaro axborot almashinish imkoniyatlarini bеruvchi qurilmalar majmuiga nima dеyiladi",
+    "question": "LabVIEW da diagrammalar-blokida bir xil tipdagi boshqarish elementlari va indikatorlar nimasi bilan farqlanadi?",
     "options": [
-      "kompyutеr tarmoqlari",
-      "kompyutеr tizimlari",
-      "kompyutеr qurilmalari",
-      "kompyutеr drayverlari"
+      "Terminallar ramkasi yog'on yoki maylinligi bilan",
+      "Terminallar ramkasi rangi bilan",
+      "Terminallar shakli bilan",
+      "Terminallardagi yozuv bilan"
     ],
-    "answer": "kompyutеr tarmoqlari"
+    "answer": "Terminallar ramkasi yog'on yoki maylinligi bilan"
   },
   {
     "id": 7,
-    "question": "... - bir korxona yoki muassasalardagi bir nеcha yaqin binolardagi abonеntlarni (kompyutеrlarni) maxsus kabеllar bilan bog'laydi",
+    "question": "LabVIEW da ma'lumotlar bog'lami nima?",
     "options": [
-      "Mahalliy (Lokal) tarmoqlar",
-      "Mintaqaviy tarmoqlar",
-      "Global tarmoqlar",
-      "To'g'ri javob yo'q"
+      "bu dasturning ixtiyoriy bajariluvchi elementining umumiy nomi",
+      "virtual uskunaning interfaol foydalanadigan interfeysi",
+      "foydalanuvchi kiritadigan ma'lumotlar",
+      "foydalanuvchi chiqariladigadigan ma'lumotlar"
     ],
-    "answer": "Mahalliy (Lokal) tarmoqlar"
+    "answer": "bu dasturning ixtiyoriy bajariluvchi elementining umumiy nomi"
   },
   {
     "id": 8,
-    "question": "... - uncha katta bo'lmagan mamlakat shaharlari va viloyatlari foydalanuvchi kompyutеrlarini va lokal tarmoqlarni maxsus aloqa yoki tеlеfon aloqa kanallari orqali birlashtiradi",
+    "question": "LabVIEW da virtual uskunadagi diagrammalar blokida \"Qo'shish\" funktsiyasi joylashgan. Bu diagramma blokida qanday tipdagi ob'yekt turiga kiradi?",
     "options": [
-      "Mintaqaviy tarmoqlar",
-      "Mahalliy (Lokal) tarmoqlar",
-      "Global tarmoqlar",
-      "To'g'ri javob yo'q"
+      "Bog'lamga;",
+      "Terminallarda;",
+      "O'tkazgichlarda;",
+      "O'zgaruvchilar;"
     ],
-    "answer": "Mintaqaviy tarmoqlar"
+    "answer": "Bog'lamga;"
   },
   {
     "id": 9,
-    "question": "... - o'ziga butun dunyo bo'yicha hamma abonеntlarni, lokal va mintaqaviy tarmoqlarni o'ziga tеlеfon yoki sputnik aloqa tarmog'i orqali birlashtiradi",
+    "question": "LabVIEW dasturini bajarilishini boshqarish tamoyili nima?",
     "options": [
-      "Global tarmoqlar",
-      "Mintaqaviy tarmoqlar",
-      "Mahalliy (Lokal) tarmoqlar",
-      "To'g'ri javob yo'q"
+      "Ma'lumotlar oqimiga",
+      "Funktsiya",
+      "O'tkazgichlar",
+      "Bog'lamlar"
     ],
-    "answer": "Global tarmoqlar"
+    "answer": "Ma'lumotlar oqimiga"
   },
   {
     "id": 10,
-    "question": "LAN (Local Area Network)",
+    "question": "LabVIEW da VIU(virtual ichki uskuna) nima?",
     "options": [
-      "Mahalliy (lokal) tarmoq",
-      "Mintaqaviy tarmoq",
-      "Global tarmoq",
-      "To'g'ri javob yo'q"
+      "buga VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz",
+      "virtual uskunani interfaol foydalanadigan interfeysi",
+      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi",
+      "foydalanuvchi kiritadigan ma'lumotlar"
     ],
-    "answer": "Mahalliy (lokal) tarmoq"
+    "answer": "buga VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz"
   },
   {
     "id": 11,
-    "question": "MAN (Metropolitan Area Network)",
+    "question": "LabVIEW da \"Belgi (Label)\" nima?",
     "options": [
-      "Mintaqaviy tarmoq",
-      "Mahalliy (lokal) tarmoq",
-      "Global tarmoq",
-      "To'g'ri javob yo'q"
+      "yuzadaga panel va diagrammalar blokidagi komponentlarni nomlovchi matn bloke",
+      "bu VU(virtual uskuna) bo'lib, uni siz boshqa VU dan chaqirasiz",
+      "virtual uskunaning interfaol foydalanadigan interfeysi",
+      "LabVIEW grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi"
     ],
-    "answer": "Mintaqaviy tarmoq"
+    "answer": "yuzadaga panel va diagrammalar blokidagi komponentlarni nomlovchi matn bloke"
   },
   {
     "id": 12,
-    "question": "WAN (Wide Area Network)",
+    "question": "LabVIEW da necha xil belgi turi mavjud?",
     "options": [
-      "Global tarmoq",
-      "Mintaqaviy tarmoq",
-      "Mahalliy (lokal) tarmoq",
-      "To'g'ri javob yo'q"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
-    "answer": "Global tarmoq"
+    "answer": "3"
   },
   {
     "id": 13,
-    "question": "... - tarmoq ishini ta'minlovchi maxsus kompyutеr.",
+    "question": "LabVIEW da belgilarning birinchi turi qanday nomlanadi?",
     "options": [
-      "Sеrvеr",
-      "Kontsеntrator (HUB)",
-      "Axborotni uzatish kabеllari",
-      "Modеm"
+      "Shaxsiyga;",
+      "O'tkazgichlar;",
+      "Erkin joylashgan;",
+      "VIU(virtual ichki uskuna) belgilari;"
     ],
-    "answer": "Sеrvеr"
+    "answer": "Shaxsiyga;"
   },
   {
     "id": 14,
-    "question": "... - tarmoqda kompyutеrlarni o'zaro axborot almashuvini ta'minlovchi maxsus qurilma. U o'ziga 12, 16, 24 ta kompyutеrlarni o'zaro bog'lash mumkin.",
+    "question": "LabVIEW da belgilarning ikkinchi turi qanday nomlanadi?",
     "options": [
-      "Kontsеntrator (HUB)",
-      "Monitor",
-      "Printer",
-      "Skaner"
+      "O'tkazgichlarga;",
+      "Shaxsiy belgilar;",
+      "Erkin hoylashgan belgilar;",
+      "VIU(virtual ichki uskuna) belgilari;"
     ],
-    "answer": "Kontsеntrator (HUB)"
+    "answer": "O'tkazgichlarga;"
   },
   {
     "id": 15,
-    "question": "... - tarmoqda axborotni bir kompyutеrdan boshqasiga uzatish uchun xizmat qiladi.",
+    "question": "LabVIEW da belgilarning uchinchi turi qanday nomlanadi?",
     "options": [
-      "Axborotni uzatish kabеllari",
-      "Monitor",
-      "Printer",
-      "Skaner"
+      "Erkin belgilarga;",
+      "Shaxsiy;",
+      "O'tkazgichlar;",
+      "VIU(virtual ichki uskuna) belgilari;"
     ],
-    "answer": "Axborotni uzatish kabеllari"
+    "answer": "Erkin belgilarga;"
   },
   {
     "id": 16,
-    "question": "... - axborotni kompyutеrdan uzatish kabеliga va kabeldan kompyuterga tushunarli ko'rinishga (yoki tеlеfon aloqa tarmog'iga) o'tkazuvchi maxsus elеktron qurilma.",
+    "question": "LabVIEW da \"Sarlavha\" nima?",
     "options": [
-      "Modem",
-      "Monitor",
-      "Printer",
-      "Skaner"
+      "matnga hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi",
+      "komponentlarni nomlovchi matn bloki",
+      "virtual uskunaning interfaol foydalanadigan interfeysi",
+      "grafik dasturlash tilida yaratilgan dastur kodi deb aytiladi"
     ],
-    "answer": "Modem"
+    "answer": "matnga hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi"
   },
   {
     "id": 17,
-    "question": "... - “modulyator” va “dеmodulyator” so'zlari birikmasidan kеlib chiqqan bo'lib, uning yordamida axborot uzatuvchi kompyu-tеrda raqamli ko'rinishdan anolog ko'rinishiga aylantiriladi, shuningdеk qabul qiluvchi kompyutеrda anolog ko'rinishdan raqamli ko'rinishga aylantiriladi.",
+    "question": "LabVIEW da \"O'tkazuvchilar belgisi\" nima?",
     "options": [
-      "Modem",
-      "Monitor",
-      "Printer",
-      "Skaner"
+      "diagrammalarning blokini izohlash uchun juda qulay vositadir",
+      "indikatorni izohlaydi",
+      "komponentlarni nomlovchi matn bloki",
+      "uskunani interfaol foydalanadigan interfeysi"
     ],
-    "answer": "Modem"
+    "answer": "diagrammalarning blokini izohlash uchun juda qulay vositadir"
   },
   {
     "id": 18,
-    "question": "Kompyutеrlarni bir-biri bilan bog'lashda necha xil usuldan foydalaniladi.",
+    "question": "LabVIEW tuzilishlarda faqatgina o'tkazgich va tuzilish chegarasi kesishgan nuqtada .. yaratiladi. U nima?",
     "options": [
-      "Ikki",
-      "Uch",
-      "To'rt",
-      "Besh"
+      "\"tunnel\"ga;",
+      "\"bog'lam\"da;",
+      "\"hodisalar\"da;",
+      "\"avtoindekslash\";"
     ],
-    "answer": "Ikki"
+    "answer": "\"tunnel\"ga;"
   },
   {
     "id": 19,
-    "question": "Bunda kompyutеrlar bir-biri bilan koaksial, o'ralgan juftlik kabеli (UTP) yoki shisha tolali kabеllar orqali maxsus tarmoq plata yordamida bog'lanadi.",
+    "question": "LabVIEW da yaratilgan virtual uskunani qaysi manzilda(kompyuter xotirasi papkasida) saqlash maslahat berilmaydi?",
     "options": [
-      "Kabеl yordamida bog'lash",
-      "Simsiz bog'lanish",
-      "Printer",
-      "To'g'ri javob yo'q"
+      "vi.lib;",
+      "library.vi;",
+      "Project.lib;",
+      "Lib.project;"
     ],
-    "answer": "Kabеl yordamida bog'lash"
+    "answer": "vi.lib;"
   },
   {
     "id": 20,
-    "question": "Bunda kompyutеrlar bir-biri bilan simsiz aloqa vositalar yordamida, ya'ni radio to'lqinlar, infraqizil nurlar, WiFi va Bluetooth tеxnologiyalari yordamida bog'lanadi.",
+    "question": "LabVIEW da \"Qadamba-qadam\" bajarilish nima uchun kerak?",
     "options": [
-      "Simsiz bog'lanish",
-      "Kabеl yordamida bog'lash",
-      "Printer",
-      "To'g'ri javob yo'q"
+      "Xatolarning topish uchun;",
+      "Natijalarni ko'rish uchun;",
+      "Virtual uskunani bajartirish uchun;",
+      "VIU(virtual ichki uskunani) chaqirish uchun;"
     ],
-    "answer": "Simsiz bog'lanish"
+    "answer": "Xatolarning topish uchun;"
   },
   {
     "id": 21,
-    "question": "Lokal tarmoq tashkil qilish uchun eng zaruriy qurilmalar:...",
+    "question": "LabVIEW da \"To'xtatish nuqtasi\" nima uchun kerak?",
     "options": [
-      "tarmoq kartasi, kabеllar HUB (yoki Switch) va dasturiiy ta'minotdir",
-      "Skaner va printer",
-      "Printer va web kamera",
-      "To'g'ri javob yo'q"
+      "Xatolarning topilishi;",
+      "Natijalarni ko'rish uchun;",
+      "Virtual uskunani bajartirish uchun;",
+      "VIU(virtual ichki uskunani) chaqirish uchun;"
     ],
-    "answer": "tarmoq kartasi, kabеllar HUB (yoki Switch) va dasturiiy ta'minotdir"
+    "answer": "Xatolarning topilishi;"
   },
   {
     "id": 22,
-    "question": "... ning mavjudligi bilan biz tarmoqni tashkil etishimiz mumkin bo'ladi. Chunki ... ning vazifasi asosiy plata bilan tashqi qurilma (kabеl, HUB yoki Switch) o'rtasidagi vositachi. Ya'ni kelayotgan signalni qabul qilib asosiy plataga o'tkazish yoki aksincha asosiy platadan chiqayotgan  signalni tashqariga uzatish uchun xizmat qiladi",
-    "options": [
-      "Tarmoq platasi",
-      "Skaner platasi",
-      "Printer platasi",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Tarmoq platasi"
-  },
-  {
-    "id": 23,
-    "question": "Tarmoqlarning o'zaro aloqasida kommutatsiya vositalari. Mahalliy tarmoqni kabеllarning istalgan tipi bilan yaratish mumkin. Kabеllar asosan nechtaga bo'linadi?",
-    "options": [
-      "Uchta",
-      "To'rtta",
-      "Ikkita",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Uchta"
-  },
-  {
-    "id": 24,
-    "question": "Eng arzon kabеl tеlеfoniyada foydalaniladigan eshilgan sim juftidan iborat bo'lgan … kabеlidir",
-    "options": [
-      "O'rama juft",
-      "Koaksial kabеl",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "O'rama juft"
-  },
-  {
-    "id": 25,
-    "question": "… (tvisted pair – vitaya para) tеlеfon simini eslatadi. O'tkazish tеzligi: 100 Mbit/sеk.",
-    "options": [
-      "O'rama juft kabеllari",
-      "Koaksial kabеlllari",
-      "Optik tolali kabеllari",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "O'rama juft kabеllari"
-  },
-  {
-    "id": 26,
-    "question": "Qanday kabellar asosan bino ichidagi tarmoqni hosil qilishda foydalaniladi.",
-    "options": [
-      "O'rama juft kabеllar",
-      "Koaksial kabеlllar",
-      "Optik tolali kabеllar",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "O'rama juft kabеllar"
-  },
-  {
-    "id": 27,
-    "question": "Qanday kabellar ekranlangan va ekranlanmagan bo'lishi mumkin?",
-    "options": [
-      "O'rama juft kabеllar",
-      "Koaksial kabеlllar",
-      "Optik tolali kabеllar",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "O'rama juft kabеllar"
-  },
-  {
-    "id": 28,
-    "question": "Qaysi kabelning kamchiliklari signallarning so'nish koeffitsienti yuqoriligi va elektr magnit halaqitlariga yuqori darajada sezgirligi, shuning uchun mahalliy tarmoqda … dan foydalanishda faol qurilmalar o'rtasidagi eng yuqori masofa 100 metrgacha bo'ladi?",
-    "options": [
-      "O'rama juft kabеllar",
-      "Koaksial kabеlllar",
-      "Optik tolali kabеllar",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "O'rama juft kabеllar"
-  },
-  {
-    "id": 29,
-    "question": "Bu kabеldan ma'lumotlar uzatishning ikita turli tizimida foydalanish mumkin: signalni modulyatsiyalab modulyatsiyalamasdan uzatish",
-    "options": [
-      "Koaksial kabеl",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl"
-  },
-  {
-    "id": 30,
-    "question": "Qaysi kabelning uzunligi 50 km gacha еtishi mumkin?",
-    "options": [
-      "Koaksial kabеl",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl"
-  },
-  {
-    "id": 31,
-    "question": "Qaysi kabelda yirik korxonalar o'rtasida ma'lumotlarni uzatishda undan foydalanish ancha samarali bo'ladi?",
-    "options": [
-      "Koaksial kabеl",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl"
-  },
-  {
-    "id": 32,
-    "question": "Qaysi kabellar tеlеvizion antеnnaga juda o'xshash?",
-    "options": [
-      "Koaksial kabеl(coaxial cable)",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl(coaxial cable)"
-  },
-  {
-    "id": 33,
-    "question": "Qanday sim to'rt qatlamdan tashkil topgan bo'ladi: uning eng ichki qatlami mеtall simdan iborat?",
-    "options": [
-      "Koaksial kabеl",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl"
-  },
-  {
-    "id": 34,
-    "question": "Qanday kabel ekran egiluvchan o'qi, ichki sim egiluvchanlik o'qi bilan kеtma-kеt tushadi?",
-    "options": [
-      "Koaksial kabеl",
-      "O'rama juft",
-      "Optik tolali kabеl",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial kabеl"
-  },
-  {
-    "id": 35,
-    "question": "Kеyingi paytda kеng rivojlangan kabеl tеlеvidеniеsida ishlatiladigan sim qanaqa simdir?",
-    "options": [
-      "Koaksial",
-      "O'rama juft",
-      "Optik tolali",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial"
-  },
-  {
-    "id": 36,
-    "question": "Qanday simning asosiy afzalligi, uning katta kеnglikda ishchi chastotalariga ega bo'lganligi tufayli katta xajmdagi ma'lumotlar oqimini yuqori tеzlikda uzatishi mumkinligidadir?",
-    "options": [
-      "Koaksial",
-      "O'rama juft",
-      "Optik tolali",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial"
-  },
-  {
-    "id": 37,
-    "question": "Qanday simlarning ikkinchi afzalligi ularning turli tashqi qarshiliklarga chidamliligi va nisbatan uzoq masofalarga ma'lumotlarni (signal shaklidagi) uzatishi mumkinligidadir?",
-    "options": [
-      "Koaksial",
-      "O'rama juft",
-      "Optik tolali",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Koaksial"
-  },
-  {
-    "id": 38,
-    "question": "Qanday mahalliy tarmoqda foydalaniladigan eng yangi tеxnologiya hisoblanadi?",
-    "options": [
-      "Optik tolali kabеl",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali kabеl"
-  },
-  {
-    "id": 39,
-    "question": "... - eng ishonchli va tеz, shu bilan birga juda qimmat kabеl turi. Oralig'i 100 km masofadagi tarmoq uchun qo'llaniladi. O'tkazish tеzligi: 2 Gbit/sеk.",
-    "options": [
-      "Optik tolali kabеl(fiber-optic cable)",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali kabеl(fiber-optic cable)"
-  },
-  {
-    "id": 40,
-    "question": "... dеyilishiga sabab, bunda axborot eltuvchi yorug'lik nuri bo'ladi, u tarmoq tomonidan o'zgartiriladi va signal shaklini oladi ya'ni yorug'lik quvvatidan tolalar orqali boshqa enеrgiya turiga aylantirilishidir.",
-    "options": [
-      "Optik tolali kabеl(fiber-optic cable)",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali kabеl(fiber-optic cable)"
-  },
-  {
-    "id": 41,
-    "question": "Bunday tizim tashqi elеktr halaqitlariga bardoshli va shuning uchun ma'lumotlarni tеz (2 Gbit/sek) va xatosiz uzatish mumkin bo'ladi hamda uzatilayotgan axborotning maxfiyligini ta'minlaydi.",
-    "options": [
-      "Optik tolali kabеl(fiber-optic cable)",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali kabеl(fiber-optic cable)"
-  },
-  {
-    "id": 42,
-    "question": "Ular qattiq qatlam bilan, tashqaridan esa himoyaviy qoplam bilan qoplangan ko'rinishda bo'ladi.",
-    "options": [
-      "Optik tolali kabеl(fiber-optic cable)",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali kabеl(fiber-optic cable)"
-  },
-  {
-    "id": 43,
-    "question": "Qaysi simlarning afzalliklari: har qanday tashqi qarshiliklarga chidamliligi, ma'lumotlarni uzoq masofalarga o'zgartirishsiz va tеz uzatilishi (avvalgilariga nisbatan hatto 10 barobar tеz)?",
-    "options": [
-      "Optik tolali",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali"
-  },
-  {
-    "id": 44,
-    "question": "Uning kamchiligi mahalliy hisoblash tarmog'i (MHT)ni hosil qilishda simlarni ulashning nisbatan qiyinligi, ularga xizmat ko'rsatishning qimmatligi va qiyinligidadir?",
-    "options": [
-      "Optik tolali",
-      "Koaksial kabеl",
-      "O'rama juft",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Optik tolali"
-  },
-  {
-    "id": 45,
-    "question": "IP-adres nima?",
-    "options": [
-      "Nuqtalar bilan ajratilgan to'rtta sondan (oktet)iborat noyob son. Har bir son 0-255 oralig'ida bo'lishi lozim.",
-      "real vaqt rejimida ma'lumot almashish. Misol uchun tarmoq orqali so'zlashish. Bularga chat serverlari xizmatlari kiradi",
-      "bunga axborotlardan foydalanishga ruxsat beruvchi xizmatlar kiradi",
-      "Tarmoq"
-    ],
-    "answer": "Nuqtalar bilan ajratilgan to'rtta sondan (oktet)iborat noyob son. Har bir son 0-255 oralig'ida bo'lishi lozim."
-  },
-  {
-    "id": 46,
-    "question": "A sinf IP-adreslari qanday oraliqda bo'ladi?",
-    "options": [
-      "0 dan 127 gacha",
-      "128 dan 191 gacha",
-      "192 dan 223 gacha",
-      "224dan 239 gacha"
-    ],
-    "answer": "0 dan 127 gacha"
-  },
-  {
-    "id": 47,
-    "question": "B sinf IP-adreslari qanday oraliqda bo'ladi?",
-    "options": [
-      "128 dan 191 gacha",
-      "0 dan 127 gacha",
-      "192 dan 223 gacha",
-      "224dan 239 gacha"
-    ],
-    "answer": "128 dan 191 gacha"
-  },
-  {
-    "id": 48,
-    "question": "C sinf IP-adreslari qanday oraliqda bo'ladi?",
-    "options": [
-      "192 dan 223 gacha",
-      "128 dan 191 gacha",
-      "0 dan 127 gacha",
-      "224dan 239 gacha"
-    ],
-    "answer": "192 dan 223 gacha"
-  },
-  {
-    "id": 49,
-    "question": "D sinf IP-adreslari qanday oraliqda bo'ladi?",
-    "options": [
-      "224dan 239 gacha",
-      "192 dan 223 gacha",
-      "128 dan 191 gacha",
-      "0 dan 127 gacha"
-    ],
-    "answer": "224dan 239 gacha"
-  },
-  {
-    "id": 50,
-    "question": "WEB-texnologiyasining hozirgi kunda axborotni ko'rish uchun turli vositalar mavjud, ular qanday nomlanadi?",
-    "options": [
-      "Brauzer",
-      "Tarmoq",
-      "Ma'lumot",
-      "Axborot"
-    ],
-    "answer": "Brauzer"
-  },
-  {
-    "id": 51,
-    "question": "Lokal hisoblash tarmog'idagi kompyuterlarning joylashishini ifodalovchi termin qanday nomlanadi?",
-    "options": [
-      "Topologiya",
-      "Ma'lumot",
-      "Qurilma",
-      "Tarmoq"
-    ],
-    "answer": "Topologiya"
-  },
-  {
-    "id": 52,
-    "question": "Ma'lumotlarni kompyuter tarmog'ida bitta kompyuterdan boshqasiga uzatish paytida kompyuter va aloqa kanali ishini muvofiqlashtiruvchi plata shaklida yaratilgan moslashtirgich qanday nomlanadi?",
-    "options": [
-      "Tarmoq adapteri (kartasi)",
-      "HUB qurilmasi",
-      "SWITCH qurilmalai",
-      "Telefon"
-    ],
-    "answer": "Tarmoq adapteri (kartasi)"
-  },
-  {
-    "id": 53,
-    "question": "Simsiz aloqa kanali qanda turlarga bo'linadi?",
-    "options": [
-      "Infraqizil to'lqinlar, lazer to'lqinlar, radioaloqa",
-      "Ikkita simni bir-bir atrofida o'rash natijasida xosil qilingan kabel",
-      "(Vitaya para) C) Koaksial va optik tolali kabellar",
-      "Uyali aloqa"
-    ],
-    "answer": "Infraqizil to'lqinlar, lazer to'lqinlar, radioaloqa"
-  },
-  {
-    "id": 54,
-    "question": "Lokal xisoblash tarmoqlarining ma'lumotlar almashinish muxiti qanday turlarga bo'linadi?",
-    "options": [
-      "Ikkita simni bir-bir atrofida o'rash natijasida xosil qilingan kabel",
-      "Infraqizil to'lqinlar, lazer to'lqinlar, radioaloqa",
-      "(Vitaya para) C) Koaksial va optik tolali kabellar",
-      "Uyali aloqa"
-    ],
-    "answer": "Ikkita simni bir-bir atrofida o'rash natijasida xosil qilingan kabel"
-  },
-  {
-    "id": 55,
-    "question": "Dunyoning ixtiyoriy davlatidagi kompyuterlarni o'zida birlashtirish imkoniga ega bo'lgan tarmoq nima deb ataladi?",
-    "options": [
-      "Global tarmoq",
-      "Lokal tarmoq",
-      "Mintaqaviy tarmoq",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Global tarmoq"
-  },
-  {
-    "id": 56,
-    "question": "Biror tuman, viloyat yoki respublika miqyosidagi kompyuterlarni o'zida mujassamlashtirgan tarmoq qanday nomlanadi?",
-    "options": [
-      "Lokal tarmoq",
-      "Global tarmoq",
-      "Mintaqaviy tarmoq",
-      "To'g'ri javob yo'q"
-    ],
-    "answer": "Lokal tarmoq"
-  },
-  {
-    "id": 57,
-    "question": "IP – adres – bu …",
-    "options": [
-      "32 bitli son bo'lib 4 ta qismga bo'linadi",
-      "24 bitli son bo'lib 3 ta qismga bo'linadi",
-      "16 bitli son bo'lib 2 ta qismga bo'linadi",
-      "1 baytli son bo'lib 2 ta qismga bo'linadi"
-    ],
-    "answer": "32 bitli son bo'lib 4 ta qismga bo'linadi"
-  },
-  {
-    "id": 58,
-    "question": "IP – adreslarning soni …",
-    "options": [
-      "Chegaralangan",
-      "Chegaralanmagan",
-      "Chegaralanmagan, ammo aniqlash mumkin",
-      "Chegaralangan, ammo ixtiyoriy foydalanuvchi kengaytirishi mumkin"
-    ],
-    "answer": "Chegaralangan"
-  },
-  {
-    "id": 59,
-    "question": "Modemning ma'lumotlarni uzatish tezligi …",
-    "options": [
-      "Bit/sek bilan o'lchanadi",
-      "Megabayt va gigabayt bilan o'lchanadi",
-      "Operatsiya/sekund bilan o'lchanadi",
-      "Sekund/bit bilan o'lchanadi"
-    ],
-    "answer": "Bit/sek bilan o'lchanadi"
-  },
-  {
-    "id": 60,
-    "question": "Kabelning qaysi turi yorug'lik oqimini uzatishga mo'ljallangandir?",
-    "options": [
-      "Optiktolali kabellar",
-      "Koaksial kabellar",
-      "Koaksial va optiktolali kabellar",
-      "Kabelli kanallar va optiktolali kabellar"
-    ],
-    "answer": "Optiktolali kabellar"
-  },
-  {
-    "id": 61,
-    "question": "Bod (bit/sek) nima uchun ishltiladi?",
-    "options": [
-      "Tarmoqda ma'lumotlarni uzatish tezligini aniqlash uchun",
-      "Kompyuter tezkorligini aniqlash uchun",
-      "Xotira hajmini aniqlash uchun",
-      "Takt chastotasini o'lchash uchun"
-    ],
-    "answer": "Tarmoqda ma'lumotlarni uzatish tezligini aniqlash uchun"
-  },
-  {
-    "id": 62,
-    "question": "Asosiy tarmoq topologiyalari:",
-    "options": [
-      "Yulduz, halqa va shina",
-      "Shina, yulduz va ketma-ket",
-      "Halqa, aylana va shina",
-      "Yulduz, halqa va aylana"
-    ],
-    "answer": "Yulduz, halqa va shina"
-  },
-  {
-    "id": 63,
-    "question": "Tarmoq topologiyasi nima?",
-    "options": [
-      "Tarmoqdagi kompyuterlarning joylashishi va bog'lanishi sxemasi",
-      "Tarmoqdagi kompyuterlarning joylashishi",
-      "Tarmoqdagi kompyuterlarning to'plami",
-      "Shaxsiy kompyuterlarning o'zaro bog'lanishi"
-    ],
-    "answer": "Tarmoqdagi kompyuterlarning joylashishi va bog'lanishi sxemasi"
-  },
-  {
-    "id": 64,
-    "question": "LAN va WAN nima?",
-    "options": [
-      "LAN­– bu lokal va WAN – global tarmoqlardir",
-      "LAN – bu global va WAN – lokal tarmoqlardir",
-      "LAN – apparatura va WAN – programma ta'minotidir",
-      "LAN – tarmoqning programma va WAN – tarmoqning apparatura ta'minotidir"
-    ],
-    "answer": "LAN­– bu lokal va WAN – global tarmoqlardir"
-  },
-  {
-    "id": 65,
-    "question": "Internet nima?",
-    "options": [
-      "Xalqaro (butun dunyo) tarmog'i",
-      "Yevropa va Osiyo orasidagi tarmoq",
-      "AQSH va Yevropa orasida tashkil qilingan tarmoq",
-      "Kompyuterlarning lokal tarmog'i"
-    ],
-    "answer": "Xalqaro (butun dunyo) tarmog'i"
-  },
-  {
-    "id": 66,
-    "question": "Kompyuter tarmog'i nima?",
-    "options": [
-      "Kompyuter tarmog'i deb ikkita va undan ko'p kompyuterlarning fizik bog'lanishiga aytiladi.",
-      "Kompyuter tarmog'i deb faqat uchta kompyutrlarning bog'lanishiga aytiladi.",
-      "Kompyuter tarmog'i deb faqat ikkita kompyuterning bog'lanishiga aytiladi.",
-      "Kompyuter tarmog'i deb ikkita va undan ko'p kompyuterlarning majmuiga aytiladi."
-    ],
-    "answer": "Kompyuter tarmog'i deb ikkita va undan ko'p kompyuterlarning fizik bog'lanishiga aytiladi."
-  },
-  {
-    "id": 67,
-    "question": "Domen",
-    "options": [
-      "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir",
-      "Bu boshqa xujjatlarga o'tish uchun aloqa bog'lovchi murojaatni o'zida saqlaydigan xujjat",
-      "Web – xujjatlarni ko'rib chiqish dasturi",
-      "Bu serverning bo'lagi, ya'ni biror bir mavzuga oid bo'lim hisoblanadi"
-    ],
-    "answer": "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir"
-  },
-  {
-    "id": 68,
-    "question": "Tarmoq uzeli",
-    "options": [
-      "Bir necha lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter",
-      "Brouzerga xujjat html tilida yozilganligi to'g'risida xabar beradi",
-      "Web – xujjatlarni ko'rib chiqish dasturi",
-      "Bu boshqa xujjatlarga o'tish uchun aloqa bog'lovchi murojaatni o'zida saqlaydigan xujjat"
-    ],
-    "answer": "Bir necha lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter"
-  },
-  {
-    "id": 69,
-    "question": "IP (Internet Protocol) tarmoqlararo bayonnomasi",
-    "options": [
-      "Har xil operatsion tizimlarda ishlovchi turli xildagi hisoblash mashinalarini bir tarmoqda birlashtiruvchi universal standart",
-      "Istalgan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi",
-      "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahi-fasi tomonidan bosh-qariladigan tarmoq re-surslarining guru-hidir",
-      "Brouzerga xujjat html tilida yozilganligi to'g'risida xabar beradi"
-    ],
-    "answer": "Har xil operatsion tizimlarda ishlovchi turli xildagi hisoblash mashinalarini bir tarmoqda birlashtiruvchi universal standart"
-  },
-  {
-    "id": 70,
-    "question": "Tarmoq bayonnomasi",
-    "options": [
-      "Kompyuterlar o'rta-sida ma'lumotlarni qabul qilish va uza-tish, hamda tarmoq-dagi bir qancha hisob-lash mashinalarining ishini sinxronlash-tirish uchun mo'l-jallangan qoidalar bayonining kelishil-gan va tasdiqlangan standartiga",
-      "Bu internetning biror logik bosqichi bo'lib, o'z nomiga ega bo'lgan va o'zining tarmoq sahifasi tomonidan boshqariladigan tarmoq resurslarining guruhidir",
-      "Amaliy dasturlar o'rtasida ma'lumotlarni qabul qilish va uzatish",
-      "Istalgan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi"
-    ],
-    "answer": "Kompyuterlar o'rta-sida ma'lumotlarni qabul qilish va uza-tish, hamda tarmoq-dagi bir qancha hisob-lash mashinalarining ishini sinxronlash-tirish uchun mo'l-jallangan qoidalar bayonining kelishil-gan va tasdiqlangan standartiga"
-  },
-  {
-    "id": 71,
-    "question": "Download –",
-    "options": [
-      "Masofaviy tarmoq kompyuteri (udalen-nыy setevoy komp-yuter – server)dan mu-rojaat qilayotgan kompyuter (kliyent)ga fayllar nusxasini ko'cherish jarayonidir",
-      "Masofaviy tarmoq kompyuteri(server)ga fayllarni yuklash jarayoni.",
-      "Istagan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi",
-      "Bir necha lokal tarmoqlarni birlashtiruvchi internetga ulangan kompyuter"
-    ],
-    "answer": "Masofaviy tarmoq kompyuteri (udalen-nыy setevoy komp-yuter – server)dan mu-rojaat qilayotgan kompyuter (kliyent)ga fayllar nusxasini ko'cherish jarayonidir"
-  },
-  {
-    "id": 72,
-    "question": "Fayllar uzatish bayonnomasi – FTP (File Transfer Protocol)",
-    "options": [
-      "Abonentga tarmoqdagi istagan kompyuterda o'zaro muloqot qilishga sha-roit yaratib beruvchi fayllar uzatish pro-tokoli",
-      "Uzoqda turib tarmoqdagi istagan kompyuterni boshqarish rejimi",
-      "Tarmoq yangiliklari va tarmoqdagi elektron elonlar doskasini olish",
-      "Istagan tarmoq abonentini pochta xabarlari bilan o'zaro muloqotda bo'lib turishini taminlaydi"
-    ],
-    "answer": "Abonentga tarmoqdagi istagan kompyuterda o'zaro muloqot qilishga sha-roit yaratib beruvchi fayllar uzatish pro-tokoli"
-  },
-  {
-    "id": 73,
-    "question": "Qaysi javobda veb resurslarning URL manzili to'g'ri ko'rsatilgan?",
-    "options": [
-      "http://www.mk.uz",
-      "1http://www.mk.uz",
-      "ht://tp//www.mk.uz",
-      "google.http://www.mk.uz"
-    ],
-    "answer": "http://www.mk.uz"
-  },
-  {
-    "id": 74,
-    "question": "WEB-texnologiyasining hozirgi kunda axborotni ko'rish uchun turli vositalar mavjud, ular qanday nomlanadi?",
-    "options": [
-      "Brauzer",
-      "Tarmoq",
-      "Ma'lumot",
-      "Axborot"
-    ],
-    "answer": "Brauzer"
-  },
-  {
-    "id": 75,
-    "question": "Internet tarmog'iga oddiy modem yordamida, telefon liniyasi orqali telefon raqamini terish yo'li bilan ulanish usulini ko'rsating:",
-    "options": [
-      "Dial-up",
-      "ADSL",
-      "Wi-Fi",
-      "Wi-MAX"
-    ],
-    "answer": "Dial-up"
-  },
-  {
-    "id": 76,
-    "question": "Internet tarmog'ida real vaqtda axborotlar (xabarlar) almashish xizmati qanday ataladi?",
-    "options": [
-      "Chat",
-      "Elektronpochta",
-      "Elektron murojaat",
-      "Proksi"
-    ],
-    "answer": "Chat"
-  },
-  {
-    "id": 77,
-    "question": "Ko'pgina kompyuter tarmoqlaridan iborat global kompyuter tarmog'i qanday ataladi?",
-    "options": [
-      "Internet",
-      "Intranet",
-      "Mintaqaviy tarmoq",
-      "Korporativtarmoq"
-    ],
-    "answer": "Internet"
-  },
-  {
-    "id": 78,
-    "question": "Tarmoq orqali fayllarni uzatish uchun protokol ... ishlatiladi.",
-    "options": [
-      "FTP",
-      "POP3",
-      "HTTP",
-      "CMPT"
-    ],
-    "answer": "FTP"
-  },
-  {
-    "id": 79,
-    "question": "Tarmoqdagi kompyuterning to'g'ri IP manzilini tanlang",
-    "options": [
-      "108.214.198.112",
-      "18.274.198.0",
-      "1278.214.198",
-      "10,0,0,1225"
-    ],
-    "answer": "108.214.198.112"
-  },
-  {
-    "id": 80,
-    "question": "Tarmoqdagi barcha kompyuterlar markaziy tugunga ulangan kompyuter tarmog'ining topologiyasi deyiladi.",
-    "options": [
-      "Yulduz",
-      "Avtobus",
-      "Ring",
-      "To'g'ri javob yo'q."
-    ],
-    "answer": "Yulduz"
-  },
-  {
-    "id": 81,
-    "question": "IP 215.128.255.106 bo'yicha tarmoqdagi kompyuter raqamini aniqlang.",
-    "options": [
-      "106",
-      "215.128.255.106",
-      "128.255.106",
-      "255.106"
-    ],
-    "answer": "106"
-  },
-  {
-    "id": 82,
-    "question": "Protokol ...",
-    "options": [
-      "Kompyuter tarmog'i orqali ma'lumotlarni uzatish standarti",
-      "Kompyuterning axborot kanallari orqali fayllarni yuborish qobiliyati",
-      "mahalliy tarmoq bilan ishlash uchun qurilma",
-      "Elektron pochta orqali xabarlarni yuborish standarti"
-    ],
-    "answer": "Kompyuter tarmog'i orqali ma'lumotlarni uzatish standarti"
-  },
-  {
-    "id": 83,
-    "question": "\"Ta'lim sayti\" qaysi yuqori darajadagi domenni anglatadi?",
-    "options": [
-      "mil",
-      "gov",
-      "com",
-      "edu"
-    ],
-    "answer": "mil"
-  },
-  {
-    "id": 84,
-    "question": "Internetga ulangan kompyuterda nima bo'lishi kerak",
-    "options": [
-      "IP manzil",
-      "URL;",
-      "WEB-sahifa;",
-      "domen nomi;"
-    ],
-    "answer": "IP manzil"
-  },
-  {
-    "id": 85,
-    "question": "Аxborotning eng kichik oʼlchov birligi nima?",
-    "options": [
-      "Bit",
-      "Bayt",
-      "Kilobayt",
-      "Megabayt"
-    ],
-    "answer": "Bit"
-  },
-  {
-    "id": 86,
-    "question": "Tarmoq platasi (adapteri) nima uchun ishlatiladi?",
-    "options": [
-      "Kompyuterni lokal tarmoqqa ulash",
-      "Kompyuterni printerga ulash",
-      "Kompyuterni monitorga ulash",
-      "Kompyuterni skayner ulash"
-    ],
-    "answer": "Kompyuterni lokal tarmoqqa ulash"
-  },
-  {
-    "id": 87,
-    "question": "Quyida keltirilgan yozuvlarning qaysi biri pochta manzili hisoblanadi?",
-    "options": [
-      "halikov@aci.uz",
-      "halikov.aci@uz",
-      "halikov.aci.uz",
-      "@halikov.aci.uz"
-    ],
-    "answer": "halikov@aci.uz"
-  },
-  {
-    "id": 88,
-    "question": "Bir bayt necha bitga teng?",
-    "options": [
-      "8",
-      "16",
-      "32",
-      "64"
-    ],
-    "answer": "8"
-  },
-  {
-    "id": 89,
-    "question": "Idoralar resurslari va/yoki axborot tizimlari orqali yuridik va jismoniy shaxslarga xizmat koʼrsatish turi qanday nomlanadi?",
-    "options": [
-      "Interaktiv davlat xizmatlari",
-      "davlat xizmatlari",
-      "Internet davlat xizmatlari",
-      "Interanet davlat xizmatlari"
-    ],
-    "answer": "Interaktiv davlat xizmatlari"
-  },
-  {
-    "id": 90,
-    "question": "«Elektron hukumat» nima?",
-    "options": [
-      "Аxborotlarga elektron ishlov berish, uzatish va tarqatish vositalari asosida davlatni boshqarish tizimi",
-      "Elektron xujjat aylanish sohasidagi munosabatlarni tartibga solish",
-      "Elektron tijorat sohasidagi munosabatlarni tartibga solish",
-      "Elektron pochta sohasidagi munosabatlarni tartibga solish"
-    ],
-    "answer": "Аxborotlarga elektron ishlov berish, uzatish va tarqatish vositalari asosida davlatni boshqarish tizimi"
-  },
-  {
-    "id": 91,
-    "question": "Quyidagi qurilmalarning qaysi biri yordamida Internetga ulanish mumkin?",
-    "options": [
-      "Modem",
-      "Printer",
-      "Skaner",
-      "Kalonka"
-    ],
-    "answer": "Modem"
-  },
-  {
-    "id": 92,
-    "question": "Quyida keltirilan saxifalarning qaysi biri Oʼzbekiston Respublikasi xukumat portali hisoblanadi?",
-    "options": [
-      "www.gov.uz",
-      "www.edu.uz",
-      "www.prezident.uz",
-      "www.hukumat.uz"
-    ],
-    "answer": "www.gov.uz"
-  },
-  {
-    "id": 93,
-    "question": "Bir kilobayt necha baytga teng?",
-    "options": [
-      "1024",
-      "512",
-      "256",
-      "128"
-    ],
-    "answer": "1024"
-  },
-  {
-    "id": 94,
-    "question": "Qaysi kabel 10 Mbit / s gacha ma'lumotlarni uzatish tezligini ta'minlaydi?",
-    "options": [
-      "koaksiyal",
-      "buralgan juftlik",
-      "Optik tolali",
-      "to'g'ri javob yo'q"
-    ],
-    "answer": "koaksiyal"
-  },
-  {
-    "id": 95,
-    "question": "HTTP protokoli quyidagilarga xizmat qiladi:",
-    "options": [
-      "Gipermatnni uzatish",
-      "fayl uzatish",
-      "xabarlarni boshqarish",
-      "Dasturni masofaviy kompyuterdan ishga tushiring"
-    ],
-    "answer": "Gipermatnni uzatish"
-  },
-  {
-    "id": 96,
-    "question": "Lokal tarmoq uchun zarur qurilmalar:",
-    "options": [
-      "Barchasi",
-      "Server, ishchi stansiyalar",
-      "Tarmoq platasi",
-      "Maxsus kabel"
-    ],
-    "answer": "Barchasi"
-  },
-  {
-    "id": 97,
-    "question": "... – bu Intеrnеtga ulanganda axborot almashish qurilmasi.",
-    "options": [
-      "Monitor",
-      "Skaner",
-      "Modem",
-      "Printer"
-    ],
-    "answer": "Monitor"
-  },
-  {
-    "id": 98,
-    "question": "Tarmoqlar necha xil bo' ladi?",
-    "options": [
-      "3 xil: local, global, mintaqaviy;",
-      "2 xil: local va mintaqaviy;",
-      "2 xil: local va global;",
-      "2 xil global va mintaqaviy"
-    ],
-    "answer": "3 xil: local, global, mintaqaviy;"
-  },
-  {
-    "id": 99,
-    "question": "WiMax tizimi nechta ta asosiy qismdan tashkil topgan?",
+    "question": "LabVIEW da asosiy necha xildagi tsikllar mavjud?",
     "options": [
       "2",
       "3",
@@ -1088,5 +241,874 @@ const test2Data = [
       "5"
     ],
     "answer": "2"
+  },
+  {
+    "id": 23,
+    "question": "LabVIEW da tuzilishlar nima?",
+    "options": [
+      "Oddiy dasturlashning tillari operatorlariga o'xshab virtual uskuna bajarilishini boshqaradi",
+      "diagrammalar blokini izohlash uchun juda qulay vositadir",
+      "matn hisoblanib, u boshqaruvchi element yoki indikatorni izohlaydi",
+      "komponentlarni nomlovchi matn bloki"
+    ],
+    "answer": "Oddiy dasturlashning tillari operatorlariga o'xshab virtual uskuna bajarilishini boshqaradi"
+  },
+  {
+    "id": 24,
+    "question": "LabVIEW da tsiklarning birinchi turi(iteratsiyalar sonini qayd etish) tuzilishi nomini to'g'ri belgilang?",
+    "options": [
+      "For Loopga;",
+      "While Loopga;",
+      "Case Structures;",
+      "Event Structures;"
+    ],
+    "answer": "For Loopga;"
+  },
+  {
+    "id": 25,
+    "question": "LabVIEW da tsiklarning ikkinchi turi(shart bo'yicha tsikl) tuzilishi nomini to'g'ri belgilang?",
+    "options": [
+      "While Loopga;",
+      "Events For Loopga;",
+      "Case Structures;",
+      "Event Structures;"
+    ],
+    "answer": "While Loopga;"
+  },
+  {
+    "id": 26,
+    "question": "LabVIEW da For Loop tsiklini takroran bajarilishi tsikl tarkibiga kirgan massivga bog'liqmi?",
+    "options": [
+      "Avtoindekslashga bog'liq;",
+      "For Loop tsikliga ishlatishga bog'liq;",
+      "While Loop tsikliga ishlatishga bog'liq;",
+      "Terminal berilgan iteratsiyalar soni qiymatiga bog'liq;"
+    ],
+    "answer": "Avtoindekslashga bog'liq;"
+  },
+  {
+    "id": 27,
+    "question": "LabVIEW da For Loop tsiklini muddatdan oldin to'xtatish mumkin?",
+    "options": [
+      "Maxsus terminalning yordamida;",
+      "While Loop tsiklini qo'llashga bo'gliq;",
+      "Terminalga berilgan iteratsiyalar soni qiymatiga bog'liq;",
+      "Avtoindekslashni qo'llashga bog'liq;"
+    ],
+    "answer": "Maxsus terminalning yordamida;"
+  },
+  {
+    "id": 28,
+    "question": "LabVIEW da While Loop tsikli standart holatda qaysi mantiqiy qiymatda takrorlash to'xtatiladi?",
+    "options": [
+      "True",
+      "False",
+      "And",
+      "Or"
+    ],
+    "answer": "True"
+  },
+  {
+    "id": 29,
+    "question": "LabVIEW da While Loop tsiklini \"yo'q\" mantiqiy qiymatda takrorlash to'xtatilishini ta'minlash maqsadida yordamchi menyuning qaysi optsiyasidan foydalanish zarur?",
+    "options": [
+      "Continue if True",
+      "if False",
+      "Stop if True",
+      "Stop if False"
+    ],
+    "answer": "Continue if True"
+  },
+  {
+    "id": 30,
+    "question": "LabVIEW da iteratsiyalar sonini qayd etish tsiklini muddatdan oldin shart bo'yicha to'xtatish imkoniyatini ta'minlash uchun yordamchi menyuning qaysi optsiyasidan foydalanish zarur?",
+    "options": [
+      "conditional terminalning",
+      "Continue if True",
+      "Continue if False",
+      "Stop if True"
+    ],
+    "answer": "conditional terminalning"
+  },
+  {
+    "id": 31,
+    "question": "\"Shart bo'yicha tsikl doimo bir marotaba bo'lsa hamki bajariladi, iteratsiyalar sonini qayd etish tsikli esa bir marotaba ham bajarilmasligi mumkin\" degan fikr to'grimi?",
+    "options": [
+      "While Loopga va For Loopga tsiklida",
+      "Faqat while loop tsiklida",
+      "Faqat 1-qism tog'ri",
+      "Faqat 2-qism to'g'ri"
+    ],
+    "answer": "While Loopga va For Loopga tsiklida"
+  },
+  {
+    "id": 32,
+    "question": "LabVIEW da siljuvchan registrlarni tsikl tuzilishlarining yordamchi menyuning qaysi optsiyasi yordamida paydo qilish mumkin?",
+    "options": [
+      "Add shiftga register terminali",
+      "conditional terminal",
+      "Continue if True",
+      "Stop if True"
+    ],
+    "answer": "Add shiftga register terminali"
+  },
+  {
+    "id": 33,
+    "question": "Variant tuzilmasini ishlatganda standart qanday variantlar avtomatik mavjud bo'ladi?",
+    "options": [
+      "True va False",
+      "Sonli",
+      "0,1",
+      "0-9"
+    ],
+    "answer": "True va False"
+  },
+  {
+    "id": 34,
+    "question": "Formula bog'lamiga qiymat kiritish uchun yordamchi menyuning qaysi optsiyasidan foydalanish kerak?",
+    "options": [
+      "Add Inputga;",
+      "Add Output;",
+      "Add Input Valuega;",
+      "Add Output Value;"
+    ],
+    "answer": "Add Inputga;"
+  },
+  {
+    "id": 35,
+    "question": "Formula bog'lamida har bir formula ifodasi oxirida qaysi belgi bilan yakunlanishi zarur?",
+    "options": [
+      ";",
+      ":",
+      ",",
+      "."
+    ],
+    "answer": ";"
+  },
+  {
+    "id": 36,
+    "question": "Formula bog'lami tarkibida shart bo'yicha hisoblashlarni amalga oshirish imkoniyati mavjudmi?",
+    "options": [
+      "Maxsus ifodaning yordamida;",
+      "Maxsus terminal yordamida;",
+      "Variant tuzilmasini ishlatish orqali;",
+      "Tsikllarni qo'llagan holatda ishlatilganda;"
+    ],
+    "answer": "Maxsus ifodaning yordamida;"
+  },
+  {
+    "id": 37,
+    "question": "LabVIEW da massiv elementlari tartibi doim nechadan boshlanadi?",
+    "options": [
+      "0;",
+      "1;",
+      "Siz ko'rsatgan qiymatdan;",
+      "LabVIEW tomonidan o'zi belgilanadi"
+    ],
+    "answer": "0;"
+  },
+  {
+    "id": 38,
+    "question": "LabVIEW da massivlarni yuzadagi panelda yaratish uchun qaysi paneldan foydalanish kerak?",
+    "options": [
+      "Modern >> Array Matrix&Cluster",
+      "Modern >> Numberic",
+      "Modern >> Boolean",
+      "Modern >> String & Path"
+    ],
+    "answer": "Modern >> Array Matrix&Cluster"
+  },
+  {
+    "id": 39,
+    "question": "massiv tipini aniqlang?",
+    "options": [
+      "Aniqlanmagan",
+      "Sonli",
+      "Matnli",
+      "Boolean"
+    ],
+    "answer": "Aniqlanmagan"
+  },
+  {
+    "id": 40,
+    "question": "LabVIEW da massiv shablonini yuzadagi panelda joylashtirilganda va uning tipi aniq bo'lmaganda diagramma blokida uning terminali qaysi rangda bo'ladi?",
+    "options": [
+      "Qoraga",
+      "Oqda",
+      "Qizil",
+      "Ko'kda"
+    ],
+    "answer": "Qoraga"
+  },
+  {
+    "id": 41,
+    "question": "LabVIEW da massiv terminalini oddiy terminallardan nimasi bilan farqlash mumkin ?",
+    "options": [
+      "Kvadrat qavslarning mavjudligi",
+      "Qora rangda bo'lishi",
+      "O'tkazgich qalinligi",
+      "O'tkazgich mayinligi"
+    ],
+    "answer": "Kvadrat qavslarning mavjudligi"
+  },
+  {
+    "id": 42,
+    "question": "LabVIEW da diagramma blokida massiv o'tkazgichlari oddiy o'tkazgichlaridan nimasi bilan farqlanadi?",
+    "options": [
+      "Qalinligiga;",
+      "Mayinroqligi;",
+      "Rangi bo'lgani;",
+      "O'tkagcihdagi uchlarida tunelalrning mavjudligi;"
+    ],
+    "answer": "Qalinligiga;"
+  },
+  {
+    "id": 43,
+    "question": "LabVIEW da avtoindekslash nima uchun zarur?",
+    "options": [
+      "Massiv elementlariga tsikl ichida avtomatik tartib raqami bo'yicha murojaatlash uchun",
+      "Massiv elementlarini qayta raqamlash uchun",
+      "Massiv lementlarini o'chirish uchun",
+      "Massiv elementlarini birlashtirish uchun"
+    ],
+    "answer": "Massiv elementlariga tsikl ichida avtomatik tartib raqami bo'yicha murojaatlash uchun"
+  },
+  {
+    "id": 44,
+    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 37 elementdan iborat bir o'lchamli massiv avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "options": [
+      "37",
+      "100",
+      "63",
+      "137"
+    ],
+    "answer": "37"
+  },
+  {
+    "id": 45,
+    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 137 elementdan iborat bir o'lchamli massiv avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "options": [
+      "100",
+      "237",
+      "200",
+      "137"
+    ],
+    "answer": "100"
+  },
+  {
+    "id": 46,
+    "question": "LabVIEW da tsiklda 100 marotaba takrorlashlar soni ko'rsatilgan va unda 37 va 45 elementlardan iborat bir o'lchamli massivlar avtoindekslash yoqilgan holatda ulangan. Tsikl necha marotaba takrorlanadi?",
+    "options": [
+      "37",
+      "100",
+      "200",
+      "137"
+    ],
+    "answer": "37"
+  },
+  {
+    "id": 47,
+    "question": "LabVIEW da klasterning massivdan farqi nimada?",
+    "options": [
+      "Elementlarning har xilligi;",
+      "Elementlar sonining ko'pligi;",
+      "Elementlar turining bir xilligi;",
+      "Elementlarni tartiblash 1 dan boshlanadi;"
+    ],
+    "answer": "Elementlarning har xilligi;"
+  },
+  {
+    "id": 48,
+    "question": "Otsillogrammada nurlarni aks etish ob'yekti necha yangilash rejimiga ega?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "3"
+  },
+  {
+    "id": 49,
+    "question": "Otsillogrammada nurlarni aks etish ob'yekti birinchi yangilash rejimi qanday nomalanadi?",
+    "options": [
+      "Panoramaliga;",
+      "vaqtli (scope chart mode);",
+      "markerli vaqt (sweep chart mode);",
+      "Xomaki rejim turi;"
+    ],
+    "answer": "Panoramaliga;"
+  },
+  {
+    "id": 50,
+    "question": "Otsillogrammada nurlarni aks etish ob'yekti ikkinchi yangilash rejimi qanday nomalanadi?",
+    "options": [
+      "vaqtning (scope chart mode);",
+      "Panoramali(stript chart mode);",
+      "markerli vaqt (sweep chart mode);",
+      "Elementlarni tartiblash 1 dan boshlanadi;"
+    ],
+    "answer": "vaqtning (scope chart mode);"
+  },
+  {
+    "id": 51,
+    "question": "Otsillogrammada nurlarni aks etish ob'yekti uchinchi yangilash rejimi qanday nomalanadi?",
+    "options": [
+      "markerli vaqtning (sweep chart mode)",
+      "Panoramali(stript chart mode)",
+      "vaqtli (scope chart mode)",
+      "Xomaki"
+    ],
+    "answer": "markerli vaqtning (sweep chart mode)"
+  },
+  {
+    "id": 52,
+    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning necha xil rejimi mavjud?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "4"
+  },
+  {
+    "id": 53,
+    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning birinchi rejimi qasi rejim?",
+    "options": [
+      "Norm Displayning;",
+      "Codes Displayni;",
+      "Password Displayni;",
+      "HEX Code Displayni;"
+    ],
+    "answer": "Norm Displayning;"
+  },
+  {
+    "id": 54,
+    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning ikkinchi rejimi qasi rejim?",
+    "options": [
+      "Codes Display;",
+      "Normal Display;",
+      "Password Display;",
+      "HEX Code Display;"
+    ],
+    "answer": "Codes Display;"
+  },
+  {
+    "id": 55,
+    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning uchinchi rejimi qasi rejim?",
+    "options": [
+      "Password Displayning",
+      "Normal Displayni",
+      "Codes Displayni",
+      "HEX Displayni"
+    ],
+    "answer": "Password Displayning"
+  },
+  {
+    "id": 56,
+    "question": "LabVIEW da matnli qatorlarni yuzadagi panelda aks etishning to'rtinchi rejimi qasi rejim?",
+    "options": [
+      "HEX Displayga;",
+      "Normal Display;",
+      "Codes Mode Display;",
+      "Password Display;"
+    ],
+    "answer": "HEX Displayga;"
+  },
+  {
+    "id": 57,
+    "question": "Yuzadagi panelda matnli boshqarish elementi joylashtirilgan va unda \"Dasturlash tillari bazasida texnik ilovalar\" yozuvi kiritilgan. Bundan tashqari yuzadagi panelda sonli indikator ham joylashtirilgan. Diagrammalar blokida terminallar orasida String Length funktsiyasini qo'llash natijasida sonli indikatorda nima akslanadi?",
+    "options": [
+      "43;",
+      "53;",
+      "60;",
+      "100;"
+    ],
+    "answer": "43;"
+  },
+  {
+    "id": 58,
+    "question": "LabVIEW fayllardan ma'lumotlarni tezkor o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "options": [
+      "Write to Measurement File va Read From Measurement File",
+      "Write to Spreadsheet File va Read From Spreadsheet File",
+      "Write to Text File va Read from Text File",
+      "Read from Binary File va Write to Binary"
+    ],
+    "answer": "Write to Measurement File va Read From Measurement File"
+  },
+  {
+    "id": 59,
+    "question": "File LabVIEW fayllardan jadval ko'rinishidagi(formati) ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "options": [
+      "Write to Spreadsheet File va Read From Spreadsheet File",
+      "File va Read From Measurement File",
+      "Write to Text File va Read from Text File",
+      "Read from Binary File va Write to Binary File"
+    ],
+    "answer": "Write to Spreadsheet File va Read From Spreadsheet File"
+  },
+  {
+    "id": 60,
+    "question": "LabVIEW fayllardan matnli ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "options": [
+      "Write to Text File va Read from Text File",
+      "Read From Measurement File",
+      "Read From Spreadsheet File",
+      "Write to Binary File"
+    ],
+    "answer": "Write to Text File va Read from Text File"
+  },
+  {
+    "id": 61,
+    "question": "LabVIEW fayllardan ikkilik sanoq tizimidagi ma'lumotlarni o'qish yoki yozish uchun qaysi funktsiyalardan foydalanishni maslahat beradi?",
+    "options": [
+      "Read from Binary File va Write to Binary File",
+      "Read From Measurement File",
+      "Read From Spreadsheet File",
+      "Read from Text File"
+    ],
+    "answer": "Read from Binary File va Write to Binary File"
+  },
+  {
+    "id": 62,
+    "question": "LabVIEW da necha xil o'zgaruvchilar va turlari mavjud?",
+    "options": [
+      "3 xil: mahalluy, global va tarmoqli",
+      "2 xil: mahalliy va global",
+      "3 xil: mahalliy, global va shartli",
+      "1 xil: mahalliy"
+    ],
+    "answer": "3 xil: mahalluy, global va tarmoqli"
+  },
+  {
+    "id": 63,
+    "question": "Mahalliy o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
+    "options": [
+      "diagrammalar blokining turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi",
+      "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtning o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi",
+      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
+      "Mahalliy tarmoqda ishlaydi"
+    ],
+    "answer": "diagrammalar blokining turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi"
+  },
+  {
+    "id": 64,
+    "question": "Global o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
+    "options": [
+      "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtnign o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi",
+      "diagrammalar blokini turli nuqtalaridan o'tkazuvchi ma'lumotlarini ob'yekt terminaliga ulash imkoniyatingiz bo'lmagan holatda yuzadagi panel ob'yektiga murojaat etish imkonini beradi",
+      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
+      "Internet tarmog'ida ishlaydi"
+    ],
+    "answer": "ixtiyoriy tipdagi qiymatlarga bir necha VU orasida bir vaqtnign o'zida bir nechta VU baravar ishlaganda yoki VIU lar orasida signlallarni uzatish imkoniyatingiz bo'lmaganda ularga murojaat etish imkonini beradi"
+  },
+  {
+    "id": 65,
+    "question": "Tarmoq o'zgaruvchilariga to'g'ri ta'rif berilgan variantni tanlang",
+    "options": [
+      "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi",
+      "Internet tarmog'ida ishlaydi",
+      "Mahalliy tarmoqda ishlaydi",
+      "Korporativ tarmoqda ishlaydi"
+    ],
+    "answer": "xuddi global o'zgaruvchilarga o'xshaydi, lekin ular turli mahalliy va tarmoq dasturlarida ishlaydi"
+  },
+  {
+    "id": 66,
+    "question": "Bir o'zgaruvchi yordamida parallel tsikllarni nazorat etish uchun qanday o'zgaruvchilardan foydalanish mumkin?",
+    "options": [
+      "Mahalliy;",
+      "Global (World);",
+      "Tarmoq(umumiy);",
+      "Tsikl o'zgaruvchisi;"
+    ],
+    "answer": "Mahalliy;"
+  },
+  {
+    "id": 67,
+    "question": "Ixtiyoriy boshqarish elementi indikator va aksincha boshqarish elementi sifatida ishaltilishi uchun qanday o'zgaruvchilardan foydalanish mumkin?",
+    "options": [
+      "Mahalliy;",
+      "Global (World);",
+      "Tarmoq(umumiy);",
+      "Tsikl o'zgaruvchisi;"
+    ],
+    "answer": "Mahalliy;"
+  },
+  {
+    "id": 68,
+    "question": "O'QISH rejimidagi mahalliy o'zgaruvchi bu - .",
+    "options": [
+      "Boshqarish elementiga",
+      "Indikator",
+      "Variant tuzilmasin",
+      "Tsikl"
+    ],
+    "answer": "Boshqarish elementiga"
+  },
+  {
+    "id": 69,
+    "question": "YOZISH rejimidagi mahalliy o'zgaruvchi bu - .",
+    "options": [
+      "Indikatorga;",
+      "Boshqarish elementi;",
+      "Variant tuzilmasin;",
+      "Formul bog'lami;"
+    ],
+    "answer": "Indikatorga;"
+  },
+  {
+    "id": 70,
+    "question": "Xususiyatlar paneli nima uchun ishlatiladi?",
+    "options": [
+      "Yuzadagi panel ob'yektlarining(boshqarish elementi va indikatorlar) xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy-dinamik(dastur ishlayotganda) o'zgartirish uchun",
+      "Yuzadagi panel ob'yektlarini(boshqarish elementi va indikatorlar) xususiyatlari(masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) o'zgartirish uchun",
+      "Diagramma blokidagi terminallarni xususiyatlari(masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) o'zgartirish uchun",
+      "Diagramma blokidagi terminallarni xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy (dastur ishlayotganda) o'zgartirish uchun"
+    ],
+    "answer": "Yuzadagi panel ob'yektlarining(boshqarish elementi va indikatorlar) xususiyatlari (masalan rangi, yozuvi, jolashuvi, ko'rinish/ko'rinmasligi va hokazo) dasturiy-dinamik(dastur ishlayotganda) o'zgartirish uchun"
+  },
+  {
+    "id": 71,
+    "question": "Xususiyatlar bog'lamini qanday chiqarish kerak?",
+    "options": [
+      "Yordamchi menyuning Create >> Property Node",
+      "Yordamchi menyudan Property Node",
+      "Yordamchi menyudan Invoke node",
+      "Yordamchi menyudan Create >> Node"
+    ],
+    "answer": "Yordamchi menyuning Create >> Property Node"
+  },
+  {
+    "id": 72,
+    "question": "Hodisa tuzilmasini diagramma blokida qayerdan toppish mumkin?",
+    "options": [
+      "Programming >> Structures bo'limidan Event Structure",
+      "Modern >> Structures bo'limidan Event Structure",
+      "Programming bo'limidan Event Structure",
+      "Modern bo'limidan Event Structure"
+    ],
+    "answer": "Programming >> Structures bo'limidan Event Structure"
+  },
+  {
+    "id": 73,
+    "question": "\"Sonli o'zgaruvchi qiymatini o'zgartirdingiz\" bu qanday hodisa bo'ladimi?",
+    "options": [
+      "Faol hodisaga;",
+      "Passiv hodisa;",
+      "Yo'q bu harakat;",
+      "Yo'q bu vaziyat;"
+    ],
+    "answer": "Faol hodisaga;"
+  },
+  {
+    "id": 74,
+    "question": "Hodisa tuzilmasini diagramma blokida joylashtirganizda avtomatik qanday hodisaga moslangan bo'ladi?",
+    "options": [
+      "Vaqt o'tishi hodisasiga;",
+      "Tugma bosilishi hodisasi;",
+      "Dasturni ishga tushurish hodisasi;",
+      "Hech qanday hodisaga moslanmagan;"
+    ],
+    "answer": "Vaqt o'tishi hodisasiga;"
+  },
+  {
+    "id": 75,
+    "question": "Vaqt o'tishi hodisasiga moslangan hodisa tuzilmasida vaqtga qanday qiymat avtomatik berilgan bo'ladi?",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "1000"
+    ],
+    "answer": "-1"
+  },
+  {
+    "id": 76,
+    "question": "Vaqt o'tishi hodisasiga moslangan hodisa tuzilmasida \"-1\" qiymati belgilangan bo'lsa hodisa tuzilmasi qanhca vaqt kutadi yoki qachon bajariladi?",
+    "options": [
+      "Cheksiz kutadining;",
+      "0 millisekund kutadi;",
+      "Umuman kutmaydi;",
+      "1000 millsekund kutadi;"
+    ],
+    "answer": "Cheksiz kutadining;"
+  },
+  {
+    "id": 77,
+    "question": "Hodisa tuzilmasiga yangi hodisani qayd etish uchun nima qilish kerak?",
+    "options": [
+      "Yordamchi menyuning Add Event Case. ni tanlash zarur;",
+      "Yordamchi menyudan Edit Events Handled by this Case ni tanlash zarur;",
+      "Yordamchi menyudan Duplicate Event Case ni tanlash zarur;",
+      "Yordamchi menyudan Delete Event Case ni tanlash zarur bo'ladi;"
+    ],
+    "answer": "Yordamchi menyuning Add Event Case. ni tanlash zarur;"
+  },
+  {
+    "id": 78,
+    "question": "Hodisa tuzilmasiga joriy hodisani o'zgartirish uchun nima qilish kerak?",
+    "options": [
+      "Yordamchi menyuning Edit Events Handled by this Case ni tanlash zarur",
+      "Yordamchi menyudan Add Event Case. ni tanlash zarur",
+      "Yordamchi menyudan Duplicate Event Case ni tanlash zarur",
+      "Yordamchi menyudan Delete Event Case ni tanlash zarur"
+    ],
+    "answer": "Yordamchi menyuning Edit Events Handled by this Case ni tanlash zarur"
+  },
+  {
+    "id": 79,
+    "question": "Hodisa tuzilmasiga joriy hodisadan nusxa olish uchun nima qilish kerak?",
+    "options": [
+      "Yordamchi menyuning Duplicate Event Case ni tanlash zarur",
+      "Yordamchi menyudan Add Event Case. ni tanlash zarur",
+      "Yordamchi menyudan Edit by this Case ni tanlash zarur",
+      "Yordamchi menyudan Delete Event Case ni tanlash zarur"
+    ],
+    "answer": "Yordamchi menyuning Duplicate Event Case ni tanlash zarur"
+  },
+  {
+    "id": 80,
+    "question": "Hodisa tuzilmasiga joriy hodisani o'chirish uchun nima qilish kerak?",
+    "options": [
+      "Yordamchi menyudan Delete Event Case ni tanlash zarur",
+      "Yordamchi menyudan Add Event Case ni tanlash zarur",
+      "Yordamchi menyudan Edit this Case ni tanlash zarur",
+      "Yordamchi menyudan Duplicate Case ni tanlash zarur"
+    ],
+    "answer": "Yordamchi menyudan Delete Event Case ni tanlash zarur"
+  },
+  {
+    "id": 81,
+    "question": "Hodisa tuzilmasida qanday qo'shimcha terminallar mavjud va qaysilar?",
+    "options": [
+      "2 ta: ma'lumotlari bog'lami(Event Data Node) va hodisa filtrlari bog'lami(Event Filter Node)",
+      "1 ta: hodisa qidiruvi bog'lami(Event Find Node)",
+      "1 ta: ma'lumotlari bog'lami(Event Data Node)",
+      "1 ta: hodisa filtrlari bog'lami(Event Filter Node)"
+    ],
+    "answer": "2 ta: ma'lumotlari bog'lami(Event Data Node) va hodisa filtrlari bog'lami(Event Filter Node)"
+  },
+  {
+    "id": 82,
+    "question": "LabVIEW da necha turdagi hodisalar mavjud va qaysilar?",
+    "options": [
+      "2 turdagi: Xabar-hodisalar va filtr hodisalar",
+      "1 turdagi: Qidiruv hodisalar",
+      "1 turdagi: Xabar-hodisalar",
+      "1 turdagi: Filtr hodisalar"
+    ],
+    "answer": "2 turdagi: Xabar-hodisalar va filtr hodisalar"
+  },
+  {
+    "id": 83,
+    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari an'anaviy dasturashdagi qaysi konstruktsiya bilan mos keladi?",
+    "options": [
+      "Izohga;",
+      "Shartli operatori;",
+      "Tsikl operatoridan;",
+      "O'chirish operatori;"
+    ],
+    "answer": "Izohga;"
+  },
+  {
+    "id": 84,
+    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari turi nechta va qaysilar?",
+    "options": [
+      "2 ta: Diagram Disable va Conditional Disable",
+      "2 ta: Diagram Disable va Case Disable",
+      "1 ta: Diagram Disable",
+      "1 ta: Conditional Disable"
+    ],
+    "answer": "2 ta: Diagram Disable va Conditional Disable"
+  },
+  {
+    "id": 85,
+    "question": "LabVIEW da kodlarni olib olib tashlash tuzilmalari qayerda joylashgan?",
+    "options": [
+      "Programming >> Structures",
+      "Tools >> Modern",
+      "Programming",
+      "Modern"
+    ],
+    "answer": "Programming >> Structures"
+  },
+  {
+    "id": 86,
+    "question": "LabVIEW da kodlarni olib tashlash tuzilmalarida 2 ta variantni faollashtirish mumkinmi?",
+    "options": [
+      "Faqat birta tuzilmaning faollashtirish mumkin",
+      "Birorta variantni faollashtirmaslik mumkin",
+      "3 tani faollashtirish mumkin",
+      "2 tadan ko'p bo'lmaydi"
+    ],
+    "answer": "Faqat birta tuzilmaning faollashtirish mumkin"
+  },
+  {
+    "id": 87,
+    "question": "LabVIEW da kodlarni olib tashlash tuzilmalarida faol variantni qanday bilish mumkin?",
+    "options": [
+      "* belgisining mavjudligi",
+      "? belgisi mavjudligi",
+      "+ belgisi mavjudligi",
+      "- belgisi mavjudligi"
+    ],
+    "answer": "* belgisining mavjudligi"
+  },
+  {
+    "id": 88,
+    "question": "Siz boshqa an'anaviy dasturlash tillarida yozilgan dasturlar yoki kodlarni LabVIEW da foydalanishingiz mukinmi va necha usul orqali mumkin?",
+    "options": [
+      "3 usul orqali",
+      "4 usul orqali",
+      "5 usul orqali",
+      "6 usul orqali"
+    ],
+    "answer": "3 usul orqali"
+  },
+  {
+    "id": 89,
+    "question": "LabvIEW da tezkor VIU larni yaratish uchun qaysi buyruqdan foydalanish kerak?",
+    "options": [
+      "Edit - Create Sub VI",
+      "Create Sub VI",
+      "Edit Sub VI",
+      "Make Sub VI"
+    ],
+    "answer": "Edit - Create Sub VI"
+  },
+  {
+    "id": 90,
+    "question": "LabvIEW da tezkor VIU larni yaratish uchun birinchi navbatda qanday ishni bajarish zarur?",
+    "options": [
+      "Diagramma blokining kerakli sxema qismini tanlash kerak",
+      "elementlari va indikatorlarni tanlash kerak",
+      "Diagramma blokidan tsiklni tanlash kerak",
+      "Diagramma blokidan variant tuzilmasini tanlash kerak"
+    ],
+    "answer": "Diagramma blokining kerakli sxema qismini tanlash kerak"
+  },
+  {
+    "id": 91,
+    "question": "LabVIEW da tezkor VIU larni yaratish uchun birinchi shart qanday?",
+    "options": [
+      "28 ta dan kirish va chiqishga ega bo'lmasligi kerak",
+      "36 ta dan kirish va chiqishga ega bo'lmasligi kerak",
+      "34 ta dan kirish va chiqishga ega bo'lmasligi kerak",
+      "44 ta dan kirish va chiqishga ega bo'lmasligi kerak"
+    ],
+    "answer": "28 ta dan kirish va chiqishga ega bo'lmasligi kerak"
+  },
+  {
+    "id": 92,
+    "question": "LabVIEW da tezkor VIU larni yaratish uchun ikkinchi shart qanday?",
+    "options": [
+      "Tuzilmaning ichida va tashqarisida elementlarni tanlamaslik kerak;",
+      "Foor Loop tsikli ichida va tashqarisida elementlarni tanlamaslik kerak;",
+      "Variant tuzilmasi ichida va tashqarisida elementlarni tanlamaslik kerak;",
+      "While Loop tsikli ichida va tashqarisida elementlarni tanlamaslik kerak;"
+    ],
+    "answer": "Tuzilmaning ichida va tashqarisida elementlarni tanlamaslik kerak;"
+  },
+  {
+    "id": 93,
+    "question": "Yuzadagi panel an'naviy dasturiy ta'minotda qanday tushunchaga bilan mos keladi?",
+    "options": [
+      "Interfeysga;",
+      "dastur kodiga;",
+      "Terminallar;",
+      "Indikatorlar;"
+    ],
+    "answer": "Interfeysga;"
+  },
+  {
+    "id": 94,
+    "question": "Yuzadagi panel asosan qanday elementlardan iborat bo'ladi?",
+    "options": [
+      "boshqarishning elementlari va indikatorlar",
+      "faqat boshqarish elementlari",
+      "faqat indikatorlar",
+      "dastur kodi"
+    ],
+    "answer": "boshqarishning elementlari va indikatorlar"
+  },
+  {
+    "id": 95,
+    "question": "Virtual uskunalarda boshqarish elementi nima?",
+    "options": [
+      "ma'lumotlar manbaasiga;",
+      "ma'lumotlarni qabul qiluvchilar;",
+      "dastur kodi (source code);",
+      "plastik deformtsiyalash sinfi;"
+    ],
+    "answer": "ma'lumotlar manbaasiga;"
+  },
+  {
+    "id": 96,
+    "question": "Virtual uskunalarda indikator elementi nima?",
+    "options": [
+      "ma'lumotlarning qabul qiluvchilar",
+      "ma'lumotlar manbaasi",
+      "dastur kodi",
+      "deformtsiyalash sinfi"
+    ],
+    "answer": "ma'lumotlarning qabul qiluvchilar"
+  },
+  {
+    "id": 97,
+    "question": "Diagrammalar bloki oynasi (an'anaviy dasturiy ta'minotdagi kod bilan taqqoslaganda) o'zida nimani saqlaydi?",
+    "options": [
+      "grafik kodiga;",
+      "boshqarish elementlarini;",
+      "Indikatorlarni;",
+      "Terminallarni;"
+    ],
+    "answer": "grafik kodiga;"
+  },
+  {
+    "id": 98,
+    "question": "LabVIEW da dasturni bajarilishini boshqarish tamoyili nima hisoblanadi?",
+    "options": [
+      "ma'lumotlar oqimiga (dataflow)",
+      "G kod",
+      "boshqarish elementlari",
+      "Indikatorlar"
+    ],
+    "answer": "ma'lumotlar oqimiga (dataflow)"
+  },
+  {
+    "id": 99,
+    "question": "Virtual uskuna nima?",
+    "options": [
+      "LabVIEW dasturi bo'lib, fizik o'lchash asbobi yoki instrumentini tashqi kshrinishi va funktsiяsini modellashtiradi",
+      "Ishlab chiquvchi xayolidagi mavjud uskuna",
+      "Tekis aylanuvchan uskuna",
+      "Sonlarni qayta ishlovchi uskuna"
+    ],
+    "answer": "LabVIEW dasturi bo'lib, fizik o'lchash asbobi yoki instrumentini tashqi kshrinishi va funktsiяsini modellashtiradi"
+  },
+  {
+    "id": 100,
+    "question": "Virtual uskunaning asosiy to'rt komponentini toping?",
+    "options": [
+      "Yuzadagi panelga, diagramma-blokiga, ikonkaga, bog'lash paneliga;",
+      "Yuzadagi panel, diagramma-bloki, elementlar palitrasi, funktsiyalar palitrasi;",
+      "Instrumentlar palitrasi, elementlar palitrasi, funktsiyalar palitrasi, ikonka;",
+      "Yuzadagi panel, diagramma-bloki, ikonka, Virtual ichki uskunalar;"
+    ],
+    "answer": "Yuzadagi panelga, diagramma-blokiga, ikonkaga, bog'lash paneliga;"
+  },
+  {
+    "id": 101,
+    "question": "Virtual uskunada yuzadagi panel nimani bildiradi?",
+    "options": [
+      "fizik uskunaning paneli asosida modellashtirilgan virtual uskuna interfaol interfeysi",
+      "Virtual uskuna yuza qismida joylashgan panel",
+      "Hozirgi paytda boshqa oynalardan yuqorida bo'lgan oyna",
+      "Yuzadagi panel, diagramma-bloki, ikonka, VIU"
+    ],
+    "answer": "fizik uskunaning paneli asosida modellashtirilgan virtual uskuna interfaol interfeysi"
   }
 ];
